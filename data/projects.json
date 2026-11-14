@@ -288,41 +288,48 @@
   {
     "id": "pinstack",
     "slug": "pinstack",
-    "title": "Pinstack - SaaS & AI Product Directory",
-    "short_description": "A discovery directory for SaaS tools, AI products and developer APIs.",
-    "detailed_description": "Product discovery platform where founders list SaaS tools, AI products, and developer APIs for free; community upvote-based ranking, category browsing, human-reviewed listings, embeddable badges, and founder launch workflows.",
+    "title": "PinStack",
+    "short_description": "PinStack is a free, privacy-first developer utility suite featuring 9 browser-based tools for code generation, API debugging, SQL formatting, JWT inspection, and everyday development workflows.",
+    "detailed_description": "PinStack is a free, privacy-first developer utility suite featuring 9 browser-based tools for code generation, API debugging, SQL formatting, JWT inspection, and everyday development workflows.",
     "category": [
-      "fullstack",
-      "saas"
+      "developer-tools",
+      "privacy-first-utilities"
     ],
     "technology_stack": [
-      "Node.js",
-      "TypeScript",
       "Next.js",
-      "SQL",
-      "MongoDB"
+      "TypeScript",
+      "Browser APIs",
+      "Web Crypto API"
     ],
-    "role": null,
+    "role": "Product Development & Engineering",
     "status": "Public website available",
     "key_features": [
-      "Free founder product listings",
-      "Community upvote ranking",
-      "Category discovery and human-reviewed listings",
-      "Embeddable badges and founder launch workflows"
+      "JSON to TypeScript, Go, and Python",
+      "cURL to Fetch, Axios, Python, and Go",
+      "SQL Query Formatter",
+      "JWT Token Debugger",
+      "Hash, HMAC, and UUID Generator",
+      "JSON Diff and Response Comparator",
+      "Regex Tester",
+      "Cron Expression Generator",
+      "Base64 and URL Encoder/Decoder",
+      "Personalized pinned-tool workspace",
+      "Client-side processing for privacy"
     ],
     "engineering_challenges": [],
     "architecture": [
-      "The existing portfolio documents Node.js, TypeScript, Next.js, SQL and MongoDB. The private service boundaries are not published."
+      "Developer utilities process inputs in the browser, keeping code, API payloads, and tokens on the device. The personalized pinned-tool workspace is stored locally in the browser.",
+      "Next.js and TypeScript power the interface; browser APIs provide local storage and text encoding, while the Web Crypto API handles hashes, HMAC signatures, and UUID generation."
     ],
     "technical_decisions": [],
     "contributions": [],
-    "problem_solved": "Founders need a place to publish products, while visitors need categories and community signals to discover relevant tools.",
+    "problem_solved": "Developers need everyday code, API, and data utilities without sending sensitive inputs to remote processing services.",
     "screenshots": [],
-    "live_url": "https://pinstack.cc",
-    "github_url": null,
+    "live_url": "https://www.pinstack.cc",
+    "github_url": "https://github.com/Innocent-Developer/pinstack-tool-site",
     "package_url": null,
-    "seo_title": "Pinstack - SaaS & AI Product Directory | Abubakkar Sajid",
-    "meta_description": "A discovery directory for SaaS tools, AI products and developer APIs. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "seo_title": "PinStack — Privacy-First Developer Tools | Abubakkar Sajid",
+    "meta_description": "Explore PinStack, a free developer toolkit with 9 browser-based utilities for JSON, cURL, SQL, JWT, regex, cryptography, and API workflows.",
     "og_image": "/assets/og-image.png",
     "related_projects": [
       "api-test-lab",
@@ -331,24 +338,27 @@
     "outcomes": [],
     "evidence": [
       {
-        "source": "Existing portfolio",
-        "reference": "projects.html",
-        "scope": "Description, technologies and public links retained from the existing project card."
+        "source": "Live PinStack website",
+        "reference": "https://www.pinstack.cc",
+        "scope": "Verified all nine advertised tools, local browser processing, and the pinned-tool workspace on 2026-11-14."
       },
       {
-        "source": "Public availability check",
-        "reference": "https://pinstack.cc",
-        "scope": "Public HTTPS page responded successfully during the portfolio review on 2026-11-14. This is an availability check, not an audit of authenticated features."
+        "source": "Public source repository",
+        "reference": "https://github.com/Innocent-Developer/pinstack-tool-site",
+        "scope": "Verified package.json (Next.js and TypeScript), src/app/page.tsx (localStorage), src/lib/hashUtils.ts (TextEncoder, crypto.subtle and crypto.randomUUID), and src/lib/toolsData.ts (nine tools) on 2026-11-14."
       }
     ],
     "featured": true,
     "blog_links": [
-      "what-is-saas-complete-guide"
+      "understanding-restful-apis",
+      "nodejs-api-security-best-practices"
     ],
-    "featured_description": "SaaS & AI product directory with free founder listings, upvote ranking & category discovery.",
+    "featured_description": "Free, privacy-first suite of 9 browser-based developer utilities with a personalized pinned-tool workspace.",
     "featured_stack": [
       "Next.js",
-      "TypeScript"
+      "TypeScript",
+      "Browser APIs",
+      "Web Crypto API"
     ]
   },
   {

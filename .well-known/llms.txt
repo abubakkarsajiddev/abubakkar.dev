@@ -14,7 +14,7 @@
 - **GitHub**: https://github.com/Innocent-Developer
 - **LinkedIn**: https://www.linkedin.com/in/mughal-abubakkar
 - **Instagram**: https://www.instagram.com/abubakkar.dev/
-- **Pinstack Profile**: https://pinstack.cc/product/abubakkar-sajid-full-stack-backend-saas-builder
+- **PinStack**: https://www.pinstack.cc
 
 ---
 
@@ -42,7 +42,7 @@
 ## Flagship Shipped Products & Portfolio
 1. **ForiSay** (https://forisay.com): AI-powered WhatsApp chatbot platform providing 24/7 automated replies, lead capture, and e-commerce integrations using the WhatsApp Business API and LLMs. Built at Triad Labz.
 2. **API Test Lab** (https://apitestlab.org): Developer SaaS platform for automated API endpoint testing, load testing, and uptime traffic monitoring with Stripe subscription billing.
-3. **Pinstack** (https://pinstack.cc): Modern SaaS & AI product discovery directory featuring founder submissions, community upvote ranking, and automated category curation. Built with Node.js, TypeScript, Next.js, and MongoDB.
+3. **PinStack** (https://www.pinstack.cc): PinStack is a free, privacy-first developer utility suite featuring 9 browser-based tools for code generation, API debugging, SQL formatting, JWT inspection, and everyday development workflows. Tools: JSON to TypeScript, Go, and Python; cURL to Fetch, Axios, Python, and Go; SQL Query Formatter; JWT Token Debugger; Hash, HMAC, and UUID Generator; JSON Diff and Response Comparator; Regex Tester; Cron Expression Generator; Base64 and URL Encoder/Decoder. Personalized pinned-tool workspace with client-side processing for privacy.
 4. **Madadgaar** (https://madadgaar.com.pk): Property, loans, and insurance marketplace connecting verified real estate and financial experts across Pakistan. High-traffic Express & MongoDB backend.
 5. **Cost Segregation Tax Calculator**: AI SaaS tool for U.S. commercial property tax depreciation utilizing Gemini Vision AI and RS Means construction cost datasets.
 6. **Real-Time Chat Application**: High-concurrency chat platform featuring private/group messaging, user presence tracking, typing indicators, and file attachments via Socket.io.

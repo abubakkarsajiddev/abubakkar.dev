@@ -163,6 +163,7 @@
       if (started === undefined) started = now;
       var command = commands[index];
       var source = command.firstElementChild;
+      var commandText = source.textContent.replace(/\s+/g, ' ').trim();
       if (!typed) {
         typed = document.createElement('span');
         typed.className = 'hero-typed';
@@ -171,9 +172,9 @@
         command.classList.add('is-shown', 'is-active');
       }
       var elapsed = now - started;
-      var duration = source.textContent.length * 28;
+      var duration = commandText.length * 28;
       if (phase === 'typing') {
-        var text = source.textContent.slice(0, Math.floor(elapsed / 28));
+        var text = commandText.slice(0, Math.floor(elapsed / 28));
         if (typed.textContent !== text) typed.textContent = text;
         if (elapsed >= duration + 160) {
           command.nextElementSibling.classList.add('is-shown');

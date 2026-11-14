@@ -59,6 +59,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <noscript><style>[data-reveal] { opacity: 1; transform: none; }</style></noscript>
 
 <script type="application/ld+json">
 {
@@ -146,37 +148,96 @@
     </nav>
   </header>
 
-  <main id="main-content" class="home-main container">
-    <section class="hero-section" aria-label="Introduction">
-      <div class="floating-btns">
-        <button type="button" class="btn-cmd floating-btn floating-btn--tl" data-daily-cipher>$ ./daily_cipher.sh</button>
-        <button type="button" class="btn-cmd floating-btn floating-btn--br" data-ask-scroll>$ ./ask_abubakkar.sh</button>
-      </div>
-      <div class="terminal hero-terminal">
-        <div class="terminal-titlebar">
-          <div class="terminal-dots">
-            <span class="dot-red"></span>
-            <span class="dot-amber"></span>
-            <span class="dot-green"></span>
-          </div>
-          <span class="terminal-title">zsh · whoami</span>
-        </div>
-          <div class="terminal-body terminal-body--lg hero-terminal-main" data-hero-terminal>
-            <div data-hero-animation aria-label="Developer terminal session">
-              <div class="hero-command"><span class="prompt-line">➜ ~ whoami</span></div>
-              <h1 class="hero-output">Abubakkar Sajid &mdash; Backend Engineer &amp; SaaS Builder</h1>
-              <div class="hero-command"><span class="prompt-line">➜ ~ cat /etc/profile</span></div>
-              <div class="hero-output">Building scalable APIs, SaaS platforms &amp; AI applications</div>
-              <div class="hero-command"><span class="prompt-line">➜ ~ ./abubakkar --stats</span></div>
-              <div class="hero-output">12 Projects Documented</div>
-              <div class="hero-command"><span class="prompt-line">➜ ~ ./abubakkar --stack</span></div>
-              <div class="hero-output">Node.js · TypeScript · Python · FastAPI · PostgreSQL</div>
-              <div class="hero-command"><span class="prompt-line">➜ ~ ./abubakkar --location</span></div>
-              <div class="hero-output">Lahore, Pakistan | Remote Worldwide</div>
-              <div class="hero-ready" aria-hidden="true">➜ ~ <span class="cursor-block">▊</span></div>
-            </div>
-            <script>
-              // Prepare before first paint; retain readable HTML without JavaScript.
+<main class="home-main container" id="main-content">
+ <section aria-label="Introduction" class="hero-section">
+  <div class="floating-btns">
+   <button class="btn-cmd floating-btn floating-btn--tl" data-daily-cipher="" type="button">
+    $ ./daily_cipher.sh
+   </button>
+   <button class="btn-cmd floating-btn floating-btn--br" data-ask-scroll="" type="button">
+    $ ./ask_abubakkar.sh
+   </button>
+  </div>
+  <div class="terminal hero-terminal">
+   <div class="terminal-titlebar">
+    <div class="terminal-dots">
+     <span class="dot-red">
+     </span>
+     <span class="dot-amber">
+     </span>
+     <span class="dot-green">
+     </span>
+    </div>
+    <span class="terminal-title">
+     zsh · whoami
+    </span>
+   </div>
+   <div class="terminal-body terminal-body--lg hero-terminal-main" data-hero-terminal="">
+    <div aria-label="Developer terminal session" data-hero-animation="">
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ whoami
+      </span>
+     </div>
+     <h1 class="hero-output">
+      Abubakkar Sajid
+      <span class="hero-role">
+       Backend Engineer · SaaS Builder · Full-Stack Developer
+      </span>
+     </h1>
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ cat /etc/profile
+      </span>
+     </div>
+     <div class="hero-output">
+      Building production APIs, SaaS platforms &amp; AI-powered applications.
+      <br/>
+      From architecture and databases to deployment.
+     </div>
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ ./abubakkar --expertise
+      </span>
+     </div>
+     <div class="hero-output">
+      REST APIs · Backend Architecture · SaaS Development
+      <br/>
+      Authentication · Database Design · AI Integrations
+     </div>
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ ./abubakkar --stack
+      </span>
+     </div>
+     <div class="hero-output">
+      Node.js · TypeScript · Python · FastAPI · PostgreSQL
+     </div>
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ ./abubakkar --projects
+      </span>
+     </div>
+     <div class="hero-output">
+      API Test Lab · Procumaterial · PinStack · Madadgaar
+     </div>
+     <div class="hero-command">
+      <span class="prompt-line">
+       ➜ ~ ./abubakkar --availability
+      </span>
+     </div>
+     <div class="hero-output">
+      Remote Engineering Roles · SaaS Development Projects
+     </div>
+     <div aria-hidden="true" class="hero-ready">
+      ➜ ~
+      <span class="cursor-block">
+       █
+      </span>
+     </div>
+    </div>
+    <script>
+     // Prepare before first paint; retain readable HTML without JavaScript.
               (function () {
                 var session = document.querySelector('[data-hero-animation]');
                 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -186,285 +247,1287 @@
                   }, 12000);
                 }
               })();
-            </script>
-            <div class="hero-actions-line">
-              <a class="btn-cmd btn-cmd--primary no-arrow" href="projects.html">View Projects</a>
-              <a class="btn-cmd no-arrow" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
-            </div>
-          </div>
-
+    </script>
+    <div class="hero-actions-line">
+     <a class="btn-cmd btn-cmd--primary no-arrow" href="projects.html">
+      View Projects
+     </a>
+     <a class="btn-cmd no-arrow" href="assets/cv.pdf" rel="noopener" target="_blank">
+      Download CV
+     </a>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section aria-labelledby="engineering_overview" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="engineering_overview">
+   engineering_overview
+   <span class="comment">
+    // what I build
+   </span>
+  </h2>
+  <div class="engineering-grid">
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     { }
+    </span>
+    <h3>
+     Backend Engineering
+    </h3>
+    <p>
+     REST APIs, authentication, database schemas and integrations that connect web and mobile products to their business logic.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      TypeScript
+     </span>
+     <span class="tech-pill">
+      Python
+     </span>
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      Express
+     </span>
+     <span class="tech-pill">
+      PostgreSQL
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      Redis
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     ~/
+    </span>
+    <h3>
+     SaaS Product Development
+    </h3>
+    <p>
+     From product planning to deployment: application workflows, subscriptions, usage tracking and developer-facing analytics.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Next.js
+     </span>
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      Stripe
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     &gt;_
+    </span>
+    <h3>
+     AI &amp; Automation
+    </h3>
+    <p>
+     Business-specific AI replies and lead capture in ForiSay; n8n workflows for email sequences, data synchronization and smart routing.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      OpenAI API
+     </span>
+     <span class="tech-pill">
+      Gemini API
+     </span>
+     <span class="tech-pill">
+      n8n
+     </span>
+     <span class="tech-pill">
+      Webhooks
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     ./
+    </span>
+    <h3>
+     DevOps &amp; Infrastructure
+    </h3>
+    <p>
+     Linux VPS administration, Nginx reverse proxies, HTTPS, deployment pipelines and troubleshooting for production services.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Linux VPS
+     </span>
+     <span class="tech-pill">
+      Nginx
+     </span>
+     <span class="tech-pill">
+      Docker
+     </span>
+     <span class="tech-pill">
+      SSL/TLS
+     </span>
+    </div>
+   </article>
+  </div>
+ </section>
+ <section aria-labelledby="tech_stack" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="tech_stack">
+   tech_stack
+   <span class="comment">
+    // tools with a purpose
+   </span>
+  </h2>
+  <div class="toolkit-grid">
+   <article class="engineering-card toolkit-card">
+    <h3>
+     Languages
+    </h3>
+    <p>
+     Typed application code, backend services and automation scripts.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      TypeScript
+     </span>
+     <span class="tech-pill">
+      JavaScript
+     </span>
+     <span class="tech-pill">
+      Python
+     </span>
+     <span class="tech-pill">
+      PHP
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card toolkit-card">
+    <h3>
+     Backend &amp; APIs
+    </h3>
+    <p>
+     Product APIs, authentication and real-time messaging.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      Express
+     </span>
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      REST APIs
+     </span>
+     <span class="tech-pill">
+      WebSockets
+     </span>
+     <span class="tech-pill">
+      JWT
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card toolkit-card">
+    <h3>
+     Frontend
+    </h3>
+    <p>
+     Responsive product interfaces connected to backend workflows.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      React
+     </span>
+     <span class="tech-pill">
+      Next.js
+     </span>
+     <span class="tech-pill">
+      HTML
+     </span>
+     <span class="tech-pill">
+      CSS
+     </span>
+     <span class="tech-pill">
+      Tailwind CSS
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card toolkit-card">
+    <h3>
+     Databases
+    </h3>
+    <p>
+     Relational models, document schemas, query optimization and caching.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      PostgreSQL
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      Redis
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card toolkit-card">
+    <h3>
+     Cloud &amp; DevOps
+    </h3>
+    <p>
+     Production deployment, reverse proxies and encrypted connections.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Linux
+     </span>
+     <span class="tech-pill">
+      Nginx
+     </span>
+     <span class="tech-pill">
+      Docker
+     </span>
+     <span class="tech-pill">
+      VPS
+     </span>
+     <span class="tech-pill">
+      CI/CD
+     </span>
+     <span class="tech-pill">
+      SSL/TLS
+     </span>
+     <span class="tech-pill">
+      Vercel
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card toolkit-card">
+    <h3>
+     AI &amp; Automation
+    </h3>
+    <p>
+     Model integrations, business messaging and connected workflows.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      OpenAI API
+     </span>
+     <span class="tech-pill">
+      Gemini API
+     </span>
+     <span class="tech-pill">
+      n8n
+     </span>
+     <span class="tech-pill">
+      Webhooks
+     </span>
+    </div>
+   </article>
+  </div>
+  <a class="section-link no-arrow" href="skills.html">
+   Explore the full toolkit →
+  </a>
+ </section>
+ <section aria-labelledby="featured_projects" class="section home-section featured-projects-section" id="featured-projects">
+  <div class="projects-scroll-track" data-projects-track-wrapper="">
+   <div class="projects-sticky-viewport" data-projects-sticky="">
+    <div class="projects-header-row">
+     <div>
+      <h2 class="section-heading" id="featured_projects">
+       featured_projects
+       <span class="comment">
+        // products &amp; engineering work
+       </span>
+      </h2>
+      <p class="section-intro">
+       From a solo-built developer platform to procurement workflows and production marketplace APIs.
+      </p>
+     </div>
+     <a class="section-link no-arrow projects-all-link" href="projects.html">
+      View all projects →
+     </a>
+    </div>
+    <div aria-hidden="true" class="projects-progress" data-projects-progress="">
+     <div class="projects-progress-meta">
+      <span class="projects-progress-label" data-projects-counter="">
+       projects [ 01 / 06 ]
+      </span>
+      <span class="projects-progress-hint" data-projects-hint="">
+       scroll to explore
+      </span>
+     </div>
+     <div class="projects-progress-track">
+      <div class="projects-progress-fill" data-projects-progress-fill="">
       </div>
-    </section>
-
-
-    <section class="section" data-reveal>
-      <h2 class="section-heading">⚙ tech_stack <span class="comment">// Languages &amp; Tools</span></h2>
-      <div class="terminal stack-terminal">
-        <div class="terminal-titlebar">
-          <div class="terminal-dots">
-            <span class="dot-red"></span>
-            <span class="dot-amber"></span>
-            <span class="dot-green"></span>
-          </div>
-          <span class="terminal-title">Skills &amp; Tools I Use</span>
-        </div>
-        <div class="terminal-body stack-body">
-          <p class="stack-intro">I build complete products  websites, apps, APIs, and the infrastructure behind them. Here’s what I work with day to day.</p>
-          <div class="stack-grid">
-            <div class="stack-group">
-              <h3 class="stack-label">Languages</h3>
-              <p class="stack-desc">Core programming languages</p>
-              <div class="stack-chips">
-                <span class="stack-chip">TypeScript</span>
-                <span class="stack-chip">JavaScript</span>
-                <span class="stack-chip">Python</span>
-                <span class="stack-chip">PHP</span>
-              </div>
-            </div>
-            <div class="stack-group">
-              <h3 class="stack-label">Websites &amp; Apps</h3>
-              <p class="stack-desc">Interfaces people interact with</p>
-              <div class="stack-chips">
-                <span class="stack-chip">React</span>
-                <span class="stack-chip">Next.js</span>
-                <span class="stack-chip">Figma</span>
-              </div>
-            </div>
-            <div class="stack-group">
-              <h3 class="stack-label">Backend &amp; APIs</h3>
-              <p class="stack-desc">Server logic and data flow</p>
-              <div class="stack-chips">
-                <span class="stack-chip">Node.js</span>
-                <span class="stack-chip">Express</span>
-                <span class="stack-chip">FastAPI</span>
-              </div>
-            </div>
-            <div class="stack-group">
-              <h3 class="stack-label">Databases</h3>
-              <p class="stack-desc">Where your data lives</p>
-              <div class="stack-chips">
-                <span class="stack-chip">MongoDB</span>
-                <span class="stack-chip">Redis</span>
-              </div>
-            </div>
-            <div class="stack-group">
-              <h3 class="stack-label">Cloud &amp; Servers</h3>
-              <p class="stack-desc">Deployment and hosting</p>
-              <div class="stack-chips">
-                <span class="stack-chip">Docker</span>
-                <span class="stack-chip">Nginx</span>
-                <span class="stack-chip">Linux</span>
-              </div>
-            </div>
-            <div class="stack-group">
-              <h3 class="stack-label">Automation</h3>
-              <p class="stack-desc">Workflows that save time</p>
-              <div class="stack-chips">
-                <span class="stack-chip">n8n</span>
-              </div>
-            </div>
-          </div>
-          <div class="stack-footer">
-            <a href="skills.html" class="stack-link no-arrow">View full skills list →</a>
-          </div>
-        </div>
+     </div>
+    </div>
+    <div class="projects-viewport" data-projects-viewport="">
+     <div class="home-project-grid projects-horizontal-track" data-projects-track="">
+   <article class="engineering-card home-project home-project--lead">
+    <div class="project-eyebrow">
+     <span>
+      Developer Tools / SaaS
+     </span>
+     <span aria-hidden="true">
+      01
+     </span>
+    </div>
+    <h3>
+     API Test Lab
+    </h3>
+    <p>
+     API testing, concurrent load testing and traffic monitoring with Stripe billing.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     Solo product, design &amp; engineering
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Next.js
+     </span>
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      Stripe
+     </span>
+    </div>
+    <ul class="engineering-list">
+     <li>
+      Multi-endpoint concurrent REST API testing
+     </li>
+     <li>
+        Load testing, traffic and uptime monitoring with response analytics
+     </li>
+     <li>
+      Shared team workspaces; Stripe subscriptions and usage tracking
+     </li>
+    </ul>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/api-test-lab.html">
+      View Case Study
+      <span class="sr-only">
+       : API Test Lab
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://apitestlab.org" rel="noopener noreferrer" target="_blank">
+      Live Website ↗
+      <span class="sr-only">
+       : API Test Lab (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+   <article class="engineering-card home-project home-project--lead">
+    <div class="project-eyebrow">
+     <span>
+      B2B Procurement / SaaS
+     </span>
+     <span aria-hidden="true">
+      02
+     </span>
+    </div>
+    <h3>
+     Procumaterial
+    </h3>
+    <p>
+     Structured RFQs, supplier matching and quotation workflows for Saudi Arabian procurement teams.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     Full-Stack Engineer / Backend Architect
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Python
+     </span>
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      Next.js
+     </span>
+     <span class="tech-pill">
+      TypeScript
+     </span>
+     <span class="tech-pill">
+      PostgreSQL
+     </span>
+     <span class="tech-pill">
+      Redis
+     </span>
+    </div>
+    <ul class="engineering-list">
+     <li>
+      Structured multi-item RFQs and quotation comparison
+     </li>
+     <li>
+      Supplier matching by capabilities and eligibility
+     </li>
+     <li>
+      Buyer and supplier workspaces
+     </li>
+    </ul>
+    <p class="project-note">
+     RFQ and matching workflows are publicly described; authenticated feature status is not independently verified.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/procumaterial.html">
+      View Case Study
+      <span class="sr-only">
+       : Procumaterial
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://www.procumaterial.com" rel="noopener noreferrer" target="_blank">
+      Live Website ↗
+      <span class="sr-only">
+       : Procumaterial (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+   <article class="engineering-card home-project">
+    <div class="project-eyebrow">
+     <span>
+      Developer Tools / Privacy-First Utilities
+     </span>
+     <span aria-hidden="true">
+      03
+     </span>
+    </div>
+    <h3>
+     PinStack
+    </h3>
+    <p>
+     PinStack is a free, privacy-first developer utility suite featuring 9 browser-based tools for code generation, API debugging, SQL formatting, JWT inspection, and everyday development workflows.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     Product Development &amp; Engineering
+    </p>
+    <div class="tech-pills"><span class="tech-pill">Next.js</span><span class="tech-pill">TypeScript</span><span class="tech-pill">Browser APIs</span><span class="tech-pill">Web Crypto API</span></div>
+    <ul class="engineering-list">
+     <li>
+      9 browser-based developer tools
+     </li>
+     <li>
+      Pinned workspace and private client-side processing
+     </li>
+    </ul>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/pinstack.html">
+      View Case Study
+      <span class="sr-only">
+       : PinStack
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://www.pinstack.cc" rel="noopener noreferrer" target="_blank">
+      Live Website ↗
+      <span class="sr-only">
+       : PinStack (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+   <article class="engineering-card home-project">
+    <div class="project-eyebrow">
+     <span>
+      Marketplace / Backend Engineering
+     </span>
+     <span aria-hidden="true">
+      04
+     </span>
+    </div>
+    <h3>
+     Madadgaar
+    </h3>
+    <p>
+     Backend APIs and application workflows for property, loans, insurance and professional assistance.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     Backend Developer &amp; Development Team Lead
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      Express
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      React
+     </span>
+     <span class="tech-pill">
+      VPS
+     </span>
+    </div>
+    <ul class="engineering-list">
+     <li>
+      Profile, expert verification and booking APIs
+     </li>
+     <li>
+      Real-time messaging and Linux VPS administration
+     </li>
+    </ul>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/madadgaar.html">
+      View Case Study
+      <span class="sr-only">
+       : Madadgaar
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://madadgaar.com.pk" rel="noopener noreferrer" target="_blank">
+      Live Website ↗
+      <span class="sr-only">
+       : Madadgaar (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+   <article class="engineering-card home-project">
+    <div class="project-eyebrow">
+     <span>
+      Open-Source Developer Tool
+     </span>
+     <span aria-hidden="true">
+      05
+     </span>
+    </div>
+    <h3>
+     envscan-cli
+    </h3>
+    <p>
+     A zero-config Node.js CLI for auditing environment variables before deployment.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     CLI development
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      Babel AST
+     </span>
+     <span class="tech-pill">
+      CLI
+     </span>
+     <span class="tech-pill">
+      CI/CD
+     </span>
+    </div>
+    <ul class="engineering-list">
+     <li>
+      AST analysis detects missing, undocumented and unused variables
+     </li>
+     <li>
+      Nonzero exit code stops CI on missing configuration
+     </li>
+    </ul>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/envscan-cli.html">
+      View Case Study
+      <span class="sr-only">
+       : envscan-cli
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://github.com/Innocent-Developer/env-doctor" rel="noopener noreferrer" target="_blank">
+      GitHub ↗
+      <span class="sr-only">
+       : envscan-cli (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+   <article class="engineering-card home-project">
+    <div class="project-eyebrow">
+     <span>
+      AI Integration / Automation
+     </span>
+     <span aria-hidden="true">
+      06
+     </span>
+    </div>
+    <h3>
+     ForiSay
+    </h3>
+    <p>
+     AI replies and lead capture through the WhatsApp Business API.
+    </p>
+    <p class="project-role">
+     <span>
+      My role
+     </span>
+     Product development at Triad Labz (Pvt) Ltd
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      WhatsApp Business API
+     </span>
+     <span class="tech-pill">
+      Gemini/OpenAI
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      Webhooks
+     </span>
+    </div>
+    <ul class="engineering-list">
+     <li>
+      WhatsApp webhooks and business-specific AI replies
+     </li>
+     <li>
+      MongoDB lead capture and conversation logging
+     </li>
+    </ul>
+    <div class="home-card-links">
+     <a class="no-arrow" href="projects/forisay.html">
+      View Case Study
+      <span class="sr-only">
+       : ForiSay
+      </span>
+      →
+     </a>
+     <a class="no-arrow" href="https://forisay.com" rel="noopener noreferrer" target="_blank">
+      Live Website ↗
+      <span class="sr-only">
+       : ForiSay (new tab)
+      </span>
+     </a>
+    </div>
+   </article>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section aria-labelledby="engineering_highlights" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="engineering_highlights">
+   engineering_highlights
+   <span class="comment">
+    // behind the code
+   </span>
+  </h2>
+  <div class="highlights-grid">
+   <article class="engineering-card highlight-card">
+    <span class="project-eyebrow">
+     API Test Lab
+    </span>
+    <h3>
+     API Testing &amp; Monitoring
+    </h3>
+    <p>
+     <strong>
+      Problem.
+     </strong>
+     Developers need to exercise endpoints and investigate performance regressions.
+    </p>
+    <p>
+     <strong>
+      Approach.
+     </strong>
+     A multi-endpoint concurrent testing engine combines load testing, real-time traffic monitoring, response analytics and historical comparisons.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      Next.js
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+    </div>
+    <a class="no-arrow" href="projects/api-test-lab.html">
+     Explore the case study →
+    </a>
+   </article>
+   <article class="engineering-card highlight-card">
+    <span class="project-eyebrow">
+     Procumaterial
+    </span>
+    <h3>
+     Supplier Matching &amp; Material Search
+    </h3>
+    <p>
+     <strong>
+      Problem.
+     </strong>
+     Buyers need structured requirements and relevant supplier responses.
+    </p>
+    <p>
+     <strong>
+      Approach.
+     </strong>
+     Multi-item RFQs capture material requirements; capability profiles and eligibility rules guide supplier matching and quotation comparison. PostgreSQL is the documented data layer.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      FastAPI
+     </span>
+     <span class="tech-pill">
+      PostgreSQL
+     </span>
+     <span class="tech-pill">
+      Redis
+     </span>
+    </div>
+    <a class="no-arrow" href="projects/procumaterial.html">
+     Explore the case study →
+    </a>
+   </article>
+   <article class="engineering-card highlight-card">
+    <span class="project-eyebrow">
+     Madadgaar
+    </span>
+    <h3>
+     Production Backend Infrastructure
+    </h3>
+    <p>
+     <strong>
+      Problem.
+     </strong>
+     A service marketplace needs consistent APIs across web and mobile clients.
+    </p>
+    <p>
+     <strong>
+      Approach.
+     </strong>
+     REST APIs and JWT management support client workflows; MongoDB indexing removes collection scans, while Linux VPS, Nginx and SSL/TLS support deployment.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Node.js
+     </span>
+     <span class="tech-pill">
+      MongoDB
+     </span>
+     <span class="tech-pill">
+      Linux VPS
+     </span>
+     <span class="tech-pill">
+      Nginx
+     </span>
+    </div>
+    <a class="no-arrow" href="projects/madadgaar.html">
+     Explore the case study →
+    </a>
+   </article>
+  </div>
+ </section>
+ <section aria-labelledby="recent_experience" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="recent_experience">
+   recent_experience
+   <span class="comment">
+    // selected career commits
+   </span>
+  </h2>
+  <div class="terminal">
+   <div class="terminal-titlebar">
+    <div class="terminal-dots">
+     <span class="dot-red">
+     </span>
+     <span class="dot-amber">
+     </span>
+     <span class="dot-green">
+     </span>
+    </div>
+    <span class="terminal-title">
+     git log --graph career/
+    </span>
+   </div>
+   <div class="career-log">
+    <article class="career-commit">
+     <div aria-hidden="true" class="career-marker">
+      ●
+      <span>
+       a3f1c2
+      </span>
+     </div>
+     <div class="career-content">
+      <div class="career-heading">
+       <h3>
+        Product Developer
+        <span>
+         @ Triad Labz (Pvt) Ltd
+        </span>
+       </h3>
+       <p>
+        May 2026–Present
+       </p>
       </div>
-    </section>
-
-    <section class="section" data-reveal>
-      <h2 class="section-heading">▤ recent_experience <span class="comment">// Work History</span></h2>
-      <div class="terminal exp-terminal">
-        <div class="terminal-titlebar">
-          <div class="terminal-dots">
-            <span class="dot-red"></span>
-            <span class="dot-amber"></span>
-            <span class="dot-green"></span>
-          </div>
-          <span class="terminal-title">git log --oneline --graph career/</span>
-        </div>
-        <div class="exp-stats">
-          <span class="exp-stat">SaaS projects</span>
-          <span class="exp-stat-sep">·</span>
-          <span class="exp-stat">API development</span>
-          <span class="exp-stat-sep">·</span>
-          <span class="exp-stat"><span class="exp-stat-val">10</span> roles</span>
-          <span class="exp-stat-sep">·</span>
-          <span class="exp-stat"><span class="exp-stat-val">3+</span> yrs production</span>
-        </div>
-        <div class="terminal-body exp-git-log">
-          <div class="exp-log-rail" aria-hidden="true"></div>
-          <div class="exp-log-line current">
-            <span class="exp-graph">●</span>
-            <span class="exp-hash">a3f1c2</span>
-            <span class="exp-msg"><strong>Product Developer</strong> @ Triad Labz</span>
-            <span class="exp-meta">May 2026–Present</span>
-            <span class="tag tag--accent">Product Developer</span>
-          </div>
-          <div class="exp-log-line current">
-            <span class="exp-graph">●</span>
-            <span class="exp-hash">b8e4d1</span>
-            <span class="exp-msg"><strong>Team Lead</strong> @ Madadgaar</span>
-            <span class="exp-meta">Feb 2026–Present</span>
-            <span class="tag tag--accent">Backend</span>
-          </div>
-          <div class="exp-log-line current">
-            <span class="exp-graph">●</span>
-            <span class="exp-hash">c2a9f0</span>
-            <span class="exp-msg"><strong>Product Manager</strong> @ Code-XA</span>
-            <span class="exp-meta">Mar 2026–Present</span>
-            <span class="tag tag--accent">Agile</span>
-          </div>
-          <div class="exp-log-line current">
-            <span class="exp-graph">●</span>
-            <span class="exp-hash">d7b3e8</span>
-            <span class="exp-msg"><strong>Backend Dev</strong> @ Madadgaar</span>
-            <span class="exp-meta">Nov 2025–Present</span>
-            <span class="tag tag--accent">VPS · API</span>
-          </div>
-          <div class="exp-log-line current">
-            <span class="exp-graph">●</span>
-            <span class="exp-hash">e1c6a4</span>
-            <span class="exp-msg"><strong>Full Stack</strong> @ Code-XA</span>
-            <span class="exp-meta">Jan 2025–Present</span>
-            <span class="tag tag--accent">React</span>
-          </div>
-          <div class="exp-log-line">
-            <span class="exp-graph">○</span>
-            <span class="exp-hash">f9d2b7</span>
-            <span class="exp-msg"><strong>Backend Dev</strong> @ Echo Reads</span>
-            <span class="exp-meta">Jul 2025–Jan 2026</span>
-            <span class="tag">Contract</span>
-          </div>
-          <div class="exp-log-line">
-            <span class="exp-graph">○</span>
-            <span class="exp-hash">1a4e8c</span>
-            <span class="exp-msg"><strong>Full Stack</strong> @ MI-Networks</span>
-            <span class="exp-meta">2024–2025</span>
-            <span class="tag">Full-time</span>
-          </div>
-          <div class="exp-log-line">
-            <span class="exp-graph">○</span>
-            <span class="exp-hash">2b7f3d</span>
-            <span class="exp-msg"><strong>Full Stack</strong> @ Onestwork</span>
-            <span class="exp-meta">2023–2024</span>
-            <span class="tag">Internship</span>
-          </div>
-          <div class="exp-log-line">
-            <span class="exp-graph">○</span>
-            <span class="exp-hash">3c1a9e</span>
-            <span class="exp-msg"><strong>Frontend Dev</strong> @ Jalsonic</span>
-            <span class="exp-meta">Apr 2022–Mar 2023</span>
-            <span class="tag">On-site</span>
-          </div>
-          <div class="exp-log-line">
-            <span class="exp-graph">○</span>
-            <span class="exp-hash">4d8b2f</span>
-            <span class="exp-msg"><strong>Learning</strong> · HTML → React → Node</span>
-            <span class="exp-meta">2021–Apr 2022</span>
-            <span class="tag">Self-paced</span>
-          </div>
-          <div class="exp-log-footer">
-            ➜ ~ git log career/  <a href="experience.html" class="no-arrow">$ ./view_full_experience.sh →</a>
-          </div>
-        </div>
+      <p>
+       Translate product requirements into backend systems and user-facing features. Designed information system architecture and deliver REST APIs end to end.
+      </p>
+      <div class="tech-pills">
+       <span class="tech-pill">
+        REST APIs
+       </span>
+       <span class="tech-pill">
+        Node.js
+       </span>
+       <span class="tech-pill">
+        AI integrations
+       </span>
       </div>
-    </section>
-
-    <section class="section" data-reveal>
-      <h2 class="section-heading">▶ featured_projects <span class="comment">// Selected engineering work</span></h2>
-      <div class="card-grid card-grid--featured">
-<!-- Generated by scripts/generate-projects.py; edit data/projects.json. -->
-<article class="card project-card project-card--compact" data-category="ai saas" data-project-id="forisay">
-  <div class="project-card-header"><span class="tag tag--accent">AI · SaaS</span><span class="project-status">Public website available</span></div>
-  <h3>ForiSay - AI WhatsApp Chatbot</h3>
-  <p class="desc">24/7 AI auto-replies for e-commerce, real-estate &amp; lead capture via WhatsApp Business API.</p>
-  <div class="tech-pills"><span class="tech-pill">Node.js</span><span class="tech-pill">Gemini/OpenAI</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/forisay.html">View Details<span class="sr-only">: ForiSay - AI WhatsApp Chatbot</span></a><a class="no-arrow project-external" href="https://forisay.com" target="_blank" rel="noopener noreferrer">Live Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="fullstack saas" data-project-id="api-test-lab">
-  <div class="project-card-header"><span class="tag tag--accent">Fullstack · SaaS</span><span class="project-status">Public website available</span></div>
-  <h3>API Test Lab</h3>
-  <p class="desc">SaaS for API testing, load testing &amp; traffic monitoring with Stripe billing.</p>
-  <div class="tech-pills"><span class="tech-pill">Next.js</span><span class="tech-pill">FastAPI</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/api-test-lab.html">View Details<span class="sr-only">: API Test Lab</span></a><a class="no-arrow project-external" href="https://apitestlab.org" target="_blank" rel="noopener noreferrer">Live Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="fullstack backend saas b2b" data-project-id="procumaterial">
-  <div class="project-card-header"><span class="tag tag--accent">Fullstack · Backend · SaaS · B2B</span><span class="project-status">Public website available</span></div>
-  <h3>Procumaterial - B2B Procurement &amp; RFQ Platform</h3>
-  <p class="desc">Structured RFQs, supplier matching and quotation workflows for Saudi Arabian procurement teams.</p>
-  <div class="tech-pills"><span class="tech-pill">Python</span><span class="tech-pill">FastAPI</span><span class="tech-pill">Next.js</span><span class="tech-pill">TypeScript</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Redis</span><span class="tech-pill">Alembic</span><span class="tech-pill">JWT</span><span class="tech-pill">Linux VPS</span><span class="tech-pill">Nginx</span><span class="tech-pill">Systemd</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/procumaterial.html">View Details<span class="sr-only">: Procumaterial - B2B Procurement &amp; RFQ Platform</span></a><a class="no-arrow project-external" href="https://www.procumaterial.com" target="_blank" rel="noopener noreferrer">Live Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="backend" data-project-id="envscan-cli">
-  <div class="project-card-header"><span class="tag tag--accent">Backend</span><span class="project-status">Public source available</span></div>
-  <h3>envscan-cli - Open Source npm CLI</h3>
-  <p class="desc">Open-source CLI: catch missing, undocumented &amp; unused env vars before deploy. npx envscan-cli · CI-friendly exit codes.</p>
-  <div class="tech-pills"><span class="tech-pill">Node.js</span><span class="tech-pill">Babel</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/envscan-cli.html">View Details<span class="sr-only">: envscan-cli - Open Source npm CLI</span></a><a class="no-arrow project-external" href="https://github.com/Innocent-Developer/env-doctor" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a><a class="no-arrow project-external" href="https://www.npmjs.com/package/envscan-cli" target="_blank" rel="noopener noreferrer">npm Package <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="fullstack saas" data-project-id="pinstack">
-  <div class="project-card-header"><span class="tag tag--accent">Fullstack · SaaS</span><span class="project-status">Public website available</span></div>
-  <h3>Pinstack - SaaS &amp; AI Product Directory</h3>
-  <p class="desc">SaaS &amp; AI product directory with free founder listings, upvote ranking &amp; category discovery.</p>
-  <div class="tech-pills"><span class="tech-pill">Next.js</span><span class="tech-pill">TypeScript</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/pinstack.html">View Details<span class="sr-only">: Pinstack - SaaS &amp; AI Product Directory</span></a><a class="no-arrow project-external" href="https://pinstack.cc" target="_blank" rel="noopener noreferrer">Live Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="backend" data-project-id="madadgaar">
-  <div class="project-card-header"><span class="tag tag--accent">Backend</span><span class="project-status">Public website available</span></div>
-  <h3>Madadgaar - Property, Loans &amp; Insurance Platform</h3>
-  <p class="desc">Property, loans &amp; insurance marketplace with verified experts across Pakistan.</p>
-  <div class="tech-pills"><span class="tech-pill">Express</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">MongoDB</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/madadgaar.html">View Details<span class="sr-only">: Madadgaar - Property, Loans &amp; Insurance Platform</span></a><a class="no-arrow project-external" href="https://madadgaar.com.pk" target="_blank" rel="noopener noreferrer">Live Website <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
-<article class="card project-card project-card--compact" data-category="ai saas" data-project-id="cost-segregation-calculator">
-  <div class="project-card-header"><span class="tag tag--accent">AI · SaaS</span><span class="project-status">Portfolio project</span></div>
-  <h3>Cost Segregation Tax Calculator</h3>
-  <p class="desc">AI SaaS for U.S. property tax depreciation with Gemini vision &amp; RS Means engine.</p>
-  <div class="tech-pills"><span class="tech-pill">FastAPI</span><span class="tech-pill">Gemini AI</span></div>
-  <div class="project-card-links"><a class="project-details-link no-arrow" href="/projects/cost-segregation-calculator.html">View Details<span class="sr-only">: Cost Segregation Tax Calculator</span></a><a class="no-arrow project-external" href="https://github.com/Innocent-Developer" target="_blank" rel="noopener noreferrer">Developer GitHub profile <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
-</article>
+     </div>
+    </article>
+    <article class="career-commit">
+     <div aria-hidden="true" class="career-marker">
+      ●
+      <span>
+       b8e4d1
+      </span>
+     </div>
+     <div class="career-content">
+      <div class="career-heading">
+       <h3>
+        Development Team Lead
+        <span>
+         @ Madadgaar Experts Partner
+        </span>
+       </h3>
+       <p>
+        Feb 2026–Present
+       </p>
       </div>
-      <a href="projects.html" class="section-link no-arrow">$ ./view_all_projects.sh →</a>
-      <a href="hire-best-software-developer-lahore.html" class="section-link no-arrow">$ ./hire_best_developer_lahore.sh →</a>
-      <a href="hire-backend-developer-lahore.html" class="section-link no-arrow">$ ./hire_backend_lahore.sh →</a>
-      <a href="hire-nodejs-developer-pakistan.html" class="section-link no-arrow">$ ./hire_nodejs_pakistan.sh →</a>
-    </section>
-
-    <section class="section contact-preview" data-contact-preview data-reveal>
-      <h2 class="section-heading">✉ contact <span class="comment">// Get in Touch</span></h2>
-      <div class="contact-grid">
-        <div class="terminal">
-          <div class="terminal-titlebar">
-            <div class="terminal-dots">
-              <span class="dot-red"></span>
-              <span class="dot-amber"></span>
-              <span class="dot-green"></span>
-            </div>
-            <span class="terminal-title">contact.json</span>
-          </div>
-          <div class="terminal-body contact-json">
-            <div class="terminal-line prompt-line">➜ ~ cat contact.json</div>
-            <pre>{
-  <span class="key">"email"</span>:    "<a href="mailto:hello@abubakkar.dev" class="str no-arrow">hello@abubakkar.dev</a>",
-  <span class="key">"phone"</span>:    "<a href="tel:+923241851476" class="str no-arrow">+92 324 1851476</a>",
+      <p>
+       Set technical direction, review code and unblock backend and full-stack engineers. Restructured deployment pipelines and VPS configuration.
+      </p>
+      <div class="tech-pills">
+       <span class="tech-pill">
+        Backend architecture
+       </span>
+       <span class="tech-pill">
+        Linux VPS
+       </span>
+       <span class="tech-pill">
+        CI/CD
+       </span>
+      </div>
+     </div>
+    </article>
+    <article class="career-commit">
+     <div aria-hidden="true" class="career-marker">
+      ●
+      <span>
+       d7b3e8
+      </span>
+     </div>
+     <div class="career-content">
+      <div class="career-heading">
+       <h3>
+        Backend Developer &amp; Server Administrator
+        <span>
+         @ Madadgaar Experts Partner
+        </span>
+       </h3>
+       <p>
+        Nov 2025–Present
+       </p>
+      </div>
+      <p>
+       Maintain marketplace APIs, JWT management and real-time messaging. Optimized MongoDB schemas and queries; administer Nginx, HTTPS and production servers.
+      </p>
+      <div class="tech-pills">
+       <span class="tech-pill">
+        Node.js
+       </span>
+       <span class="tech-pill">
+        Express
+       </span>
+       <span class="tech-pill">
+        MongoDB
+       </span>
+       <span class="tech-pill">
+        WebSockets
+       </span>
+      </div>
+     </div>
+    </article>
+    <article class="career-commit">
+     <div aria-hidden="true" class="career-marker">
+      ●
+      <span>
+       e1c6a4
+      </span>
+     </div>
+     <div class="career-content">
+      <div class="career-heading">
+       <h3>
+        Full Stack Engineer
+        <span>
+         @ Code-XA Official
+        </span>
+       </h3>
+       <p>
+        Jan 2025–Present
+       </p>
+      </div>
+      <p>
+       Ship client applications from responsive React interfaces through backend services. Integrate REST APIs and optimize rendering and asset delivery.
+      </p>
+      <div class="tech-pills">
+       <span class="tech-pill">
+        React
+       </span>
+       <span class="tech-pill">
+        Node.js
+       </span>
+       <span class="tech-pill">
+        REST APIs
+       </span>
+      </div>
+     </div>
+    </article>
+    <article class="career-commit">
+     <div aria-hidden="true" class="career-marker">
+      ●
+      <span>
+       f9d2b7
+      </span>
+     </div>
+     <div class="career-content">
+      <div class="career-heading">
+       <h3>
+        Backend Developer
+        <span>
+         @ Echo Reads (Pvt) Ltd
+        </span>
+       </h3>
+       <p>
+        Jul 2025–Jan 2026
+       </p>
+      </div>
+      <p>
+       Built content-platform APIs for user management, content delivery and engagement tracking. Documented contracts and aligned responses with frontend requirements.
+      </p>
+      <div class="tech-pills">
+       <span class="tech-pill">
+        Node.js
+       </span>
+       <span class="tech-pill">
+        Express
+       </span>
+       <span class="tech-pill">
+        TypeScript
+       </span>
+       <span class="tech-pill">
+        MongoDB
+       </span>
+      </div>
+     </div>
+    </article>
+   </div>
+   <div class="exp-log-footer">
+    <a class="no-arrow" href="experience.html">
+     View full experience →
+    </a>
+   </div>
+  </div>
+ </section>
+ <section aria-labelledby="technical_writing" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="technical_writing">
+   technical_writing
+   <span class="comment">
+    // engineering notes
+   </span>
+  </h2>
+  <div class="writing-grid">
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     Backend / Architecture
+    </span>
+    <h3>
+     FastAPI vs Node.js in 2026: Express, NestJS &amp; Architecture
+    </h3>
+    <p>
+     Compare runtime models, framework trade-offs and deployment decisions.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/fastapi-vs-nodejs.html">
+      Read Article
+      <span class="sr-only">
+       : FastAPI vs Node.js in 2026: Express, NestJS &amp; Architecture
+      </span>
+      →
+     </a>
+     <span>
+      12 min read
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     NestJS / Backend
+    </span>
+    <h3>
+     NestJS Project Structure for Scalable APIs: A Production Guide
+    </h3>
+    <p>
+     Organize modules, application boundaries and maintainable API contracts.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/nestjs-project-structure-scalable-apis.html">
+      Read Article
+      <span class="sr-only">
+       : NestJS Project Structure for Scalable APIs: A Production Guide
+      </span>
+      →
+     </a>
+     <span>
+      11 min read
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     PostgreSQL / SaaS
+    </span>
+    <h3>
+     Multi-Tenant SaaS Architecture with PostgreSQL: Complete Guide
+    </h3>
+    <p>
+     Tenant isolation, row-level security and safe connection pooling.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/multi-tenant-saas-architecture-postgresql.html">
+      Read Article
+      <span class="sr-only">
+       : Multi-Tenant SaaS Architecture with PostgreSQL: Complete Guide
+      </span>
+      →
+     </a>
+     <span>
+      12 min read
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     Node.js / Performance
+    </span>
+    <h3>
+     Redis Caching in Node.js: TTL, Invalidation &amp; Scaling
+    </h3>
+    <p>
+     Cache-aside patterns, TTLs, invalidation and failure behavior.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/redis-caching-nodejs-guide.html">
+      Read Article
+      <span class="sr-only">
+       : Redis Caching in Node.js: TTL, Invalidation &amp; Scaling
+      </span>
+      →
+     </a>
+     <span>
+      12 min read
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     Developer Tools / MCP
+    </span>
+    <h3>
+     Build an MCP Server with Node.js &amp; TypeScript: Complete Guide
+    </h3>
+    <p>
+     Build an MCP server with Node.js and TypeScript.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/build-mcp-server-nodejs-typescript.html">
+      Read Article
+      <span class="sr-only">
+       : Build an MCP Server with Node.js &amp; TypeScript: Complete Guide
+      </span>
+      →
+     </a>
+     <span>
+      12 min read
+     </span>
+    </div>
+   </article>
+   <article class="engineering-card writing-card">
+    <span class="project-eyebrow">
+     Node.js / Integrations
+    </span>
+    <h3>
+     Reliable Webhooks in Node.js: Retries, Queues &amp; Idempotency
+    </h3>
+    <p>
+     Signature verification, retries, queues and idempotency.
+    </p>
+    <div class="home-card-links">
+     <a class="no-arrow" href="blog/reliable-webhooks-nodejs.html">
+      Read Article
+      <span class="sr-only">
+       : Reliable Webhooks in Node.js: Retries, Queues &amp; Idempotency
+      </span>
+      →
+     </a>
+     <span>
+      13 min read
+     </span>
+    </div>
+   </article>
+  </div>
+  <a class="section-link no-arrow" href="blog/index.html">
+   View All Articles →
+  </a>
+ </section>
+ <section aria-labelledby="work_with_me" class="section home-section" data-reveal="">
+  <h2 class="section-heading" id="work_with_me">
+   work_with_me
+   <span class="comment">
+    // opportunities
+   </span>
+  </h2>
+  <div class="engineering-grid">
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     git
+    </span>
+    <h3>
+     For Engineering Teams
+    </h3>
+    <p>
+     Open to suitable remote backend engineering and full-stack opportunities. My focus spans Node.js / TypeScript, Python / FastAPI, backend architecture, SaaS engineering and API integrations.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      Backend engineering
+     </span>
+     <span class="tech-pill">
+      Full-stack development
+     </span>
+    </div>
+    <a class="btn-cmd no-arrow" href="assets/cv.pdf" rel="noopener" target="_blank">
+     View Resume
+    </a>
+   </article>
+   <article class="engineering-card">
+    <span aria-hidden="true" class="engineering-icon">
+     ./
+    </span>
+    <h3>
+     For SaaS Founders &amp; Businesses
+    </h3>
+    <p>
+     Available to discuss backend systems, SaaS products, API development and AI integrations. Share your product context, existing stack and engineering priorities.
+    </p>
+    <div class="tech-pills">
+     <span class="tech-pill">
+      SaaS products
+     </span>
+     <span class="tech-pill">
+      APIs
+     </span>
+     <span class="tech-pill">
+      AI integrations
+     </span>
+    </div>
+    <a class="btn-cmd btn-cmd--primary no-arrow" href="contact.html">
+     Discuss a Project
+    </a>
+   </article>
+  </div>
+ </section>
+ <section class="section contact-preview" data-contact-preview="" data-reveal="">
+  <h2 class="section-heading">
+   ✉ contact
+   <span class="comment">
+    // Get in Touch
+   </span>
+  </h2>
+  <p class="section-intro">
+   Get in touch about backend engineering opportunities, SaaS development, API architecture and integrations, AI automation or technical collaboration. Tell me what you are building and where you need help.
+  </p>
+  <div class="contact-grid">
+   <div class="terminal">
+    <div class="terminal-titlebar">
+     <div class="terminal-dots">
+      <span class="dot-red">
+      </span>
+      <span class="dot-amber">
+      </span>
+      <span class="dot-green">
+      </span>
+     </div>
+     <span class="terminal-title">
+      contact.json
+     </span>
+    </div>
+    <div class="terminal-body contact-json">
+     <div class="terminal-line prompt-line">
+      ➜ ~ cat contact.json
+     </div>
+     <pre>{
+  <span class="key">"email"</span>:    "<a class="str no-arrow" href="mailto:hello@abubakkar.dev">hello@abubakkar.dev</a>",
+  <span class="key">"phone"</span>:    "<a class="str no-arrow" href="tel:+923241851476">+92 324 1851476</a>",
   <span class="key">"location"</span>: "<span class="str">Lahore, Pakistan</span>",
-  <span class="key">"github"</span>:   "<a href="https://github.com/Innocent-Developer" class="str no-arrow" target="_blank" rel="noopener me">github.com/Innocent-Developer</a>",
-  <span class="key">"linkedin"</span>: "<a href="https://www.linkedin.com/in/mughal-abubakkar" class="str no-arrow" target="_blank" rel="noopener">linkedin.com/in/mughal-abubakkar</a>"
+  <span class="key">"github"</span>:   "<a class="str no-arrow" href="https://github.com/Innocent-Developer" rel="noopener me" target="_blank">github.com/Innocent-Developer</a>",
+  <span class="key">"linkedin"</span>: "<a class="str no-arrow" href="https://www.linkedin.com/in/mughal-abubakkar" rel="noopener" target="_blank">linkedin.com/in/mughal-abubakkar</a>"
 }</pre>
-          </div>
-        </div>
-
-        <div class="terminal">
-          <div class="terminal-titlebar">
-            <div class="terminal-dots">
-              <span class="dot-red"></span>
-              <span class="dot-amber"></span>
-              <span class="dot-green"></span>
-            </div>
-            <span class="terminal-title">message_session  interactive</span>
-          </div>
-          <div class="terminal-body">
-            <form class="contact-form" data-contact-form action="https://api.web3forms.com/submit" method="POST" novalidate>
+    </div>
+   </div>
+   <div class="terminal">
+    <div class="terminal-titlebar">
+     <div class="terminal-dots">
+      <span class="dot-red">
+      </span>
+      <span class="dot-amber">
+      </span>
+      <span class="dot-green">
+      </span>
+     </div>
+     <span class="terminal-title">
+      message_session  interactive
+     </span>
+    </div>
+    <div class="terminal-body">
+     <form class="contact-form" data-contact-form action="https://api.web3forms.com/submit" method="POST" novalidate>
               <input type="hidden" name="access_key" value="807bb29c-f14d-4b96-8b45-c7b0bb066287">
               <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off">
               <div class="form-group">
@@ -485,84 +1548,152 @@
               </div>
               <button type="submit" class="btn-cmd">$ ./send_message.sh<span class="btn-cursor">▊</span></button>
             </form>
-            <div class="form-success" data-form-success></div>
-          </div>
-        </div>
-      </div>
-      <a href="contact.html" class="section-link no-arrow">$ ./view_full_contact.sh →</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="terminal footer-terminal">
-        <div class="terminal-titlebar">
-          <div class="terminal-dots">
-            <span class="dot-red"></span>
-            <span class="dot-amber"></span>
-            <span class="dot-green"></span>
-          </div>
-          <span class="terminal-title">footer.sh  ~/abubakkar</span>
-        </div>
-        <div class="terminal-body footer-body">
-          <div class="footer-grid">
-            <div class="footer-col footer-brand">
-              <p class="footer-logo">➜ ~/abubakkar</p>
-              <p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
-              <p class="footer-meta"><span class="footer-status">●</span> Open to remote &amp; freelance</p>
-            </div>
-            <nav class="footer-col" aria-label="Footer navigation">
-              <h3 class="footer-heading">Pages</h3>
-              <ul class="footer-links">
-                <li><a href="/" class="no-arrow">home</a></li>
-                <li><a href="about.html" class="no-arrow">about</a></li>
-                <li><a href="skills.html" class="no-arrow">skills</a></li>
-                <li><a href="projects.html" class="no-arrow">projects</a></li>
-                <li><a href="services.html" class="no-arrow">services</a></li>
-                <li><a href="experience.html" class="no-arrow">experience</a></li>
-                <li><a href="reviews.html" class="no-arrow">reviews</a></li>
-                <li><a href="blog/index.html" class="no-arrow">blog</a></li>
-                <li><a href="contact.html" class="no-arrow">contact</a></li>
-                <li><a href="hire-best-software-developer-lahore.html" class="no-arrow">best developer Lahore</a></li>
-                <li><a href="hire-backend-developer-lahore.html" class="no-arrow">backend developer Lahore</a></li>
-                <li><a href="hire-nodejs-developer-pakistan.html" class="no-arrow">Node.js developer Pakistan</a></li>
-              </ul>
-            </nav>
-            <div class="footer-col">
-              <h3 class="footer-heading">Contact</h3>
-              <ul class="footer-links">
-                <li><a href="mailto:hello@abubakkar.dev" class="no-arrow">hello@abubakkar.dev</a></li>
-                <li><a href="tel:+923241851476" class="no-arrow">+92 324 1851476</a></li>
-                <li><a href="contact.html" class="no-arrow">Get in touch →</a></li>
-                <li><a href="assets/cv.pdf" class="no-arrow" target="_blank" rel="noopener">Download CV</a></li>
-              </ul>
-            </div>
-            <div class="footer-col">
-              <h3 class="footer-heading">Connect</h3>
-              <div class="footer-socials">
-                <a href="https://github.com/Innocent-Developer" class="footer-social-chip no-arrow" target="_blank" aria-label="GitHub" rel="noopener me">GitHub</a>
-                <a href="https://www.linkedin.com/in/mughal-abubakkar" class="footer-social-chip no-arrow" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
-                <a href="https://www.instagram.com/abubakkar.dev/" class="footer-social-chip no-arrow" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-                <a href="mailto:hello@abubakkar.dev" class="footer-social-chip no-arrow" aria-label="Email">Email</a>
-              </div>
-              <div class="footer-pinstack">
-                <a href="https://www.pinstack.cc/product/abubakkar-sajid-full-stack-backend-saas-builder?utm_source=pinstack&amp;utm_medium=pinstack_badge&amp;utm_campaign=badge&amp;utm_content=abubakkar-sajid-full-stack-backend-saas-builder" class="no-arrow footer-pinstack-badge" target="_blank" rel="noopener noreferrer">
-                  <img src="https://www.pinstack.cc/api/badge/abubakkar-sajid-full-stack-backend-saas-builder?theme=dark" alt="Featured on Pinstack — Abubakkar Sajid - Full-Stack &amp; Backend SaaS Builder" width="250" height="54" loading="lazy" decoding="async" />
-                </a>
-              </div>
-
-            </div>
-          </div>
-          <div class="footer-bottom">
-            <p class="footer-copy">© 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS</p>
-            <a href="#" class="back-to-top no-arrow">▲ back to top</a>
-          </div>
-        </div>
-      </div>
+     <div class="form-success" data-form-success="">
+     </div>
     </div>
-  </footer>
+   </div>
+  </div>
+  <a class="section-link no-arrow" href="contact.html">
+   $ ./view_full_contact.sh →
+  </a>
+ </section>
+</main>
 
-  <div class="modal-overlay" data-modal role="dialog" aria-label="Daily cipher">
+<footer class="site-footer">
+ <div class="container">
+  <div class="terminal footer-terminal">
+   <div class="terminal-titlebar">
+    <div class="terminal-dots">
+     <span class="dot-red">
+     </span>
+     <span class="dot-amber">
+     </span>
+     <span class="dot-green">
+     </span>
+    </div>
+    <span class="terminal-title">
+     footer.sh  ~/abubakkar
+    </span>
+   </div>
+   <div class="terminal-body footer-body">
+    <div class="footer-grid">
+     <div class="footer-col footer-brand">
+      <p class="footer-logo">
+       ➜ ~/abubakkar
+      </p>
+      <p class="footer-tagline">
+       Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.
+      </p>
+      <p class="footer-meta">
+       <span class="footer-status">
+        ●
+       </span>
+       Open to remote &amp; freelance
+      </p>
+     </div>
+     <nav aria-label="Footer navigation" class="footer-col">
+      <h3 class="footer-heading">
+       Pages
+      </h3>
+      <ul class="footer-links">
+       <li>
+        <a class="no-arrow" href="/">
+         home
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="about.html">
+         about
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="skills.html">
+         skills
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="projects.html">
+         projects
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="experience.html">
+         experience
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="blog/index.html">
+         blog
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="contact.html">
+         contact
+        </a>
+       </li>
+      </ul>
+     </nav>
+     <div class="footer-col">
+      <h3 class="footer-heading">
+       Contact
+      </h3>
+      <ul class="footer-links">
+       <li>
+        <a class="no-arrow" href="mailto:hello@abubakkar.dev">
+         hello@abubakkar.dev
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="tel:+923241851476">
+         +92 324 1851476
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="contact.html">
+         Get in touch →
+        </a>
+       </li>
+       <li>
+        <a class="no-arrow" href="assets/cv.pdf" rel="noopener" target="_blank">
+         Download CV
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-col">
+      <h3 class="footer-heading">
+       Connect
+      </h3>
+      <div class="footer-socials">
+       <a aria-label="GitHub" class="footer-social-chip no-arrow" href="https://github.com/Innocent-Developer" rel="noopener me" target="_blank">
+        GitHub
+       </a>
+       <a aria-label="LinkedIn" class="footer-social-chip no-arrow" href="https://www.linkedin.com/in/mughal-abubakkar" rel="noopener" target="_blank">
+        LinkedIn
+       </a>
+       <a aria-label="Instagram" class="footer-social-chip no-arrow" href="https://www.instagram.com/abubakkar.dev/" rel="noopener" target="_blank">
+        Instagram
+       </a>
+       <a aria-label="Email" class="footer-social-chip no-arrow" href="mailto:hello@abubakkar.dev">
+        Email
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <p class="footer-copy">
+      © 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS
+     </p>
+     <a class="back-to-top no-arrow" href="#">
+      ▲ back to top
+     </a>
+    </div>
+   </div>
+  </div>
+ </div>
+</footer>
+
+<div class="modal-overlay" data-modal role="dialog" aria-label="Daily cipher">
     <div class="modal">
       <div class="modal-header">
         <span class="terminal-title">daily_cipher.sh</span>
@@ -584,5 +1715,6 @@
   <script src="js/terminal.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/projects.js" defer></script>
+  <script src="js/projects-scroll.js" defer></script>
 </body>
 </html>
