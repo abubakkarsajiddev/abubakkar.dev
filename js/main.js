@@ -26,13 +26,14 @@
     var page = path.split('/').pop() || 'index.html';
     if (page === '' || page === '/') page = 'index.html';
     var inBlog = path.indexOf('/blog') !== -1 || path.indexOf('\\blog') !== -1;
+    var inProjects = path.indexOf('/projects/') !== -1;
 
     links.forEach(function (link) {
       var href = link.getAttribute('href');
       if (!href) return;
-      var linkPage = href.split('/').pop();
+      var linkPage = href.split('/').pop() || 'index.html';
       var isBlogLink = href.indexOf('blog') !== -1;
-      var active = isBlogLink ? inBlog : linkPage === page;
+      var active = isBlogLink ? inBlog : linkPage === 'projects.html' ? (inProjects || linkPage === page) : linkPage === page;
 
       if (active) {
         link.classList.add('active');
@@ -135,44 +136,63 @@
 
   /* ===== Home Hero ===== */
   function initHomeHero() {
-    var container = document.querySelector('[data-hero-terminal]');
+    var container = document.querySelector('[data-hero-animation]');
     if (!container) return;
 
-    var sequence = [
-      { type: 'command', text: '➜ ~ whoami' },
-      { type: 'output', text: 'Abubakkar Sajid' },
-      { type: 'blank', text: '' },
-      { type: 'command', text: '➜ ~ cat /etc/profile' },
-      { type: 'output', text: 'Full-Stack Developer · Backend & SaaS Builder' },
-      { type: 'blank', text: '' },
-      { type: 'command', text: '➜ ~ ./abubakkar --stats' },
-      { type: 'output', text: '30+ projects shipped · 10+ SaaS/products built · 3+ years production' },
-      { type: 'blank', text: '' },
-      { type: 'command', text: '➜ ~ ./abubakkar --location' },
-      { type: 'output', text: 'Lahore, Pakistan | Open to Remote & Freelance' },
-      { type: 'blank', text: '' },
-      { type: 'command', text: '➜ ~ ./abubakkar --stack --core' },
-      {
-        type: 'output',
-        text: 'Node.js · Express · MongoDB · React · Next.js · TypeScript · FastAPI'
-      },
-      { type: 'blank', text: '' },
-      {
-        type: 'html',
-        text:
-          '<span class="hero-actions-line">' +
-          '<a href="assets/cv.pdf" class="btn-cmd btn-cmd--primary no-arrow" target="_blank" rel="noopener">[ Open Resume ]</a>' +
-          '<a href="https://www.linkedin.com/in/mughal-abubakkar" class="no-arrow" target="_blank" rel="noopener">LinkedIn</a>' +
-          '<a href="https://github.com/Innocent-Developer" class="no-arrow" target="_blank" rel="noopener">GitHub</a>' +
-          '</span>',
-        delay: 400
-      }
-    ];
+    clearTimeout(window.heroRevealFallback);
+    var motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (motion.matches) { container.classList.remove('is-typing'); return; }
+    var commands = Array.from(container.querySelectorAll('.hero-command'));
+    var frame;
+    var index = 0;
+    var started;
+    var phase = 'typing';
+    var typed;
+    container.classList.add('is-typing');
 
-    T.typeSequence(sequence, container, 35).then(function () {
-      var lastLine = container.lastElementChild;
-      if (lastLine) T.addCursor(lastLine);
-    });
+    function finish() {
+      cancelAnimationFrame(frame);
+      container.classList.remove('is-typing');
+      container.querySelectorAll('.hero-typed').forEach(function (el) { el.remove(); });
+      commands.forEach(function (el) { el.classList.remove('is-active'); });
+      motion.removeEventListener('change', finish);
+      window.removeEventListener('pagehide', finish);
+    }
+
+    function tick(now) {
+      if (started === undefined) started = now;
+      var command = commands[index];
+      var source = command.firstElementChild;
+      if (!typed) {
+        typed = document.createElement('span');
+        typed.className = 'hero-typed';
+        typed.setAttribute('aria-hidden', 'true');
+        command.appendChild(typed);
+        command.classList.add('is-shown', 'is-active');
+      }
+      var elapsed = now - started;
+      var duration = source.textContent.length * 28;
+      if (phase === 'typing') {
+        var text = source.textContent.slice(0, Math.floor(elapsed / 28));
+        if (typed.textContent !== text) typed.textContent = text;
+        if (elapsed >= duration + 160) {
+          command.nextElementSibling.classList.add('is-shown');
+          command.classList.remove('is-active');
+          phase = 'pause';
+          started = now;
+        }
+      } else if (elapsed >= 220) {
+        index++;
+        typed = null;
+        started = now;
+        phase = 'typing';
+        if (index === commands.length) { finish(); return; }
+      }
+      frame = requestAnimationFrame(tick);
+    }
+    motion.addEventListener('change', finish);
+    window.addEventListener('pagehide', finish);
+    frame = requestAnimationFrame(tick);
   }
 
   /* ===== Daily Cipher Modal ===== */
@@ -431,143 +451,6 @@
     });
   }
 
-  /* ===== Profile dashview (ASCII convert animation) ===== */
-  function initProfilePreview() {
-    var out = document.querySelector('[data-profile-ascii]');
-    var status = document.querySelector('[data-profile-status]');
-    var srcImg = document.querySelector('[data-profile-src]');
-    if (!out || !srcImg) return;
-
-    // Light → dark ramp (dash-heavy terminal look)
-    var RAMP = '  ..--==++**##%%@@';
-
-    function brightness(r, g, b) {
-      return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-    }
-
-    function imageToLines(img, cols, rows) {
-      var canvas = document.createElement('canvas');
-      canvas.width = cols;
-      canvas.height = rows;
-      var ctx = canvas.getContext('2d', { willReadFrequently: true });
-      if (!ctx) return [];
-
-      var iw = img.naturalWidth || img.width;
-      var ih = img.naturalHeight || img.height;
-      // Cover-crop, bias up slightly for face
-      var scale = Math.max(cols / iw, rows / ih);
-      var sw = cols / scale;
-      var sh = rows / scale;
-      var sx = (iw - sw) / 2;
-      var sy = Math.max(0, (ih - sh) * 0.12);
-
-      ctx.imageSmoothingEnabled = true;
-      ctx.imageSmoothingQuality = 'high';
-      ctx.fillStyle = '#0A0E0D';
-      ctx.fillRect(0, 0, cols, rows);
-      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, cols, rows);
-
-      var data = ctx.getImageData(0, 0, cols, rows).data;
-      var vals = new Float32Array(cols * rows);
-      var min = 1;
-      var max = 0;
-      var y;
-      var x;
-      var idx;
-      var b;
-
-      for (y = 0; y < rows; y++) {
-        for (x = 0; x < cols; x++) {
-          idx = (y * cols + x) * 4;
-          // Invert: dark features → dense chars
-          b = 1 - brightness(data[idx], data[idx + 1], data[idx + 2]);
-          vals[y * cols + x] = b;
-          if (b < min) min = b;
-          if (b > max) max = b;
-        }
-      }
-
-      var range = Math.max(0.08, max - min);
-      var lines = [];
-      var t;
-      var ch;
-
-      for (y = 0; y < rows; y++) {
-        var row = '';
-        for (x = 0; x < cols; x++) {
-          t = (vals[y * cols + x] - min) / range;
-          // Mild contrast curve so face edges read clearly
-          t = Math.pow(Math.min(1, Math.max(0, t)), 0.85);
-          ch = RAMP[Math.min(RAMP.length - 1, Math.floor(t * (RAMP.length - 1)))];
-          row += ch;
-        }
-        lines.push(row);
-      }
-      return lines;
-    }
-
-    function render(lines, instant) {
-      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduced || instant) {
-        out.textContent = lines.join('\n');
-        if (status) status.textContent = '✔ rendered dashview · ' + lines[0].length + '×' + lines.length;
-        return;
-      }
-
-      var i = 0;
-      out.textContent = '';
-      function step() {
-        if (i >= lines.length) {
-          if (status) status.textContent = '✔ rendered dashview · ' + lines[0].length + '×' + lines.length;
-          return;
-        }
-        out.textContent += (i ? '\n' : '') + lines[i];
-        i += 1;
-        window.setTimeout(step, 12);
-      }
-      step();
-    }
-
-    function run(instant) {
-      window.requestAnimationFrame(function () {
-        var pane = out.closest('.hero-ascii-pane');
-        var paneW = pane && pane.clientWidth > 40 ? pane.clientWidth - 28 : 320;
-        var w = window.innerWidth;
-        // Fit largest readable grid into the pane (~0.6em char width)
-        var cols = Math.max(38, Math.min(w < 480 ? (w < 360 ? 44 : 52) : 72, Math.floor(paneW / 5.2)));
-        var rows = Math.round(cols * 0.58);
-        var fontPx = Math.max(5.5, Math.min(10.5, paneW / cols));
-        out.style.fontSize = fontPx + 'px';
-        var lines = imageToLines(srcImg, cols, rows);
-        if (!lines.length) {
-          if (status) status.textContent = '✘ error: could not convert image';
-          return;
-        }
-        render(lines, instant);
-      });
-    }
-
-    if (srcImg.complete && srcImg.naturalWidth) {
-      run(false);
-    } else {
-      srcImg.addEventListener('load', function () { run(false); });
-      srcImg.addEventListener('error', function () {
-        if (status) status.textContent = '✘ error: profile.png not found';
-        out.textContent = '[ image missing ]';
-      });
-    }
-
-    var resizeTimer;
-    window.addEventListener('resize', function () {
-      clearTimeout(resizeTimer);
-      resizeTimer = setTimeout(function () {
-        if (srcImg.complete && srcImg.naturalWidth) {
-          run(true);
-        }
-      }, 150);
-    });
-  }
-
   /* ===== Init ===== */
   document.addEventListener('DOMContentLoaded', function () {
     initActiveNav();
@@ -575,7 +458,6 @@
     initBootLines();
     initScrollReveals();
     initHomeHero();
-    initProfilePreview();
     initDailyCipher();
     initAskScroll();
     toastApi = initToast();

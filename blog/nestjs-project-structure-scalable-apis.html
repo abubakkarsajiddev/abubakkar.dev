@@ -5,17 +5,120 @@
   <title>NestJS Project Structure for Scalable APIs | Guide</title>
   <meta name="description" content="A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules.">
   <link rel="canonical" href="https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="author" content="Abubakkar Sajid"><meta name="theme-color" content="#0A0E0D">
-  <meta property="og:type" content="article"><meta property="og:site_name" content="Abubakkar Sajid - Full-Stack &amp; Backend Developer"><meta property="og:title" content="NestJS Project Structure for Scalable APIs"><meta property="og:description" content="A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules."><meta property="og:url" content="https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"><meta property="og:image" content="https://www.abubakkar.dev/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Abubakkar Sajid developer portfolio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NestJS Project Structure for Scalable APIs"><meta name="twitter:description" content="Organize NestJS modules around business capabilities, with maintainable boundaries and testable dependencies."><meta name="twitter:image" content="https://www.abubakkar.dev/assets/og-image.png">
+  <meta property="og:type" content="article"><meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer"><meta property="og:title" content="NestJS Project Structure for Scalable APIs"><meta property="og:description" content="A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules."><meta property="og:url" content="https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"><meta property="og:image" content="https://www.abubakkar.dev/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Abubakkar Sajid developer portfolio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NestJS Project Structure for Scalable APIs"><meta name="twitter:description" content="Organize NestJS modules around business capabilities, with maintainable boundaries and testable dependencies."><meta name="twitter:image" content="https://www.abubakkar.dev/assets/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html#article","headline":"NestJS Project Structure for Scalable APIs: A Production Guide","description":"A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules.","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"},"datePublished":"2026-10-19","dateModified":"2026-10-19","author":{"@type":"Person","@id":"https://www.abubakkar.dev/#person","name":"Abubakkar Sajid","url":"https://www.abubakkar.dev/about.html"},"publisher":{"@id":"https://www.abubakkar.dev/#person"},"image":"https://www.abubakkar.dev/assets/og-image.png","articleSection":"Backend Engineering","inLanguage":"en"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.abubakkar.dev/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.abubakkar.dev/blog/index.html"},{"@type":"ListItem","position":3,"name":"NestJS Project Structure","item":"https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"}]}]}</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html",
+      "url": "https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html",
+      "name": "NestJS Project Structure for Scalable APIs | Guide",
+      "description": "A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html#article",
+      "headline": "NestJS Project Structure for Scalable APIs: A Production Guide",
+      "description": "A production-minded NestJS project structure for growing APIs, with clear module boundaries, DTO validation, persistence, tests, and dependency rules.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"
+      },
+      "datePublished": "2026-10-19",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "NestJS Project Structure for Scalable APIs: A Production Guide",
+          "item": "https://www.abubakkar.dev/blog/nestjs-project-structure-scalable-apis.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 </head>
-<body>
-<header class="site-header"><div class="header-inner"><a href="../index.html" class="logo no-arrow">➜ ~/abubakkar</a><nav class="nav-desktop" aria-label="Main navigation"><a href="../about.html" class="nav-link no-arrow">/about</a><a href="../skills.html" class="nav-link no-arrow">/skills</a><a href="../projects.html" class="nav-link no-arrow">/projects</a><a href="../services.html" class="nav-link no-arrow">/services</a><a href="../experience.html" class="nav-link no-arrow">/experience</a><a href="../reviews.html" class="nav-link no-arrow">/reviews</a><a href="index.html" class="nav-link no-arrow">/blog</a><a href="../contact.html" class="nav-link no-arrow">/contact</a></nav><div class="header-actions"><a href="../contact.html" class="btn-cmd btn-cmd--primary btn-cmd--hire no-arrow">$ ./hire_me.sh<span class="btn-cursor">▊</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">[≡]</button></div></div><nav class="nav-mobile" aria-label="Mobile navigation"><div class="nav-mobile-prompt">➜ ~ ls ~/pages</div><a href="../about.html">about.html</a><a href="../skills.html">skills.html</a><a href="../projects.html">projects.html</a><a href="../services.html">services.html</a><a href="../experience.html">experience.html</a><a href="../reviews.html">reviews.html</a><a href="index.html">blog/index.html</a><a href="../contact.html">contact.html</a></nav></header>
-<main class="container page-main blog-article-main"><section class="section" data-reveal><h2 class="section-heading">▤ blog <span class="comment">// Article</span></h2><div class="terminal blog-article-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">cat article.md</span></div><div class="terminal-body blog-article-body"><nav class="blog-breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> <span aria-hidden="true">/</span> <a href="index.html">Blog</a> <span aria-hidden="true">/</span> <span>NestJS Project Structure</span></nav>
-<header class="blog-article-header"><div class="blog-meta-row"><span class="blog-meta">NestJS · Backend · Oct 19, 2026</span><span class="blog-read-time">10 min read</span></div><h1 id="article-title" class="blog-article-title">NestJS Project Structure for Scalable APIs: A Production Guide</h1><p class="blog-excerpt">A scalable NestJS repository groups code around business capabilities, keeps HTTP concerns at the edge, and makes persistence and external services explicit dependencies. Start with a modular monolith; split deployment only when there is a concrete operational reason.</p><p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Full Stack Developer</p></header>
-<article class="blog-prose">
+<body><a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a href="/" class="logo no-arrow">➜ ~/abubakkar</a><nav class="nav-desktop" aria-label="Main navigation"><a href="../about.html" class="nav-link no-arrow">/about</a><a href="../skills.html" class="nav-link no-arrow">/skills</a><a href="../projects.html" class="nav-link no-arrow">/projects</a><a href="../services.html" class="nav-link no-arrow">/services</a><a href="../experience.html" class="nav-link no-arrow">/experience</a><a href="../reviews.html" class="nav-link no-arrow">/reviews</a><a href="index.html" class="nav-link no-arrow">/blog</a><a href="../contact.html" class="nav-link no-arrow">/contact</a></nav>
+<div class="header-actions"><a href="../contact.html" class="btn-cmd btn-cmd--primary btn-cmd--hire no-arrow">$ ./hire_me.sh<span class="btn-cursor">▊</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">[≡]</button></div></div><nav class="nav-mobile" aria-label="Mobile navigation"><div class="nav-mobile-prompt">➜ ~ ls ~/pages</div><a href="../about.html">about.html</a><a href="../skills.html">skills.html</a><a href="../projects.html">projects.html</a><a href="../services.html">services.html</a><a href="../experience.html">experience.html</a><a href="../reviews.html">reviews.html</a><a href="index.html">blog/index.html</a><a href="../contact.html">contact.html</a></nav>
+</header>
+<main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">NestJS Project Structure for Scalable APIs: A Production Guide</span></nav>
+<section class="section" data-reveal><p class="section-heading">▤ blog <span class="comment">// Article</span></p>
+<div class="terminal blog-article-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">cat article.md</span></div><div class="terminal-body blog-article-body">
+<header class="blog-article-header"><div class="blog-meta-row"><span class="blog-meta">NestJS · Backend · Oct 19, 2026</span><span class="blog-read-time">11 min read</span></div><h1 id="article-title" class="blog-article-title">NestJS Project Structure for Scalable APIs: A Production Guide</h1>
+<p class="blog-excerpt">A scalable NestJS repository groups code around business capabilities, keeps HTTP concerns at the edge, and makes persistence and external services explicit dependencies. Start with a modular monolith; split deployment only when there is a concrete operational reason.</p>
+<p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
+</header>
+<article class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#start-with-a-modular-monolith">Start with a modular monolith</a></li><li><a href="#define-what-belongs-in-each-layer">Define what belongs in each layer</a></li><li><a href="#keep-dependency-direction-visible">Keep dependency direction visible</a></li><li><a href="#make-validation-and-security-cross-cutting">Make validation and security cross-cutting</a></li><li><a href="#configuration-errors-and-observability">Configuration, errors, and observability</a></li><li><a href="#test-at-the-boundary-that-matters">Test at the boundary that matters</a></li><li><a href="#how-to-evolve-the-layout">How to evolve the layout</a></li><li><a href="#organize-shared-infrastructure-without-creating-a-dependency-knot">Organize shared infrastructure without creating a dependency knot</a></li><li><a href="#handle-transactions-and-external-side-effects-deliberately">Handle transactions and external side effects deliberately</a></li><li><a href="#version-contracts-and-generate-useful-api-documentation">Version contracts and generate useful API documentation</a></li><li><a href="#make-code-ownership-clear-as-the-application-grows">Make code ownership clear as the application grows</a></li><li><a href="#common-nestjs-structure-mistakes">Common NestJS structure mistakes</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#test-dependency-injection-without-starting-a-database">Test dependency injection without starting a database</a></li></ul></nav>
 <p>NestJS gives you modules, controllers, providers, dependency injection, and an opinionated application lifecycle. It does not decide your domain boundaries. A good structure makes it easy to find a feature, test its rules without booting the entire server, and change database or transport details without rewriting business policy. This guide assumes a TypeScript API using the standard Nest application model; adapt filenames to your team’s conventions. For foundational HTTP design, see <a href="understanding-restful-apis.html">REST API design</a>, and compare runtime choices in <a href="fastapi-vs-nodejs.html">FastAPI vs Node.js</a>.</p>
-<h2>Start with a modular monolith</h2><p>A single deployable application with clear internal modules is often the simplest system that scales organizationally. It preserves straightforward local development and transactions while allowing teams to own distinct areas. Microservices add network failures, deployment coordination, observability, and data ownership constraints; they are not a folder layout upgrade.</p>
+<h2 id="start-with-a-modular-monolith">Start with a modular monolith</h2>
+<p>A single deployable application with clear internal modules is often the simplest system that scales organizationally. It preserves straightforward local development and transactions while allowing teams to own distinct areas. Microservices add network failures, deployment coordination, observability, and data ownership constraints; they are not a folder layout upgrade.</p>
 <pre><code>src/
   main.ts
   app.module.ts
@@ -36,11 +139,17 @@
   health/
 test/</code></pre>
 <p>Feature folders are easier to navigate than global `controllers/`, `services/`, and `dto/` folders once the application has several domains. Keep shared code small: promote a utility only after more than one feature needs the same stable behavior. An unbounded `common/` folder often hides the real dependency graph.</p>
-<h2>Define what belongs in each layer</h2><h3>Modules compose; controllers translate</h3><p>A Nest module declares providers and imports the modules it depends on. A controller maps HTTP input to application operations and maps outcomes to HTTP responses. Keep controllers thin: parse route parameters, invoke an application service, and choose transport status codes. Avoid putting transactions, authorization rules, and multi-step business decisions in controllers.</p>
-<h3>Application services express use cases</h3><p>Use providers for coherent operations such as `CreateProject`, `InviteMember`, or `CancelSubscription`. They coordinate domain rules, persistence ports, and external integrations. Do not create a generic service that mirrors every ORM method; that layer adds indirection without clarifying behavior.</p>
-<h3>Domain logic should not depend on Nest</h3><p>When rules are meaningful and likely to be tested independently, keep them in plain TypeScript types and functions. They should not import decorators, HTTP request objects, or ORM models. This boundary is useful, but do not turn every data structure into an elaborate domain-driven design hierarchy.</p>
-<h3>Persistence owns queries and mapping</h3><p>Repositories or focused persistence providers translate application needs into database operations. Use explicit methods such as `findVisibleProject(actor, id)` if that makes authorization and visibility part of the query. Avoid returning ORM entities directly as public API responses: map to response DTOs and prevent accidental leakage of fields.</p>
-<h2>Keep dependency direction visible</h2><p>Prefer inward calls: controllers call use cases; use cases depend on domain rules and explicit ports; infrastructure implements ports. For smaller systems, a service can inject a concrete repository directly. Introduce an interface token when you need a meaningful seam, such as swapping a provider, isolating a complex external boundary, or testing policy without network and database setup. Abstractions that merely duplicate one implementation add maintenance cost.</p>
+<h2 id="define-what-belongs-in-each-layer">Define what belongs in each layer</h2>
+<h3>Modules compose; controllers translate</h3>
+<p>A Nest module declares providers and imports the modules it depends on. A controller maps HTTP input to application operations and maps outcomes to HTTP responses. Keep controllers thin: parse route parameters, invoke an application service, and choose transport status codes. Avoid putting transactions, authorization rules, and multi-step business decisions in controllers.</p>
+<h3>Application services express use cases</h3>
+<p>Use providers for coherent operations such as `CreateProject`, `InviteMember`, or `CancelSubscription`. They coordinate domain rules, persistence ports, and external integrations. Do not create a generic service that mirrors every ORM method; that layer adds indirection without clarifying behavior.</p>
+<h3>Domain logic should not depend on Nest</h3>
+<p>When rules are meaningful and likely to be tested independently, keep them in plain TypeScript types and functions. They should not import decorators, HTTP request objects, or ORM models. This boundary is useful, but do not turn every data structure into an elaborate domain-driven design hierarchy.</p>
+<h3>Persistence owns queries and mapping</h3>
+<p>Repositories or focused persistence providers translate application needs into database operations. Use explicit methods such as `findVisibleProject(actor, id)` if that makes authorization and visibility part of the query. Avoid returning ORM entities directly as public API responses: map to response DTOs and prevent accidental leakage of fields.</p>
+<h2 id="keep-dependency-direction-visible">Keep dependency direction visible</h2>
+<p>Prefer inward calls: controllers call use cases; use cases depend on domain rules and explicit ports; infrastructure implements ports. For smaller systems, a service can inject a concrete repository directly. Introduce an interface token when you need a meaningful seam, such as swapping a provider, isolating a complex external boundary, or testing policy without network and database setup. Abstractions that merely duplicate one implementation add maintenance cost.</p>
 <pre><code>// projects.module.ts: feature composition boundary
 @Module({
   imports: [DatabaseModule, AccountsModule],
@@ -50,7 +159,8 @@ test/</code></pre>
 })
 export class ProjectsModule {}</code></pre>
 <p>Export only providers other modules actually need. If everything is exported, modules become labels rather than boundaries. Avoid circular imports as a signal to reconsider ownership; `forwardRef()` can resolve a framework wiring cycle, but persistent mutual knowledge usually indicates a domain boundary problem.</p>
-<h2>Make validation and security cross-cutting</h2><p>Use DTOs for external request shapes and configure validation globally so endpoints do not silently skip checks. A common Nest setup uses `ValidationPipe` with transformation and a whitelist; whether to reject non-whitelisted fields should be a deliberate API contract choice. Ensure nested DTOs and arrays are validated as well. DTO validation checks input shape, while authorization belongs at the operation or query boundary.</p>
+<h2 id="make-validation-and-security-cross-cutting">Make validation and security cross-cutting</h2>
+<p>Use DTOs for external request shapes and configure validation globally so endpoints do not silently skip checks. A common Nest setup uses `ValidationPipe` with transformation and a whitelist; whether to reject non-whitelisted fields should be a deliberate API contract choice. Ensure nested DTOs and arrays are validated as well. DTO validation checks input shape, while authorization belongs at the operation or query boundary.</p>
 <pre><code>// main.ts, illustrative global validation policy
 app.useGlobalPipes(new ValidationPipe({
   transform: true,
@@ -58,19 +168,72 @@ app.useGlobalPipes(new ValidationPipe({
   forbidNonWhitelisted: true,
 }));</code></pre>
 <p>Keep authentication guards and role checks consistent, but do not treat a role such as `user` as permission to access every record. Check ownership or membership for each object. Put secrets in deployment configuration, constrain outbound calls with timeouts, and use a shared rate limit store across replicas. The broader <a href="nodejs-api-security-best-practices.html">Node.js API security checklist</a> covers those controls.</p>
-<h2>Configuration, errors, and observability</h2><p>Load and validate environment configuration once at startup. Fail fast when a required database URL or signing key is missing; do not substitute a production default. Keep provider-specific configuration near its adapter, while centralizing validation and secret injection. Return consistent client errors and use exception filters only when they add stable mapping; never expose stack traces or database details in production responses.</p>
+<h2 id="configuration-errors-and-observability">Configuration, errors, and observability</h2>
+<p>Load and validate environment configuration once at startup. Fail fast when a required database URL or signing key is missing; do not substitute a production default. Keep provider-specific configuration near its adapter, while centralizing validation and secret injection. Return consistent client errors and use exception filters only when they add stable mapping; never expose stack traces or database details in production responses.</p>
 <p>Attach a request or trace identifier to logs, measure latency and error rates by route without logging secrets, and expose readiness separately from liveness. A readiness endpoint should reflect whether the instance can serve meaningful work, not just whether the event loop is alive. Avoid high-cardinality metric labels such as raw user IDs.</p>
-<h2>Test at the boundary that matters</h2><ul><li>Unit-test deterministic domain rules and application decisions.</li><li>Test controllers or HTTP paths for validation, guards, status codes, and serialization.</li><li>Use integration tests for repositories and migrations against a real compatible database.</li><li>Stub external provider boundaries for retry and timeout policy, then keep a small set of contract checks.</li></ul><p>Test authorization failures explicitly: a logged-in caller from one organization must not read another organization’s record. Mocking every provider can make tests fast but may hide ORM behavior; running everything end-to-end makes failures harder to localize.</p>
-<h2>How to evolve the layout</h2><p>Add a module when there is a capability with its own rules, data ownership, or lifecycle. Add a queue boundary when work can be asynchronous and the product can represent pending or failed work. Split a service when independent deployment, scaling, regulatory isolation, or team ownership outweighs the cost of network coordination. Keep the migration incremental: extract a clear module, define its API, and observe dependencies before moving it out of process.</p>
-<h2>Organize shared infrastructure without creating a dependency knot</h2><p>Put database connection setup, structured logging, and validated configuration in infrastructure modules with clear exports. Feature modules should depend on the narrow provider they use rather than importing the whole application module. Avoid injecting the HTTP request into low-level providers just to discover the current user; pass the actor and tenant explicitly to the operation so the dependency is visible and background jobs can call the same logic.</p><p>For request-scoped state such as correlation IDs, use a deliberate request context mechanism and understand the lifecycle implications. Request-scoped providers can propagate scope through dependent providers and add overhead; they are not a replacement for explicit business arguments. Keep context limited to cross-cutting metadata and do not make security-critical tenant access invisible.</p>
-<h2>Handle transactions and external side effects deliberately</h2><p>When a use case changes multiple rows, its transaction boundary should be visible in the application operation or a unit-of-work abstraction. Avoid opening a transaction in a controller and passing a raw ORM manager through unrelated modules. If the transaction also needs to send an email or publish an event, remember the database commit and external send cannot usually be atomic together. An outbox table or retryable job can prevent lost notifications, while idempotency keys protect duplicate processing.</p><p>Do not keep a database transaction open while waiting on a slow model API or payment provider. Persist an intermediate state, enqueue work, and represent pending or failed outcomes to the client when the task may outlive an HTTP request. A queue processor should be independently testable and should carry explicit tenant and actor context where needed.</p>
-<h2>Version contracts and generate useful API documentation</h2><p>Choose a versioning policy before clients depend on unstable shapes. NestJS supports URI, header, and media-type versioning; the right option depends on clients and infrastructure. Keep request DTOs and response models tied to the feature that owns the contract. When generating OpenAPI documentation, verify that examples and auth requirements match the deployed routes. Generated docs are a contract artifact, not proof that authorization or runtime behavior works.</p><p>For breaking changes, prefer additive migration where possible: introduce a new field or endpoint, support old and new clients during the transition, then remove obsolete behavior after usage and communication are handled. Keep error codes stable enough for clients to recover without parsing human-readable messages.</p>
-<h2>Make code ownership clear as the application grows</h2><p>A module boundary is useful when an engineer can answer three questions quickly: which feature owns this behavior, which providers may it call, and which tests verify its public behavior? A short README for a complex module can record invariants, external dependencies, and migration notes. Avoid maintaining a separate architecture diagram that no longer matches the imports; dependency rules enforced in code are stronger than documentation alone.</p><p>Organize tests next to the behavior when that helps navigation, or keep a centralized test directory if the team needs it. The key is predictable placement. Name tests after observable behavior rather than implementation details so refactoring a provider does not require renaming every test.</p>
+<h2 id="test-at-the-boundary-that-matters">Test at the boundary that matters</h2>
+<ul><li>Unit-test deterministic domain rules and application decisions.</li><li>Test controllers or HTTP paths for validation, guards, status codes, and serialization.</li><li>Use integration tests for repositories and migrations against a real compatible database.</li><li>Stub external provider boundaries for retry and timeout policy, then keep a small set of contract checks.</li></ul><p>Test authorization failures explicitly: a logged-in caller from one organization must not read another organization’s record. Mocking every provider can make tests fast but may hide ORM behavior; running everything end-to-end makes failures harder to localize.</p>
+<h2 id="how-to-evolve-the-layout">How to evolve the layout</h2>
+<p>Add a module when there is a capability with its own rules, data ownership, or lifecycle. Add a queue boundary when work can be asynchronous and the product can represent pending or failed work. Split a service when independent deployment, scaling, regulatory isolation, or team ownership outweighs the cost of network coordination. Keep the migration incremental: extract a clear module, define its API, and observe dependencies before moving it out of process.</p>
+<h2 id="organize-shared-infrastructure-without-creating-a-dependency-knot">Organize shared infrastructure without creating a dependency knot</h2>
+<p>Put database connection setup, structured logging, and validated configuration in infrastructure modules with clear exports. Feature modules should depend on the narrow provider they use rather than importing the whole application module. Avoid injecting the HTTP request into low-level providers just to discover the current user; pass the actor and tenant explicitly to the operation so the dependency is visible and background jobs can call the same logic.</p>
+<p>For request-scoped state such as correlation IDs, use a deliberate request context mechanism and understand the lifecycle implications. Request-scoped providers can propagate scope through dependent providers and add overhead; they are not a replacement for explicit business arguments. Keep context limited to cross-cutting metadata and do not make security-critical tenant access invisible.</p>
+<h2 id="handle-transactions-and-external-side-effects-deliberately">Handle transactions and external side effects deliberately</h2>
+<p>When a use case changes multiple rows, its transaction boundary should be visible in the application operation or a unit-of-work abstraction. Avoid opening a transaction in a controller and passing a raw ORM manager through unrelated modules. If the transaction also needs to send an email or publish an event, remember the database commit and external send cannot usually be atomic together. An outbox table or retryable job can prevent lost notifications, while idempotency keys protect duplicate processing.</p>
+<p>Do not keep a database transaction open while waiting on a slow model API or payment provider. Persist an intermediate state, enqueue work, and represent pending or failed outcomes to the client when the task may outlive an HTTP request. A queue processor should be independently testable and should carry explicit tenant and actor context where needed.</p>
+<h2 id="version-contracts-and-generate-useful-api-documentation">Version contracts and generate useful API documentation</h2>
+<p>Choose a versioning policy before clients depend on unstable shapes. NestJS supports URI, header, and media-type versioning; the right option depends on clients and infrastructure. Keep request DTOs and response models tied to the feature that owns the contract. When generating OpenAPI documentation, verify that examples and auth requirements match the deployed routes. Generated docs are a contract artifact, not proof that authorization or runtime behavior works.</p>
+<p>For breaking changes, prefer additive migration where possible: introduce a new field or endpoint, support old and new clients during the transition, then remove obsolete behavior after usage and communication are handled. Keep error codes stable enough for clients to recover without parsing human-readable messages.</p>
+<h2 id="make-code-ownership-clear-as-the-application-grows">Make code ownership clear as the application grows</h2>
+<p>A module boundary is useful when an engineer can answer three questions quickly: which feature owns this behavior, which providers may it call, and which tests verify its public behavior? A short README for a complex module can record invariants, external dependencies, and migration notes. Avoid maintaining a separate architecture diagram that no longer matches the imports; dependency rules enforced in code are stronger than documentation alone.</p>
+<p>Organize tests next to the behavior when that helps navigation, or keep a centralized test directory if the team needs it. The key is predictable placement. Name tests after observable behavior rather than implementation details so refactoring a provider does not require renaming every test.</p>
 <p>Global modules are convenient for configuration and logging, but they hide dependencies and make isolated testing harder. Prefer an explicit import in the module that needs a provider unless the dependency is truly universal and stable. Dynamic modules are useful when reusable infrastructure needs caller-supplied options; do not use them to make ordinary feature configuration harder to trace. A developer should be able to follow an injected provider from a feature module without searching through runtime magic.</p>
 <p>When a feature owns a public API but shares a core rule with another feature, expose a narrow application operation instead of exporting internal repositories. That keeps each module free to change its persistence details. For example, a billing feature may ask an accounts capability whether a tenant is active, but it should not query another module’s private tables directly. These boundaries also make later extraction possible if evidence supports running the capability separately.</p>
-<h2>Common NestJS structure mistakes</h2><ul><li>One global `AppService` that accumulates unrelated behavior.</li><li>A `common` module imported by every feature and then changed without ownership.</li><li>Controllers calling repositories directly, bypassing authorization and use-case rules.</li><li>Leaking ORM entities and internal exception messages into API responses.</li><li>Creating interfaces for every provider before a real substitution or test seam exists.</li><li>Splitting into microservices to compensate for unclear module ownership.</li></ul>
-<h2>Frequently asked questions</h2><h3>Should each feature have its own module?</h3><p>Usually, if it owns a cohesive capability or dependency set. Tiny CRUD endpoints can share a module when they genuinely belong together. Reorganize around change and ownership, not a fixed module count.</p><h3>Should I use clean architecture with NestJS?</h3><p>Use its dependency-direction ideas where they protect valuable business rules or external boundaries. A small CRUD application may need only modules, services, DTOs, and repositories. Let complexity justify additional layers.</p><h3>Where should shared DTOs go?</h3><p>Keep request and response contracts with the owning feature. Share a type only when it is a real cross-feature contract; a shared folder can otherwise couple otherwise independent endpoints.</p>
+<h2 id="common-nestjs-structure-mistakes">Common NestJS structure mistakes</h2>
+<ul><li>One global `AppService` that accumulates unrelated behavior.</li><li>A `common` module imported by every feature and then changed without ownership.</li><li>Controllers calling repositories directly, bypassing authorization and use-case rules.</li><li>Leaking ORM entities and internal exception messages into API responses.</li><li>Creating interfaces for every provider before a real substitution or test seam exists.</li><li>Splitting into microservices to compensate for unclear module ownership.</li></ul>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>Should each feature have its own module?</h3>
+<p>Usually, if it owns a cohesive capability or dependency set. Tiny CRUD endpoints can share a module when they genuinely belong together. Reorganize around change and ownership, not a fixed module count.</p>
+<h3>Should I use clean architecture with NestJS?</h3>
+<p>Use its dependency-direction ideas where they protect valuable business rules or external boundaries. A small CRUD application may need only modules, services, DTOs, and repositories. Let complexity justify additional layers.</p>
+<h3>Where should shared DTOs go?</h3>
+<p>Keep request and response contracts with the owning feature. Share a type only when it is a real cross-feature contract; a shared folder can otherwise couple otherwise independent endpoints.</p>
 <p>If you are planning an API or SaaS backend, see my <a href="../services.html">backend engineering services</a>, explore <a href="../projects.html">portfolio projects</a>, or <a href="../contact.html">talk through your architecture</a>. Related reading: <a href="multi-tenant-saas-architecture-postgresql.html">tenant boundaries in SaaS</a> and <a href="nodejs-api-security-best-practices.html">production API security</a>.</p>
-</article><footer class="blog-article-actions"><a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a><a href="../contact.html" class="btn-cmd btn-cmd--primary no-arrow">$ ./discuss_architecture.sh</a></footer></div></div></section></main>
-<footer class="site-footer"><div class="container"><div class="terminal footer-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">footer.sh  ~/abubakkar</span></div><div class="terminal-body footer-body"><div class="footer-grid"><div class="footer-col footer-brand"><p class="footer-logo">➜ ~/abubakkar</p><p class="footer-tagline">Full-stack developer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p><p class="footer-meta">● Open to remote &amp; freelance</p></div><nav class="footer-col" aria-label="Footer navigation"><h3 class="footer-heading">Pages</h3><ul class="footer-links"><li><a href="../index.html" class="no-arrow">home</a></li><li><a href="../about.html" class="no-arrow">about</a></li><li><a href="../projects.html" class="no-arrow">projects</a></li><li><a href="../services.html" class="no-arrow">services</a></li><li><a href="index.html" class="no-arrow">blog</a></li><li><a href="../contact.html" class="no-arrow">contact</a></li></ul></nav><div class="footer-col"><h3 class="footer-heading">Contact</h3><ul class="footer-links"><li><a href="mailto:hello@abubakkar.dev" class="no-arrow">hello@abubakkar.dev</a></li><li><a href="../contact.html" class="no-arrow">Get in touch →</a></li></ul></div></div><div class="footer-bottom"><p class="footer-copy">© 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS</p><a href="#" class="back-to-top no-arrow">▲ back to top</a></div></div></div></div></footer><div class="toast" data-toast role="status" aria-live="polite"><span class="toast-message" data-toast-message></span><button type="button" class="toast-dismiss">[dismiss]</button></div><script src="../js/terminal.js" defer></script><script src="../js/main.js" defer></script>
-</body></html>
+<h2 id="test-dependency-injection-without-starting-a-database">Test dependency injection without starting a database</h2>
+<p>A provider boundary should make failure behavior easy to exercise. In a Jest test inside an existing NestJS project, override the adapter token with a controlled fake. This verifies orchestration; it does not establish that SQL queries or migrations work. Keep a separate integration suite against a disposable database.</p>
+<pre><code>import { Test } from &#x27;@nestjs/testing&#x27;;
+import { Inject, Injectable } from &#x27;@nestjs/common&#x27;;
+
+const ORDERS = Symbol(&#x27;ORDERS&#x27;);
+interface Orders { countForTenant(tenantId: string): Promise&lt;number&gt;; }
+@Injectable()
+class OrderService {
+  constructor(@Inject(ORDERS) private readonly orders: Orders) {}
+  count(tenantId: string) { return this.orders.countForTenant(tenantId); }
+}
+
+it(&#x27;passes tenant context to the repository&#x27;, async () =&gt; {
+  const fake = { countForTenant: jest.fn().mockResolvedValue(2) };
+  const module = await Test.createTestingModule({
+    providers: [OrderService, { provide: ORDERS, useValue: fake }],
+  }).compile();
+  try {
+    expect(await module.get(OrderService).count(&#x27;tenant-a&#x27;)).toBe(2);
+    expect(fake.countForTenant).toHaveBeenCalledWith(&#x27;tenant-a&#x27;);
+  } finally { await module.close(); }
+});</code></pre>
+<p>Production checks should include a rejected cross-tenant request, DTO validation, a unique-key conflict and a dependency timeout. Export only providers other modules need. Keep request authorization in guards and business ownership constraints in the service/repository boundary. See <a href="https://docs.nestjs.com/fundamentals/testing">NestJS testing documentation</a>.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="nodejs-api-security-best-practices.html">Node.js API Security: 15 Production Best Practices for 2026</a></li><li><a href="redis-caching-nodejs-guide.html">Redis Caching in Node.js: TTL, Invalidation &amp; Scaling</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+</article>
+<footer class="blog-article-actions"><a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a><a href="../contact.html" class="btn-cmd btn-cmd--primary no-arrow">$ ./discuss_architecture.sh</a></footer></div></div></section></main>
+<footer class="site-footer"><div class="container"><div class="terminal footer-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">footer.sh  ~/abubakkar</span></div><div class="terminal-body footer-body"><div class="footer-grid"><div class="footer-col footer-brand"><p class="footer-logo">➜ ~/abubakkar</p>
+<p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+<p class="footer-meta">● Open to remote &amp; freelance</p>
+</div><nav class="footer-col" aria-label="Footer navigation"><h3 class="footer-heading">Pages</h3>
+<ul class="footer-links"><li><a href="/" class="no-arrow">home</a></li><li><a href="../about.html" class="no-arrow">about</a></li><li><a href="../projects.html" class="no-arrow">projects</a></li><li><a href="../services.html" class="no-arrow">services</a></li><li><a href="index.html" class="no-arrow">blog</a></li><li><a href="../contact.html" class="no-arrow">contact</a></li></ul></nav>
+<div class="footer-col"><h3 class="footer-heading">Contact</h3>
+<ul class="footer-links"><li><a href="mailto:hello@abubakkar.dev" class="no-arrow">hello@abubakkar.dev</a></li><li><a href="../contact.html" class="no-arrow">Get in touch →</a></li></ul></div></div><div class="footer-bottom"><p class="footer-copy">© 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS</p>
+<a href="#" class="back-to-top no-arrow">▲ back to top</a></div></div></div></div></footer><div class="toast" data-toast role="status" aria-live="polite"><span class="toast-message" data-toast-message></span><button type="button" class="toast-dismiss">[dismiss]</button></div><script src="../js/terminal.js" defer></script><script src="../js/main.js" defer></script>
+<script src="../js/blog.js" defer></script></body></html>

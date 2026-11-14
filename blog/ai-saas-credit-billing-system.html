@@ -12,26 +12,26 @@
 
     gtag('config', 'G-BK5LXS2MRH');
   </script>
-  <title>AI SaaS Credit Billing: Schema, Reservations &amp; Usage Tracking</title>
-  <meta name="description" content="Design an AI SaaS credit billing system with PostgreSQL wallets, atomic reservations, usage metering, idempotent settlement, refunds and an audit ledger.">
+  <title>AI SaaS Credit Billing: PostgreSQL &amp; Stripe Subscriptions</title>
+  <meta name="description" content="Build AI SaaS billing with PostgreSQL credit reservations, usage ledgers and Stripe subscription entitlements, including idempotent webhooks and reconciliation.">
   <link rel="canonical" href="https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html">
   <link rel="alternate" type="text/plain" href="https://www.abubakkar.dev/llms.txt" title="LLM context file">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Abubakkar Sajid">
   <meta name="theme-color" content="#0A0E0D">
     <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Abubakkar Sajid - Full-Stack & Backend Developer">
-  <meta property="og:title" content="AI SaaS Credit Billing: Schema, Reservations &amp; Usage Tracking">
-  <meta property="og:description" content="Design an AI SaaS credit billing system with PostgreSQL wallets, atomic reservations, usage metering, idempotent settlement, refunds and an audit ledger.">
+  <meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer">
+  <meta property="og:title" content="AI SaaS Credit Billing: PostgreSQL &amp; Stripe Subscriptions">
+  <meta property="og:description" content="Build AI SaaS billing with PostgreSQL credit reservations, usage ledgers and Stripe subscription entitlements, including idempotent webhooks and reconciliation.">
   <meta property="og:url" content="https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html">
   <meta property="og:image" content="https://www.abubakkar.dev/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Abubakkar Sajid - Full-Stack & Backend Developer Portfolio">
+  <meta property="og:image:alt" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer Portfolio">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI SaaS Credit Billing: Schema, Reservations &amp; Usage Tracking">
-  <meta name="twitter:description" content="Design an AI SaaS credit billing system with PostgreSQL wallets, atomic reservations, usage metering, idempotent settlement, refunds and an audit ledger.">
+  <meta name="twitter:title" content="AI SaaS Credit Billing: PostgreSQL &amp; Stripe Subscriptions">
+  <meta name="twitter:description" content="Build AI SaaS billing with PostgreSQL credit reservations, usage ledgers and Stripe subscription entitlements, including idempotent webhooks and reconciliation.">
   <meta name="twitter:image" content="https://www.abubakkar.dev/assets/og-image.png">
   <meta name="twitter:creator" content="@abubakkar_dev">
   <meta name="twitter:site" content="@abubakkar_dev">
@@ -40,7 +40,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-    <script type="application/ld+json">
+
+<noscript><style>main .page-content, [data-reveal] { opacity: 1; transform: none; }</style></noscript>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -48,11 +50,9 @@
       "@type": "Person",
       "@id": "https://www.abubakkar.dev/#person",
       "name": "Abubakkar Sajid",
-      "url": "https://www.abubakkar.dev/about.html",
-      "mainEntityOfPage": "https://www.abubakkar.dev/about.html",
-      "jobTitle": "Backend Engineer & Full Stack Developer",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
       "image": "https://www.abubakkar.dev/assets/profile.png",
-      "description": "Backend engineer and full stack developer based in Lahore, Pakistan, building APIs, SaaS applications and AI integrations.",
       "sameAs": [
         "https://github.com/Innocent-Developer",
         "https://www.linkedin.com/in/mughal-abubakkar"
@@ -62,31 +62,51 @@
         "TypeScript",
         "Python",
         "FastAPI",
+        "PostgreSQL",
         "REST APIs",
-        "MongoDB",
-        "SaaS architecture",
-        "AI integrations"
+        "SaaS Architecture",
+        "AI Integrations"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html",
+      "url": "https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html",
+      "name": "AI SaaS Credit Billing: PostgreSQL & Stripe Subscriptions",
+      "description": "Build AI SaaS billing with PostgreSQL credit reservations, usage ledgers and Stripe subscription entitlements, including idempotent webhooks and reconciliation.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
     },
     {
       "@type": "BlogPosting",
       "@id": "https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html#article",
       "headline": "AI SaaS Credit Billing System: Reservations, Usage & Audit History",
-      "description": "Design an AI SaaS credit billing system with PostgreSQL wallets, atomic reservations, usage metering, idempotent settlement, refunds and an audit ledger.",
-      "url": "https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html",
+      "description": "Build AI SaaS billing with PostgreSQL credit reservations, usage ledgers and Stripe subscription entitlements, including idempotent webhooks and reconciliation.",
       "mainEntityOfPage": {
-        "@type": "WebPage",
         "@id": "https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html"
       },
+      "datePublished": "2026-11-14",
+      "dateModified": "2026-11-14",
       "author": {
         "@id": "https://www.abubakkar.dev/#person"
       },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
       "image": "https://www.abubakkar.dev/assets/og-image.png",
-      "dateModified": "2026-10-19",
-      "inLanguage": "en",
-      "wordCount": 1832,
-      "timeRequired": "PT10M",
-      "articleSection": "SaaS Architecture"
+      "inLanguage": "en"
     },
     {
       "@type": "BreadcrumbList",
@@ -114,12 +134,11 @@
   ]
 }
 </script>
-<noscript><style>main .page-content, [data-reveal] { opacity: 1; transform: none; }</style></noscript>
 </head>
-<body>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="logo no-arrow">➜ ~/abubakkar</a>
+      <a href="/" class="logo no-arrow">➜ ~/abubakkar</a>
       <nav class="nav-desktop" aria-label="Main navigation">
         <a href="../about.html" class="nav-link no-arrow">/about</a>
         <a href="../skills.html" class="nav-link no-arrow">/skills</a>
@@ -147,7 +166,7 @@
       <a href="../contact.html">contact.html</a>
     </nav>
   </header>
-  <main class="container page-main blog-article-main">
+  <main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">AI SaaS Credit Billing System: Reservations, Usage &amp; Audit History</span></nav>
     <section class="section" data-reveal>
       <p class="section-heading">▤ blog <span class="comment">// Article</span></p>
       <div class="terminal blog-article-terminal">
@@ -160,21 +179,19 @@
           <span class="terminal-title">cat article.md</span>
         </div>
         <div class="terminal-body blog-article-body">
-          <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
-            <a href="index.html">Blog</a> <span aria-hidden="true">/</span>
-            <span>AI SaaS Credit Billing</span>
-          </nav>
+
           <header class="blog-article-header">
             <div class="blog-meta-row">
               <span class="blog-meta">AI · SaaS · Updated <time datetime="2026-10-19">Oct 19, 2026</time></span>
-              <span class="blog-read-time">10 min read</span>
+              <span class="blog-read-time">12 min read</span>
             </div>
             <h1 id="article-title" class="blog-article-title">AI SaaS Credit Billing System: Reservations, Usage &amp; Audit History</h1>
             <p class="blog-excerpt">A durable wallet, atomic reservation protocol and audit ledger for charging AI usage without concurrent overspending or duplicate settlement.</p>
-            <p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Full Stack Developer</p>
+            <p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
           </header>
-          <div class="blog-prose">
+          <div class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#credit-lifecycle">1. Model the credit lifecycle explicitly</a></li><li><a href="#schema">2. PostgreSQL wallet, request and audit schema</a></li><li><a href="#reserve">3. Reserve credits atomically before the provider call</a></li><li><a href="#settlement">4. Settle, release and refund without double charging</a></li><li><a href="#metering">5. Meter actual AI usage and version the conversion</a></li><li><a href="#abuse">6. Protect the accounting boundary</a></li><li><a href="#reconciliation">7. Reconcile and test failure paths</a></li><li><a href="#faq">Frequently asked questions</a></li><li><a href="#connect-stripe-subscriptions-to-postgresql-entitlements">Connect Stripe subscriptions to PostgreSQL entitlements</a></li></ul></nav>
 <p>An AI SaaS credit billing system needs a durable wallet, an immutable audit ledger and a request lifecycle: <strong>reserve a bounded amount before generation, meter actual provider usage, then settle or release the reservation once</strong>. A conditional balance update prevents concurrent overspending; an idempotency key prevents a retried user action from creating a second charge. Credits are a product accounting unit, separate from tokens and money.</p>
 <p>This guide retains the original usage-log and centralized pricing ideas, while replacing the earlier request-local “reservation” example with a transactional design. The PostgreSQL schema and SQL protocol below are illustrative architecture examples, not a claim about a particular deployed product. For context, read <a href="what-is-saas-complete-guide.html">how SaaS products work</a> and <a href="multi-tenant-saas-architecture-postgresql.html">PostgreSQL tenant isolation</a>.</p>
 <h2 id="credit-lifecycle">1. Model the credit lifecycle explicitly</h2>
@@ -277,11 +294,34 @@ credits = round_using_published_policy(provider_cost / currency_per_credit)</cod
 <ul><li>Submit the same key concurrently and confirm one request and one reservation.</li><li>Submit distinct requests against the same small balance and confirm no negative balance.</li><li>Replay settlement and refund events; verify totals stay unchanged.</li><li>Crash after reservation, dispatch, provider completion and before settlement.</li><li>Verify that ambiguous timeouts remain discoverable for reconciliation.</li><li>Compare wallet movement to ledger totals and provider usage; alert on stale holds and mismatches.</li></ul>
 <p>Redis may help cache derived balances or enforce a coarse request rate. Keep one authoritative accounting store unless you deliberately design and reconcile a distributed protocol. Back up the ledger and test recovery, including how restored request state relates to provider operations already completed.</p>
 <h2 id="faq">Frequently asked questions</h2>
-<h3>Should users pay by requests, tokens or credits?</h3><p>It depends on the product contract. Credits can abstract varying provider costs, while requests can work for tightly bounded tasks. Meter provider usage either way and make the user-facing charging policy predictable.</p>
-<h3>How large should a reservation be?</h3><p>Use a conservative bound based on permitted model, input, output and tool work. If actual usage can exceed it, stop before expanding work or reserve an additional amount atomically. Do not silently create a negative balance.</p>
-<h3>Does idempotency guarantee only one provider charge?</h3><p>No. It controls repeated application actions. A crash after provider submission may leave the outcome uncertain; use provider-supported idempotency where available and reconcile ambiguous attempts.</p>
+<h3>Should users pay by requests, tokens or credits?</h3>
+<p>It depends on the product contract. Credits can abstract varying provider costs, while requests can work for tightly bounded tasks. Meter provider usage either way and make the user-facing charging policy predictable.</p>
+<h3>How large should a reservation be?</h3>
+<p>Use a conservative bound based on permitted model, input, output and tool work. If actual usage can exceed it, stop before expanding work or reserve an additional amount atomically. Do not silently create a negative balance.</p>
+<h3>Does idempotency guarantee only one provider charge?</h3>
+<p>No. It controls repeated application actions. A crash after provider submission may leave the outcome uncertain; use provider-supported idempotency where available and reconcile ambiguous attempts.</p>
 <p>For the calling side, see <a href="ai-chatbot-nodejs-openai-gemini.html">Node.js chatbot provider adapters</a> and <a href="understanding-restful-apis.html">REST API contract design</a>. For a scoped implementation discussion, explore <a href="../services.html">SaaS and API services</a>, review <a href="../projects.html">portfolio projects</a> or <a href="../contact.html">discuss an AI billing workflow</a>.</p>
 
+<h2 id="connect-stripe-subscriptions-to-postgresql-entitlements">Connect Stripe subscriptions to PostgreSQL entitlements</h2>
+<p>Keep subscription state separate from the credit ledger. Store the Stripe customer ID against your authenticated tenant, and keep a unique subscription ID, provider status and reconciliation timestamp. Select prices from a server-side allowlist; do not trust a client-supplied amount, customer or tenant ID. Creating a Checkout session is not proof of payment, and a success-page redirect must never grant access.</p>
+<pre><code>CREATE TABLE billing_events (
+  provider_event_id text PRIMARY KEY,
+  received_at timestamptz NOT NULL DEFAULT now(),
+  processed_at timestamptz,
+  attempts integer NOT NULL DEFAULT 0
+);
+CREATE TABLE tenant_subscriptions (
+  tenant_id uuid NOT NULL,
+  stripe_subscription_id text PRIMARY KEY,
+  stripe_customer_id text NOT NULL,
+  status text NOT NULL,
+  reconciled_at timestamptz NOT NULL DEFAULT now()
+);</code></pre>
+<p>Verify the Stripe signature against the raw request body before writing an inbox event. Persist the event and an outbox job in one transaction, then acknowledge it. Workers should retrieve current subscription state using the pinned Stripe API version, derive entitlements under a per-subscription lock and mark processing complete atomically with local updates. Events may arrive twice or out of order; event delivery time alone is not a safe version check. Reconcile periodically so a missed event cannot leave access enabled forever.</p>
+<p>Define trial, active, past_due, unpaid and canceled behavior explicitly. An active subscription status is not always equivalent to a settled invoice, particularly with asynchronous payment methods; decide which billing events and payment states grant each entitlement. Handle cancellation at period end, payment recovery, refunds and disputes as product policies. Test duplicate events, failed renewal, delayed delivery and simultaneous plan changes in Stripe's test environment before release. Existing subscriptions and invoice shapes can vary by API version: consult <a href="https://docs.stripe.com/billing/subscriptions/webhooks">Stripe subscription webhook documentation</a> instead of assuming a fixed event payload.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="rag-architecture-production-guide.html">RAG Architecture Explained: Build a Production AI Knowledge Base</a></li><li><a href="build-mcp-server-nodejs-typescript.html">Build an MCP Server with Node.js &amp; TypeScript: Complete Guide</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
 </div>
 <footer class="blog-article-actions">
             <a href="index.html" class="btn-cmd no-arrow">← Back to Blog</a>
@@ -306,13 +346,13 @@ credits = round_using_published_policy(provider_cost / currency_per_credit)</cod
           <div class="footer-grid">
             <div class="footer-col footer-brand">
               <p class="footer-logo">➜ ~/abubakkar</p>
-              <p class="footer-tagline">Full-stack developer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+              <p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
               <p class="footer-meta"><span class="footer-status">●</span> Open to remote &amp; freelance</p>
             </div>
             <nav class="footer-col" aria-label="Footer navigation">
               <h3 class="footer-heading">Pages</h3>
               <ul class="footer-links">
-                <li><a href="../index.html" class="no-arrow">home</a></li>
+                <li><a href="/" class="no-arrow">home</a></li>
                 <li><a href="../about.html" class="no-arrow">about</a></li>
                 <li><a href="../skills.html" class="no-arrow">skills</a></li>
                 <li><a href="../projects.html" class="no-arrow">projects</a></li>
@@ -365,5 +405,5 @@ credits = round_using_published_policy(provider_cost / currency_per_credit)</cod
   </div>
   <script src="../js/terminal.js" defer></script>
   <script src="../js/main.js" defer></script>
-</body>
+<script src="../js/blog.js" defer></script></body>
 </html>

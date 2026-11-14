@@ -1,54 +1,9 @@
-# robots.txt for https://www.abubakkar.dev
-# Optimized for Google, Bing & Modern AI Search Engines (2026)
-
+# Public portfolio: CSS, JavaScript, articles and assets remain crawlable.
 User-agent: *
 Allow: /
 Disallow: /scripts/
-Disallow: /og-template.html
-Disallow: /faq-section.html
+Disallow: /reports/
+Disallow: /SEO
+Disallow: /README
 
-# Major AI Assistants & Search Bots
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Bytespider
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: cohere-ai
-Allow: /
-
-User-agent: Diffbot
-Allow: /
-
-User-agent: FacebookBot
-Allow: /
-
-# Host directive
-Host: https://www.abubakkar.dev
-
-# XML Sitemap
 Sitemap: https://www.abubakkar.dev/sitemap.xml

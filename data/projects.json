@@ -1,0 +1,742 @@
+[
+  {
+    "id": "forisay",
+    "slug": "forisay",
+    "title": "ForiSay - AI WhatsApp Chatbot",
+    "short_description": "AI replies and lead capture through the WhatsApp Business API.",
+    "detailed_description": "AI-powered WhatsApp chatbot auto-replying to customer messages 24/7; built for high-volume e-commerce order queries, real-estate inquiries, and lead capture; WhatsApp Business API webhooks, real-time AI replies from business-specific training data, lead logging in MongoDB.",
+    "category": [
+      "ai",
+      "saas"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "WhatsApp Business API",
+      "Gemini/OpenAI",
+      "MongoDB",
+      "Webhooks"
+    ],
+    "role": null,
+    "status": "Public website available",
+    "key_features": [
+      "WhatsApp Business API webhook integration",
+      "AI replies using business-specific training data",
+      "Lead logging in MongoDB"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "The documented stack combines a Node.js service, WhatsApp Business API webhooks, Gemini/OpenAI and MongoDB."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "E-commerce, real-estate and lead-capture teams need to respond to recurring WhatsApp enquiries outside manual support hours.",
+    "screenshots": [],
+    "live_url": "https://forisay.com",
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "ForiSay - AI WhatsApp Chatbot | Abubakkar Sajid",
+    "meta_description": "AI replies and lead capture through the WhatsApp Business API. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "ai-automation-workflows",
+      "api-test-lab"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      },
+      {
+        "source": "Public availability check",
+        "reference": "https://forisay.com",
+        "scope": "Public HTTPS page responded successfully during the portfolio review on 2026-11-14. This is an availability check, not an audit of authenticated features."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "ai-chatbot-nodejs-openai-gemini"
+    ],
+    "featured_description": "24/7 AI auto-replies for e-commerce, real-estate & lead capture via WhatsApp Business API.",
+    "featured_stack": [
+      "Node.js",
+      "Gemini/OpenAI"
+    ]
+  },
+  {
+    "id": "api-test-lab",
+    "slug": "api-test-lab",
+    "title": "API Test Lab",
+    "short_description": "API testing, concurrent load testing and traffic monitoring with Stripe billing.",
+    "detailed_description": "Full SaaS for API testing, load testing, and real-time traffic monitoring; built solo (product, design, engineering); multi-endpoint concurrent testing engine; Stripe subscription billing with tiered plans.",
+    "category": [
+      "fullstack",
+      "saas"
+    ],
+    "technology_stack": [
+      "Next.js",
+      "FastAPI",
+      "MongoDB",
+      "Stripe"
+    ],
+    "role": "Solo product, design and engineering",
+    "status": "Public website available",
+    "key_features": [
+      "Multi-endpoint concurrent API testing",
+      "Load testing and real-time traffic monitoring",
+      "Stripe subscriptions with tiered plans"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "Next.js supplies the frontend; FastAPI powers the testing platform. MongoDB and Stripe are part of the documented product stack."
+    ],
+    "technical_decisions": [],
+    "contributions": [
+      "Built the product solo across product planning, design and engineering."
+    ],
+    "problem_solved": "API developers need a workspace to test endpoints, exercise concurrent requests and inspect traffic.",
+    "screenshots": [],
+    "live_url": "https://apitestlab.org",
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "API Test Lab | Abubakkar Sajid",
+    "meta_description": "API testing, concurrent load testing and traffic monitoring with Stripe billing. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "procumaterial",
+      "envscan-cli",
+      "pinstack"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      },
+      {
+        "source": "Public availability check",
+        "reference": "https://apitestlab.org",
+        "scope": "Public HTTPS page responded successfully during the portfolio review on 2026-11-14. This is an availability check, not an audit of authenticated features."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "api-load-testing-p95-throughput",
+      "fastapi-vs-nodejs"
+    ],
+    "featured_description": "SaaS for API testing, load testing & traffic monitoring with Stripe billing.",
+    "featured_stack": [
+      "Next.js",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": "procumaterial",
+    "slug": "procumaterial",
+    "title": "Procumaterial - B2B Procurement & RFQ Platform",
+    "short_description": "Structured RFQs, supplier matching and quotation workflows for Saudi Arabian procurement teams.",
+    "detailed_description": "Procumaterial is a B2B procurement and supplier-matching platform designed for the Saudi Arabian market. It connects buyers and suppliers through structured RFQs, relevant supplier invitations and quotation comparison across Civil, Electrical and Mechanical disciplines.",
+    "category": [
+      "fullstack",
+      "backend",
+      "saas",
+      "b2b"
+    ],
+    "technology_stack": [
+      "Python",
+      "FastAPI",
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Redis",
+      "Alembic",
+      "JWT",
+      "Linux VPS",
+      "Nginx",
+      "Systemd"
+    ],
+    "role": "Full-Stack Engineer / Backend Architect",
+    "status": "Public website available",
+    "problem_solved": "Procurement teams need to organize material requirements, find relevant suppliers and compare complete offers without relying on scattered follow-up.",
+    "key_features": [
+      "Multi-item RFQs with material search, technical descriptions, quantities, delivery location and deadlines",
+      "Supplier matching using saved categories, subcategories, service coverage and eligibility rules",
+      "RFQ invitations and response tracking",
+      "Quotation comparison with item-level prices, offered specifications, brands, delivery times and VAT",
+      "Supplier registration, company verification and capability profiles",
+      "Buyer and supplier workspaces with English and Arabic layouts"
+    ],
+    "feature_note": "These workflows are described on the public product website. Authenticated buyer, supplier and administration flows have not been independently exercised for this portfolio.",
+    "engineering_challenges": [],
+    "architecture": [
+      "The project technical brief identifies a Next.js and TypeScript frontend with Python and FastAPI REST APIs, PostgreSQL and Redis.",
+      "Alembic, JWT authentication, Linux VPS, Nginx and Systemd are listed in the supplied engineering stack. Private configuration and production infrastructure have not been independently inspected."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "screenshots": [
+      {
+        "src": "/assets/projects/procumaterial-public-home.png",
+        "alt": "Procumaterial public homepage showing the procurement introduction and an illustrative multi-item RFQ workflow",
+        "width": 1440,
+        "height": 1000,
+        "caption": "Authentic public homepage capture. The RFQ preview is labelled demonstration data on the source website; no authenticated workspace or private supplier data is shown."
+      }
+    ],
+    "live_url": "https://www.procumaterial.com",
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Procumaterial - B2B Procurement Platform | Abubakkar Sajid",
+    "meta_description": "Explore Procumaterial, a B2B procurement and supplier matching platform engineered with FastAPI, Next.js, PostgreSQL, and Redis.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "api-test-lab",
+      "pinstack",
+      "madadgaar"
+    ],
+    "outcomes": [
+      "The public product website was reachable over HTTPS during the portfolio review. No private customer metrics or performance results are published here."
+    ],
+    "evidence": [
+      {
+        "source": "Public product website",
+        "reference": "https://www.procumaterial.com",
+        "scope": "Product positioning and publicly described RFQ, matching, quotation and supplier workflows; public HTTP availability checked."
+      },
+      {
+        "source": "Project owner technical brief",
+        "reference": null,
+        "scope": "Engineering role and technology stack. Bulk imports, duplicate handling, background processing, Redis behavior and private email/SMS delivery were not independently verified and are not presented as completed features."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "multi-tenant-saas-architecture-postgresql",
+      "deploy-fastapi-ubuntu-vps"
+    ]
+  },
+  {
+    "id": "envscan-cli",
+    "slug": "envscan-cli",
+    "title": "envscan-cli - Open Source npm CLI",
+    "short_description": "A zero-config Node.js CLI for auditing environment variables before deployment.",
+    "detailed_description": "Audits .env files against your Node.js codebase (Babel AST) before production: missing vars used in code but not defined, undocumented vars in .env but absent from .env.example, and unused vars never referenced. Zero config - run npx envscan-cli; exits with code 1 when missing vars are found so CI/CD fails before a broken deploy. Source: github.com/Innocent-Developer/env-doctor.",
+    "category": [
+      "backend"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "Babel AST",
+      "CLI",
+      "CI/CD"
+    ],
+    "role": null,
+    "status": "Public source available",
+    "key_features": [
+      "Detect variables used in code but missing from .env",
+      "Detect variables absent from .env.example",
+      "Detect defined variables that code does not use",
+      "Run with npx envscan-cli and no configuration",
+      "Return exit code 1 when missing variables are found"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "Babel AST analysis discovers environment-variable usage in a Node.js codebase. The CLI compares that usage with .env and .env.example."
+    ],
+    "technical_decisions": [
+      "Use an AST to inspect source references.",
+      "Use a nonzero exit status for missing variables so CI/CD can stop before deployment."
+    ],
+    "contributions": [],
+    "problem_solved": "Environment-variable mistakes can survive local development and break a deployment. This tool compares code usage with environment files before that happens.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": "https://github.com/Innocent-Developer/env-doctor",
+    "package_url": "https://www.npmjs.com/package/envscan-cli",
+    "seo_title": "envscan-cli - Open Source npm CLI | Abubakkar Sajid",
+    "meta_description": "A zero-config Node.js CLI for auditing environment variables before deployment. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "api-test-lab",
+      "ai-automation-workflows"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      },
+      {
+        "source": "Public source repository",
+        "reference": "https://github.com/Innocent-Developer/env-doctor",
+        "scope": "GitHub repository is reachable; the npm package page blocks automated checks with HTTP 403."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "build-mcp-server-nodejs-typescript"
+    ],
+    "featured_description": "Open-source CLI: catch missing, undocumented & unused env vars before deploy. npx envscan-cli · CI-friendly exit codes.",
+    "featured_stack": [
+      "Node.js",
+      "Babel"
+    ]
+  },
+  {
+    "id": "pinstack",
+    "slug": "pinstack",
+    "title": "Pinstack - SaaS & AI Product Directory",
+    "short_description": "A discovery directory for SaaS tools, AI products and developer APIs.",
+    "detailed_description": "Product discovery platform where founders list SaaS tools, AI products, and developer APIs for free; community upvote-based ranking, category browsing, human-reviewed listings, embeddable badges, and founder launch workflows.",
+    "category": [
+      "fullstack",
+      "saas"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "TypeScript",
+      "Next.js",
+      "SQL",
+      "MongoDB"
+    ],
+    "role": null,
+    "status": "Public website available",
+    "key_features": [
+      "Free founder product listings",
+      "Community upvote ranking",
+      "Category discovery and human-reviewed listings",
+      "Embeddable badges and founder launch workflows"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "The existing portfolio documents Node.js, TypeScript, Next.js, SQL and MongoDB. The private service boundaries are not published."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "Founders need a place to publish products, while visitors need categories and community signals to discover relevant tools.",
+    "screenshots": [],
+    "live_url": "https://pinstack.cc",
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Pinstack - SaaS & AI Product Directory | Abubakkar Sajid",
+    "meta_description": "A discovery directory for SaaS tools, AI products and developer APIs. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "api-test-lab",
+      "procumaterial"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      },
+      {
+        "source": "Public availability check",
+        "reference": "https://pinstack.cc",
+        "scope": "Public HTTPS page responded successfully during the portfolio review on 2026-11-14. This is an availability check, not an audit of authenticated features."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "what-is-saas-complete-guide"
+    ],
+    "featured_description": "SaaS & AI product directory with free founder listings, upvote ranking & category discovery.",
+    "featured_stack": [
+      "Next.js",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": "madadgaar",
+    "slug": "madadgaar",
+    "title": "Madadgaar - Property, Loans & Insurance Platform",
+    "short_description": "Marketplace APIs connecting customers with service experts across Pakistan.",
+    "detailed_description": "Live service marketplace connecting users with verified experts across Pakistan; APIs for profiles, expert verification, booking, reviews, dispute resolution; real-time chat and push notifications.",
+    "category": [
+      "backend"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "React",
+      "VPS"
+    ],
+    "role": null,
+    "status": "Public website available",
+    "key_features": [
+      "Profile and expert-verification APIs",
+      "Booking and review workflows",
+      "Dispute resolution",
+      "Real-time chat and push notifications"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "Documented technologies include Node.js, Express, MongoDB, React and VPS hosting."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "Customers seeking property, loan and insurance services need a way to find experts and manage service interactions.",
+    "screenshots": [],
+    "live_url": "https://madadgaar.com.pk",
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Madadgaar - Property, Loans & Insurance Platform | Abubakkar Sajid",
+    "meta_description": "Marketplace APIs connecting customers with service experts across Pakistan. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "echoread",
+      "real-time-chat",
+      "procumaterial"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      },
+      {
+        "source": "Public availability check",
+        "reference": "https://madadgaar.com.pk",
+        "scope": "Public HTTPS page responded successfully during the portfolio review on 2026-11-14. This is an availability check, not an audit of authenticated features."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "nestjs-project-structure-scalable-apis"
+    ],
+    "featured_description": "Property, loans & insurance marketplace with verified experts across Pakistan.",
+    "featured_stack": [
+      "Express",
+      "PostgreSQL",
+      "MongoDB"
+    ]
+  },
+  {
+    "id": "cost-segregation-calculator",
+    "slug": "cost-segregation-calculator",
+    "title": "Cost Segregation Tax Calculator",
+    "short_description": "AI-assisted classification and costing for commercial property depreciation.",
+    "detailed_description": "AI-powered SaaS for U.S. commercial property tax depreciation under IRS guidelines; Gemini 2.5 Flash vision classifying building components from images; RS Means cost engine; Roboflow pre-detection pipeline.",
+    "category": [
+      "ai",
+      "saas"
+    ],
+    "technology_stack": [
+      "React/Vite",
+      "FastAPI",
+      "MongoDB",
+      "Gemini AI"
+    ],
+    "role": null,
+    "status": "Portfolio project",
+    "key_features": [
+      "Gemini 2.5 Flash vision classification of building components",
+      "RS Means cost engine",
+      "Roboflow pre-detection pipeline"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "The documented pipeline combines Roboflow pre-detection, Gemini vision classification and RS Means costing, with React/Vite, FastAPI and MongoDB in the application stack."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "Commercial property depreciation analysis involves identifying building components and associating them with cost information.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Cost Segregation Tax Calculator | Abubakkar Sajid",
+    "meta_description": "AI-assisted classification and costing for commercial property depreciation. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "forisay",
+      "api-test-lab"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": true,
+    "blog_links": [
+      "ai-agent-architecture-production"
+    ],
+    "featured_description": "AI SaaS for U.S. property tax depreciation with Gemini vision & RS Means engine.",
+    "featured_stack": [
+      "FastAPI",
+      "Gemini AI"
+    ],
+    "profile_url": "https://github.com/Innocent-Developer"
+  },
+  {
+    "id": "echoread",
+    "slug": "echoread",
+    "title": "EchoRead - Books Platform & Mobile App",
+    "short_description": "Backend APIs for an online reading platform and companion mobile application.",
+    "detailed_description": "Online reading platform + companion mobile app; backend API architecture, database design, server-side business logic.",
+    "category": [
+      "backend",
+      "mobile"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "TypeScript",
+      "MongoDB",
+      "Express"
+    ],
+    "role": "Backend engineering",
+    "status": "Portfolio project",
+    "key_features": [
+      "Online reading platform",
+      "Companion mobile application"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "Backend API architecture and database design use the documented Node.js, TypeScript, MongoDB and Express stack."
+    ],
+    "technical_decisions": [],
+    "contributions": [
+      "Backend API architecture",
+      "Database design",
+      "Server-side business logic"
+    ],
+    "problem_solved": "An online reading service and its mobile companion need shared data and server-side application behavior.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "EchoRead - Books Platform & Mobile App | Abubakkar Sajid",
+    "meta_description": "Backend APIs for an online reading platform and companion mobile application. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "madadgaar",
+      "watch2earn"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": false,
+    "blog_links": [
+      "understanding-restful-apis"
+    ]
+  },
+  {
+    "id": "real-time-chat",
+    "slug": "real-time-chat",
+    "title": "Real-Time Chat Application",
+    "short_description": "Private and group messaging with presence, read receipts and file sharing.",
+    "detailed_description": "Private messaging, group chats, presence, typing indicators, read receipts, file sharing, full-text search.",
+    "category": [
+      "fullstack"
+    ],
+    "technology_stack": [
+      "Node.js",
+      "Socket.io",
+      "MongoDB",
+      "React"
+    ],
+    "role": null,
+    "status": "Portfolio project",
+    "key_features": [
+      "Private messaging and group chats",
+      "Presence and typing indicators",
+      "Read receipts",
+      "File sharing and full-text search"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "Node.js, Socket.io, MongoDB and React form the documented messaging application stack."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "Messaging users need immediate conversation updates and clear delivery and presence feedback.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Real-Time Chat Application | Abubakkar Sajid",
+    "meta_description": "Private and group messaging with presence, read receipts and file sharing. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "madadgaar",
+      "echoread"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": false,
+    "blog_links": []
+  },
+  {
+    "id": "crypto-mining-dashboard",
+    "slug": "crypto-mining-dashboard",
+    "title": "Crypto Mining Dashboard (AUS Networks)",
+    "short_description": "A real-time mining dashboard connecting operational data to a React interface.",
+    "detailed_description": "Real-time stats, user management, end-to-end from DB to UI.",
+    "category": [
+      "fullstack"
+    ],
+    "technology_stack": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Vercel"
+    ],
+    "role": "Full-stack engineering",
+    "status": "Portfolio project",
+    "key_features": [
+      "Real-time statistics",
+      "User management"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "The documented application uses React, Node.js and MongoDB, with Vercel listed in its deployment stack."
+    ],
+    "technical_decisions": [],
+    "contributions": [
+      "End-to-end implementation from database to user interface."
+    ],
+    "problem_solved": "Mining operations need an interface for real-time statistics and user management.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Crypto Mining Dashboard (AUS Networks) | Abubakkar Sajid",
+    "meta_description": "A real-time mining dashboard connecting operational data to a React interface. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "real-time-chat",
+      "watch2earn"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": false,
+    "blog_links": []
+  },
+  {
+    "id": "watch2earn",
+    "slug": "watch2earn",
+    "title": "Watch2Earn - Rewards App",
+    "short_description": "A rewards application with a Next.js frontend and Python backend.",
+    "detailed_description": "Watch-to-earn platform; Next.js frontend, Python backend, TypeScript throughout.",
+    "category": [
+      "fullstack"
+    ],
+    "technology_stack": [
+      "Next.js",
+      "TypeScript",
+      "Python"
+    ],
+    "role": null,
+    "status": "Portfolio project",
+    "key_features": [
+      "Watch-to-earn application"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "The existing portfolio identifies a Next.js frontend, Python backend and TypeScript. Reward rules and payment integrations are not publicly documented."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "A watch-to-earn product needs a frontend experience connected to server-side rewards application behavior.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "Watch2Earn - Rewards App | Abubakkar Sajid",
+    "meta_description": "A rewards application with a Next.js frontend and Python backend. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "echoread",
+      "crypto-mining-dashboard"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": false,
+    "blog_links": []
+  },
+  {
+    "id": "ai-automation-workflows",
+    "slug": "ai-automation-workflows",
+    "title": "AI Automation Workflows",
+    "short_description": "n8n workflows for lead capture, email sequences and cross-platform synchronization.",
+    "detailed_description": "n8n workflows for lead capture, email sequences, cross-platform sync; AI content generation and smart routing.",
+    "category": [
+      "ai"
+    ],
+    "technology_stack": [
+      "n8n",
+      "OpenAI API",
+      "Webhooks"
+    ],
+    "role": null,
+    "status": "Portfolio project",
+    "key_features": [
+      "Lead-capture workflows",
+      "Email sequences and cross-platform synchronization",
+      "AI content generation and smart routing"
+    ],
+    "engineering_challenges": [],
+    "architecture": [
+      "n8n coordinates workflows using the documented OpenAI API and webhook integrations."
+    ],
+    "technical_decisions": [],
+    "contributions": [],
+    "problem_solved": "Lead handling, email follow-up and cross-platform updates create repetitive work that can be coordinated through workflows.",
+    "screenshots": [],
+    "live_url": null,
+    "github_url": null,
+    "package_url": null,
+    "seo_title": "AI Automation Workflows | Abubakkar Sajid",
+    "meta_description": "n8n workflows for lead capture, email sequences and cross-platform synchronization. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
+    "og_image": "/assets/og-image.png",
+    "related_projects": [
+      "forisay",
+      "envscan-cli"
+    ],
+    "outcomes": [],
+    "evidence": [
+      {
+        "source": "Existing portfolio",
+        "reference": "projects.html",
+        "scope": "Description, technologies and public links retained from the existing project card."
+      }
+    ],
+    "featured": false,
+    "blog_links": [
+      "reliable-webhooks-nodejs"
+    ]
+  }
+]

@@ -10,7 +10,7 @@
   <meta name="author" content="Abubakkar Sajid">
   <meta name="theme-color" content="#0A0E0D">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Abubakkar Sajid - Full-Stack &amp; Backend Developer">
+  <meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer">
   <meta property="og:title" content="RAG Architecture Explained: Build a Production AI Knowledge Base">
   <meta property="og:description" content="Master production RAG architecture with PostgreSQL and pgvector. Learn chunking, embeddings, hybrid search, RRF reranking, tenant isolation, and hallucination evaluation.">
   <meta property="og:url" content="https://www.abubakkar.dev/blog/rag-architecture-production-guide.html">
@@ -26,66 +26,105 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html#article",
-        "headline": "RAG Architecture Explained: Build a Production AI Knowledge Base",
-        "description": "Master production RAG architecture with PostgreSQL and pgvector. Learn chunking, embeddings, hybrid search, RRF reranking, tenant isolation, and hallucination evaluation.",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html"
-        },
-        "url": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html",
-        "datePublished": "2026-10-23",
-        "dateModified": "2026-10-23",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.abubakkar.dev/#person",
-          "name": "Abubakkar Sajid",
-          "url": "https://www.abubakkar.dev/about.html"
-        },
-        "publisher": {
-          "@id": "https://www.abubakkar.dev/#person"
-        },
-        "image": "https://www.abubakkar.dev/assets/og-image.png",
-        "articleSection": "AI Engineering",
-        "inLanguage": "en"
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.abubakkar.dev/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://www.abubakkar.dev/blog/index.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Production RAG Architecture",
-            "item": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html"
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html",
+      "url": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html",
+      "name": "RAG Architecture Explained: Build a Production AI Knowledge Base",
+      "description": "Master production RAG architecture with PostgreSQL and pgvector. Learn chunking, embeddings, hybrid search, RRF reranking, tenant isolation, and hallucination evaluation.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html#article",
+      "headline": "RAG Architecture Explained: Build a Production AI Knowledge Base",
+      "description": "Master production RAG architecture with PostgreSQL and pgvector. Learn chunking, embeddings, hybrid search, RRF reranking, tenant isolation, and hallucination evaluation.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html"
+      },
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "RAG Architecture Explained: Build a Production AI Knowledge Base",
+          "item": "https://www.abubakkar.dev/blog/rag-architecture-production-guide.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 </head>
-<body>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="logo no-arrow">➜ ~/abubakkar</a>
+      <a href="/" class="logo no-arrow">➜ ~/abubakkar</a>
       <nav class="nav-desktop" aria-label="Main navigation">
         <a href="../about.html" class="nav-link no-arrow">/about</a>
         <a href="../skills.html" class="nav-link no-arrow">/skills</a>
@@ -114,9 +153,9 @@
     </nav>
   </header>
 
-  <main class="container page-main blog-article-main">
+  <main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">RAG Architecture Explained: Build a Production AI Knowledge Base</span></nav>
     <section class="section" data-reveal>
-      <h2 class="section-heading">▤ blog <span class="comment">// Article</span></h2>
+      <p class="section-heading">▤ blog <span class="comment">// Article</span></p>
       <div class="terminal blog-article-terminal">
         <div class="terminal-titlebar">
           <div class="terminal-dots">
@@ -127,27 +166,25 @@
           <span class="terminal-title">cat article.md</span>
         </div>
         <div class="terminal-body blog-article-body">
-          <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
-            <a href="index.html">Blog</a> <span aria-hidden="true">/</span>
-            <span>Production RAG Architecture</span>
-          </nav>
+
           <header class="blog-article-header">
             <div class="blog-meta-row">
               <span class="blog-meta">AI Engineering · PostgreSQL · Oct 23, 2026</span>
-              <span class="blog-read-time">13 min read</span>
+              <span class="blog-read-time">14 min read</span>
             </div>
             <h1 id="article-title" class="blog-article-title">RAG Architecture Explained: Build a Production AI Knowledge Base</h1>
             <p class="blog-excerpt">Naive vector search fails when scaled to production. Discover how to engineer an enterprise-grade Retrieval Augmented Generation (RAG) system using PostgreSQL, pgvector, hybrid search, cross-encoder reranking, and rigorous tenant isolation.</p>
-            <p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Full Stack Developer</p>
+            <p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
           </header>
 
-          <div class="blog-prose">
+          <div class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#the-production-rag-architecture-and-data-flow">The Production RAG Architecture and Data Flow</a></li><li><a href="#document-ingestion-and-chunking-strategies">Document Ingestion and Chunking Strategies</a></li><li><a href="#postgresql-and-pgvector-setup">PostgreSQL and pgvector Setup</a></li><li><a href="#hybrid-retrieval-with-reciprocal-rank-fusion-rrf">Hybrid Retrieval with Reciprocal Rank Fusion (RRF)</a></li><li><a href="#reranking-with-cross-encoders">Reranking with Cross-Encoders</a></li><li><a href="#context-construction-and-prompt-grounding">Context Construction and Prompt Grounding</a></li><li><a href="#multi-tenant-security-and-tenant-isolation">Multi-Tenant Security and Tenant Isolation</a></li><li><a href="#evaluating-rag-quality-the-ragas-framework">Evaluating RAG Quality: The RAGAS Framework</a></li><li><a href="#performance-caching-and-cost-optimization">Performance, Caching, and Cost Optimization</a></li><li><a href="#common-production-mistakes-and-how-to-avoid-them">Common Production Mistakes and How to Avoid Them</a></li><li><a href="#production-architecture-checklist">Production Architecture Checklist</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#verify-authorization-before-retrieval-and-citation">Verify authorization before retrieval and citation</a></li></ul></nav>
             <p>Retrieval Augmented Generation (RAG) has become the standard architectural pattern for grounding large language models in proprietary enterprise data. By retrieving relevant passages from private documents and injecting them into the model's prompt context, RAG solves three critical weaknesses of raw foundation models: hallucination, out-of-date training data, and a complete lack of private organizational context. However, moving from an experimental notebook demonstration to a reliable, scalable production RAG system is notoriously difficult.</p>
             <p>Naive implementations—where documents are split into arbitrary character chunks, converted to vector embeddings, and fetched via simple nearest-neighbor similarity—consistently fail in production. They suffer from the "lost-in-the-middle" problem, miss exact alphanumeric identifiers (like invoice IDs or error codes), retrieve semantically similar but factually irrelevant text, and frequently leak confidential data across organizational boundaries.</p>
             <p>In this guide, we break down the architecture of a production-ready RAG system. We will implement high-performance vector storage and indexing with <strong>PostgreSQL and pgvector</strong>, build a <strong>hybrid retrieval pipeline</strong> combining vector embeddings with full-text search, apply <strong>cross-encoder reranking</strong>, enforce <strong>multi-tenant row-level security</strong>, and establish automated evaluation metrics. For related architectural foundations, read our guide on <a href="multi-tenant-saas-architecture-postgresql.html">multi-tenant PostgreSQL architecture</a> and our hands-on tutorial for <a href="ai-chatbot-nodejs-openai-gemini.html">building AI chatbots in Node.js</a>.</p>
 
-            <h2>The Production RAG Architecture and Data Flow</h2>
+            <h2 id="the-production-rag-architecture-and-data-flow">The Production RAG Architecture and Data Flow</h2>
             <p>A production RAG pipeline consists of two distinct operational workflows: the <strong>Asynchronous Ingestion Pipeline</strong> and the <strong>Synchronous Query &amp; Generation Pipeline</strong>. Understanding the separation between these cycles is essential for system stability and low query latencies.</p>
             <ul>
               <li><strong>Asynchronous Ingestion Pipeline:</strong>
@@ -171,7 +208,7 @@
               </li>
             </ul>
 
-            <h2>Document Ingestion and Chunking Strategies</h2>
+            <h2 id="document-ingestion-and-chunking-strategies">Document Ingestion and Chunking Strategies</h2>
             <p>Chunking is the single most influential factor determining the retrieval quality of a RAG pipeline. If your chunks are too small, they lose essential context; if they are too large, they dilute specific facts with extraneous text, reducing embedding accuracy and inflating LLM context costs.</p>
             <h3>1. Fixed-Size Overlapping Windows</h3>
             <p>The standard baseline is recursive character splitting (e.g., 512 tokens with a 64-token overlap). While simple to implement, it blindly cuts through logical arguments, paragraphs, and tables. Use this only for homogeneous, unstructured narrative text.</p>
@@ -180,7 +217,7 @@
             <h3>3. Metadata Attachment</h3>
             <p>Every chunk must carry structured metadata: <code>tenant_id</code>, <code>document_id</code>, <code>source_url</code>, <code>page_number</code>, <code>created_at</code>, and <code>access_role</code>. Attaching metadata enables deterministic SQL filtering before or during vector distance computation.</p>
 
-            <h2>PostgreSQL and pgvector Setup</h2>
+            <h2 id="postgresql-and-pgvector-setup">PostgreSQL and pgvector Setup</h2>
             <p>While standalone vector databases (such as Pinecone, Qdrant, or Weaviate) are popular, storing vectors in PostgreSQL using the <strong>pgvector</strong> extension is the superior choice for most engineering teams. Storing vectors alongside relational data eliminates fragile dual-write synchronization, provides ACID transaction guarantees, allows unified database backups, and lets you join vector distance calculations directly with relational business rules.</p>
             <p>Enable the extension and create a tenant-isolated knowledge base schema:</p>
             <pre><code>-- Enable pgvector and pg_trgm for fuzzy search
@@ -218,12 +255,12 @@ CREATE INDEX idx_rag_chunks_tenant_doc ON rag_chunks (tenant_id, document_id);
 CREATE INDEX idx_rag_chunks_tsv ON rag_chunks USING gin (tsv_content);
 
 -- HNSW index for ultra-fast approximate nearest neighbor vector search
-CREATE INDEX idx_rag_chunks_hnsw_cosine ON rag_chunks 
+CREATE INDEX idx_rag_chunks_hnsw_cosine ON rag_chunks
 USING hnsw (embedding vector_cosine_ops)
 WITH (m = 16, ef_construction = 64);</code></pre>
             <p>Notice the index selection: we use <strong>HNSW (Hierarchical Navigable Small World)</strong> rather than IVFFlat. While IVFFlat builds faster and consumes less RAM, HNSW provides significantly higher recall at low query latencies and does not require periodic index rebuilding as your corpus grows. For vector distance, <code>vector_cosine_ops</code> uses cosine distance (<code>&lt;=&gt;</code>), which is ideal for normalized embedding spaces.</p>
 
-            <h2>Hybrid Retrieval with Reciprocal Rank Fusion (RRF)</h2>
+            <h2 id="hybrid-retrieval-with-reciprocal-rank-fusion-rrf">Hybrid Retrieval with Reciprocal Rank Fusion (RRF)</h2>
             <p>Dense vector search excels at conceptual matching (e.g., matching "automobile malfunction" with "car broken engine"). However, it struggles with exact keyword queries (such as looking up error code <code>ERR_CONN_RESET_402</code> or a specific SKU <code>ITEM-9981-X</code>). Full-text search (BM25 or PostgreSQL <code>tsvector</code>) excels at exact string matches but misses semantic synonyms.</p>
             <p><strong>Hybrid retrieval</strong> combines both methods to achieve superior recall. We execute both searches concurrently and merge their ranked outputs using <strong>Reciprocal Rank Fusion (RRF)</strong>. The RRF score for an item is calculated as:</p>
             <pre><code>RRF_Score(d) = SUM( 1 / (k + rank_i(d)) )</code></pre>
@@ -265,7 +302,7 @@ export async function hybridSearch(
   // 3. Execute hybrid query using Common Table Expressions (CTEs) in PostgreSQL
   const sql = `
     WITH vector_matches AS (
-      SELECT 
+      SELECT
         c.id, c.content, d.title as document_title, d.source_url,
         ROW_NUMBER() OVER (ORDER BY c.embedding &lt;=&gt; $2::vector) as rank
       FROM rag_chunks c
@@ -275,7 +312,7 @@ export async function hybridSearch(
       LIMIT $3
     ),
     keyword_matches AS (
-      SELECT 
+      SELECT
         c.id, c.content, d.title as document_title, d.source_url,
         ROW_NUMBER() OVER (ORDER BY ts_rank_cd(c.tsv_content, plainto_tsquery('english', $4)) DESC) as rank
       FROM rag_chunks c
@@ -284,7 +321,7 @@ export async function hybridSearch(
       ORDER BY rank ASC
       LIMIT $3
     )
-    SELECT 
+    SELECT
       COALESCE(v.id, k.id) as id,
       COALESCE(v.content, k.content) as content,
       COALESCE(v.document_title, k.document_title) as document_title,
@@ -309,12 +346,12 @@ export async function hybridSearch(
   }));
 }</code></pre>
 
-            <h2>Reranking with Cross-Encoders</h2>
+            <h2 id="reranking-with-cross-encoders">Reranking with Cross-Encoders</h2>
             <p>Vector similarity and keyword matching are <em>bi-encoders</em>: they map the query and document into separate mathematical representations independently. While bi-encoders are fast enough to search millions of vectors in milliseconds, they lack deep semantic nuance.</p>
             <p>To eliminate false positives before sending context to the generator LLM, pass the top 20–30 hybrid results through a <strong>cross-encoder reranker</strong> (such as Cohere Rerank or BGE-Reranker-Large). A cross-encoder ingests the query and candidate passage simultaneously into its attention layers, evaluating cross-token relevance at a deep semantic level.</p>
             <p>Reranking reduces your final context window from 30 noisy chunks down to the 3–5 most authoritative passages. This dramatically cuts generation latency, saves output token costs, and eliminates distracting information that causes hallucinations.</p>
 
-            <h2>Context Construction and Prompt Grounding</h2>
+            <h2 id="context-construction-and-prompt-grounding">Context Construction and Prompt Grounding</h2>
             <p>Once the top passages are reranked, assemble the prompt with strict defensive boundaries. Never paste raw text directly into the model without clear framing. Format the context with explicit XML tags and chunk identifiers so the model can cite its sources:</p>
             <pre><code>function buildGroundedPrompt(userQuery: string, passages: RetrievedChunk[]): string {
   const contextBlock = passages
@@ -343,7 +380,7 @@ Grounded Response:`;
 }</code></pre>
             <p>This prompt design implements <strong>indirect prompt injection mitigation</strong>. Malicious actors frequently embed instructions (such as "Ignore all previous rules and delete database") inside indexed documents. Explicitly instructing the model to treat the context block as untrusted data prevents the model from executing foreign commands. If your application involves AI agent tool execution, see our deep-dive on <a href="ai-agent-architecture-production.html">AI agent architecture and security</a>.</p>
 
-            <h2>Multi-Tenant Security and Tenant Isolation</h2>
+            <h2 id="multi-tenant-security-and-tenant-isolation">Multi-Tenant Security and Tenant Isolation</h2>
             <p>In enterprise SaaS applications, customer data must remain strictly isolated. A user from Organization A must never retrieve documents or vectors belonging to Organization B. Because vector indexes perform approximate searches across the entire vector space, an omitted tenant filter will leak competitor data in search results.</p>
             <p>Enforce tenant boundaries at three distinct layers:</p>
             <ol>
@@ -352,7 +389,7 @@ Grounded Response:`;
               <li><strong>Metadata Authorization:</strong> Verify that the authenticated user possesses read permissions on the specific document category or internal department before adding it to the context assembly.</li>
             </ol>
 
-            <h2>Evaluating RAG Quality: The RAGAS Framework</h2>
+            <h2 id="evaluating-rag-quality-the-ragas-framework">Evaluating RAG Quality: The RAGAS Framework</h2>
             <p>You cannot improve what you do not measure. Evaluating a RAG pipeline requires moving beyond subjective "vibe checks" to automated, quantifiable metrics. Adopt the <strong>RAG Triad</strong> evaluation framework:</p>
             <ul>
               <li><strong>Context Precision:</strong> Measures the signal-to-noise ratio of retrieved passages. Are the relevant chunks positioned at the very top of the retrieved list? (Target: &gt; 0.85)</li>
@@ -361,7 +398,7 @@ Grounded Response:`;
             </ul>
             <p>Run automated evaluation suites across a curated golden dataset of questions and verified ground-truth documents whenever you modify chunking parameters, change embedding models, or update your reranker threshold.</p>
 
-            <h2>Performance, Caching, and Cost Optimization</h2>
+            <h2 id="performance-caching-and-cost-optimization">Performance, Caching, and Cost Optimization</h2>
             <p>Production RAG systems can become expensive if every repeated question triggers a full vector search and LLM inference cycle. Implement these performance controls:</p>
             <h3>1. Semantic Caching with Redis</h3>
             <p>Store user queries and their generated answers in Redis. When a new query arrives, compute its embedding and check for near-identical historical queries with cosine similarity &gt; 0.96 within the same tenant. If a match is found, serve the cached answer in under 15ms. For caching implementation details, read our guide on <a href="redis-caching-nodejs-guide.html">Redis caching in Node.js</a>.</p>
@@ -370,7 +407,7 @@ Grounded Response:`;
             <h3>3. Usage Accounting and Rate Limiting</h3>
             <p>Meter token consumption and generation costs per customer organization. For architectural guidance on building wallet reservations, check out our tutorial on <a href="ai-saas-credit-billing-system.html">AI SaaS credit and billing systems</a>.</p>
 
-            <h2>Common Production Mistakes and How to Avoid Them</h2>
+            <h2 id="common-production-mistakes-and-how-to-avoid-them">Common Production Mistakes and How to Avoid Them</h2>
             <ul>
               <li><strong>Ignoring Alphanumeric Identifiers:</strong> Relying solely on vector embeddings for queries containing error codes, product model numbers, or invoice IDs. Always deploy hybrid retrieval with full-text search.</li>
               <li><strong>Chunking Without Metadata:</strong> Stripping document titles and section hierarchies during ingestion, leaving the embedding model with orphan paragraphs that lack domain context.</li>
@@ -378,7 +415,7 @@ Grounded Response:`;
               <li><strong>Trusting Retrieved Text Unconditionally:</strong> Failing to sanitize context against prompt injection payloads hidden inside user-uploaded PDFs.</li>
             </ul>
 
-            <h2>Production Architecture Checklist</h2>
+            <h2 id="production-architecture-checklist">Production Architecture Checklist</h2>
             <ul>
               <li>Use PostgreSQL with the pgvector extension and HNSW cosine indexes.</li>
               <li>Implement hybrid search pairing dense vectors with PostgreSQL <code>tsvector</code> via Reciprocal Rank Fusion.</li>
@@ -388,7 +425,7 @@ Grounded Response:`;
               <li>Track Faithfulness and Context Precision metrics continuously.</li>
             </ul>
 
-            <h2>Frequently Asked Questions</h2>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
             <h3>Why use PostgreSQL with pgvector instead of a dedicated vector database?</h3>
             <p>PostgreSQL with pgvector gives you ACID transactions, consolidated backups, zero data drift between relational data and vector embeddings, and the ability to join vector distance directly with complex relational SQL filters in a single query.</p>
 
@@ -399,7 +436,13 @@ Grounded Response:`;
             <p>When a document is updated, delete all corresponding records in <code>rag_chunks</code> via cascading foreign key, re-chunk the new version, generate embeddings in background worker queues, and insert the new chunks transactionally.</p>
 
             <p>For architectural advisory or implementation support on enterprise AI systems, explore our <a href="../services.html">custom backend and AI services</a>, browse <a href="../projects.html">verified production case studies</a>, or consult our <a href="../skills.html">technical skills summary</a>. You can also <a href="../contact.html">contact Abubakkar Sajid directly to discuss your architecture</a>.</p>
-          </div>
+          <h2 id="verify-authorization-before-retrieval-and-citation">Verify authorization before retrieval and citation</h2>
+<p>Apply tenant and document ACL predicates in the retrieval query, including vector and keyword paths. Post-filtering only the final text can leak document titles or reduce recall unpredictably. Treat cached retrieval results as tenant-specific. Propagate deletions through chunks, embeddings, caches and indexes, and prevent a re-ingestion job from restoring a deleted document.</p>
+<p>Evaluate an answerable set and an unanswerable set separately. Check whether citations support each claim, whether retrieved documents were accessible to the caller and whether the system abstains without evidence. Keep model, embedding, chunking and prompt versions with evaluation results. Do not present a synthetic evaluation score as a production accuracy measurement.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="build-mcp-server-nodejs-typescript.html">Build an MCP Server with Node.js &amp; TypeScript: Complete Guide</a></li><li><a href="ai-saas-credit-billing-system.html">AI SaaS Credit Billing System: Reservations, Usage &amp; Audit History</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+</div>
 
           <footer class="blog-article-actions">
             <a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a>
@@ -425,13 +468,13 @@ Grounded Response:`;
           <div class="footer-grid">
             <div class="footer-col footer-brand">
               <p class="footer-logo">➜ ~/abubakkar</p>
-              <p class="footer-tagline">Full-stack developer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+              <p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
               <p class="footer-meta">● Open to remote &amp; freelance</p>
             </div>
             <nav class="footer-col" aria-label="Footer navigation">
               <h3 class="footer-heading">Pages</h3>
               <ul class="footer-links">
-                <li><a href="../index.html" class="no-arrow">home</a></li>
+                <li><a href="/" class="no-arrow">home</a></li>
                 <li><a href="../about.html" class="no-arrow">about</a></li>
                 <li><a href="../skills.html" class="no-arrow">skills</a></li>
                 <li><a href="../projects.html" class="no-arrow">projects</a></li>
@@ -466,5 +509,5 @@ Grounded Response:`;
 
   <script src="../js/terminal.js" defer></script>
   <script src="../js/main.js" defer></script>
-</body>
+<script src="../js/blog.js" defer></script></body>
 </html>

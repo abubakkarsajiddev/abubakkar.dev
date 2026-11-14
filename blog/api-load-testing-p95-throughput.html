@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Load Testing: p95 Latency, Throughput &amp; Bottlenecks</title>
+  <meta name="description" content="Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks.">
+  <link rel="canonical" href="https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="author" content="Abubakkar Sajid"><meta name="theme-color" content="#0A0E0D">
+  <meta property="og:type" content="article"><meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer"><meta property="og:title" content="API Load Testing: p95 Latency, Throughput &amp; Bottlenecks"><meta property="og:description" content="Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks."><meta property="og:url" content="https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html"><meta property="og:image" content="https://www.abubakkar.dev/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Abubakkar Sajid developer portfolio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="API Load Testing: p95 Latency, Throughput &amp; Bottlenecks"><meta name="twitter:description" content="Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks."><meta name="twitter:image" content="https://www.abubakkar.dev/assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html",
+      "url": "https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html",
+      "name": "API Load Testing: p95 Latency, Throughput & Bottlenecks",
+      "description": "Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html#article",
+      "headline": "API Load Testing: p95 Latency, Throughput & Bottlenecks",
+      "description": "Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html"
+      },
+      "datePublished": "2026-11-14",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "API Load Testing: p95 Latency, Throughput & Bottlenecks",
+          "item": "https://www.abubakkar.dev/blog/api-load-testing-p95-throughput.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+</head>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a href="/" class="logo no-arrow">➜ ~/abubakkar</a><nav class="nav-desktop" aria-label="Main navigation"><a href="../about.html" class="nav-link no-arrow">/about</a><a href="../skills.html" class="nav-link no-arrow">/skills</a><a href="../projects.html" class="nav-link no-arrow">/projects</a><a href="../services.html" class="nav-link no-arrow">/services</a><a href="../experience.html" class="nav-link no-arrow">/experience</a><a href="../reviews.html" class="nav-link no-arrow">/reviews</a><a href="index.html" class="nav-link no-arrow">/blog</a><a href="../contact.html" class="nav-link no-arrow">/contact</a></nav>
+<div class="header-actions"><a href="../contact.html" class="btn-cmd btn-cmd--primary btn-cmd--hire no-arrow">$ ./hire_me.sh<span class="btn-cursor">▊</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">[≡]</button></div></div><nav class="nav-mobile" aria-label="Mobile navigation"><div class="nav-mobile-prompt">➜ ~ ls ~/pages</div><a href="../about.html">about.html</a><a href="../skills.html">skills.html</a><a href="../projects.html">projects.html</a><a href="../services.html">services.html</a><a href="../experience.html">experience.html</a><a href="../reviews.html">reviews.html</a><a href="index.html">blog/index.html</a><a href="../contact.html">contact.html</a></nav>
+</header>
+<main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">API Load Testing: p95 Latency, Throughput &amp; Bottlenecks</span></nav>
+<section class="section" data-reveal><p class="section-heading">▤ blog <span class="comment">// Article</span></p>
+<div class="terminal blog-article-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">cat article.md</span></div><div class="terminal-body blog-article-body">
+<header class="blog-article-header"><div class="blog-meta-row"><span class="blog-meta">API Security, Testing &amp; Performance · 2026-11-14</span><span class="blog-read-time">6 min read</span></div><h1 id="article-title" class="blog-article-title">API Load Testing: p95 Latency, Throughput &amp; Bottlenecks</h1>
+<p class="blog-excerpt">Build a repeatable API load test with k6, interpret p95 latency and successful throughput, and diagnose database, queue and load-generator bottlenecks.</p>
+<p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
+</header>
+<article class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#define-the-workload-and-acceptance-criteria">Define the workload and acceptance criteria</a></li><li><a href="#understand-p95-and-throughput-together">Understand p95 and throughput together</a></li><li><a href="#a-small-repeatable-k6-test">A small repeatable k6 test</a></li><li><a href="#choose-an-arrival-model-deliberately">Choose an arrival model deliberately</a></li><li><a href="#diagnose-the-limiting-resource">Diagnose the limiting resource</a></li><li><a href="#include-failure-behavior-and-security">Include failure behavior and security</a></li><li><a href="#common-mistakes-and-troubleshooting">Common mistakes and troubleshooting</a></li><li><a href="#conclusion-turn-results-into-a-bounded-decision">Conclusion: turn results into a bounded decision</a></li></ul></nav>
+<p>A useful load test answers a capacity question under stated constraints. It does not produce a universal framework ranking. Define the request mix, dataset, dependency behavior and acceptable errors before choosing a concurrency number. This guide provides an illustrative k6 script; it has not been run against your application and contains no measured benchmark results.</p>
+<h2 id="define-the-workload-and-acceptance-criteria">Define the workload and acceptance criteria</h2>
+<p>Start with a user workflow: for example, list a tenant's projects after authentication. Specify response payload size, tenant distribution, database size and cache state. Testing one repeatedly cached key may hide query cost and create an unrealistic hit rate. Use a dedicated staging environment with synthetic accounts and a documented cleanup procedure. Only test systems you are authorized to exercise.</p>
+<p>Agree on a latency objective and an error budget with the product owner. The example below uses p95 below 500 ms and errors below 1% solely as demonstration thresholds. Replace them with your service objectives. A successful throughput number should count correct responses, not merely requests emitted by a generator.</p>
+<h2 id="understand-p95-and-throughput-together">Understand p95 and throughput together</h2>
+<p>p95 is the duration below which 95% of observations fall for the selected sample. The slowest 5% may still be unacceptable, so also inspect p99 and timeout counts. An average can look healthy while a small group of customers waits several seconds. Do not average p95 values across hosts or test windows; aggregate compatible histograms or retain the underlying observations.</p>
+<p>Throughput is completed work per unit time. Distinguish attempted requests, completed requests and successful business operations. If throughput stops increasing while latency rises, requests are queueing or being rejected somewhere. Correlate the saturation point with CPU, event-loop lag, memory, database connections, query latency and dependency errors.</p>
+<h2 id="a-small-repeatable-k6-test">A small repeatable k6 test</h2>
+<p>Install k6 using its official instructions. Save this as load-test.js. Point BASE_URL at an authorized staging API with GET /health/live, or adapt the path and response check to a representative route. The token is optional for a public health route; for an authenticated route use a restricted synthetic account. Never commit a production token.</p>
+<pre><code>import http from &#x27;k6/http&#x27;;
+import { check, sleep } from &#x27;k6&#x27;;
+
+export const options = {
+  scenarios: {
+    baseline: {
+      executor: &#x27;constant-arrival-rate&#x27;,
+      rate: 10,
+      timeUnit: &#x27;1s&#x27;,
+      duration: &#x27;1m&#x27;,
+      preAllocatedVUs: 10,
+      maxVUs: 50,
+    },
+  },
+  thresholds: {
+    http_req_failed: [&#x27;rate&lt;0.01&#x27;],
+    http_req_duration: [&#x27;p(95)&lt;500&#x27;],
+    checks: [&#x27;rate&gt;0.99&#x27;],
+    dropped_iterations: [&#x27;count==0&#x27;],
+  },
+};
+
+const base = __ENV.BASE_URL;
+if (!base) throw new Error(&#x27;Set BASE_URL to an authorized staging origin&#x27;);
+
+export default function () {
+  const headers = __ENV.API_TOKEN
+    ? { Authorization: `Bearer ${__ENV.API_TOKEN}` } : {};
+  const response = http.get(`${base.replace(/\/$/, &#x27;&#x27;)}/health/live`, {
+    headers, timeout: &#x27;5s&#x27;, tags: { name: &#x27;health&#x27; },
+  });
+  check(response, {
+    &#x27;HTTP 200&#x27;: r =&gt; r.status === 200,
+    &#x27;healthy JSON&#x27;: r =&gt; {
+      try { return r.json(&#x27;status&#x27;) === &#x27;ok&#x27;; } catch { return false; }
+    },
+  });
+  sleep(0.1);
+}</code></pre>
+<p>Run k6 with BASE_URL configured in your shell. Record the script revision, service revision, dataset, hardware limits and dependency versions with the output. The health endpoint only validates the test setup; replace it with a real read workflow before drawing a capacity conclusion. Include a write workflow only with bounded test data and idempotency handling.</p>
+<h2 id="choose-an-arrival-model-deliberately">Choose an arrival model deliberately</h2>
+<p>A fixed number of virtual users is a closed model: when the service slows down, each user sends less work. This can hide queue growth under a fixed external arrival rate. A constant-arrival-rate scenario schedules iterations independently, provided the generator has enough available virtual users. Dropped iterations mean the requested schedule was not maintained; they are not successful requests and must not be omitted from conclusions.</p>
+<p>Increase offered load in controlled steps, leaving time for pools and queues to stabilize. Separate warm-up from measurement and record cold-cache behavior as its own scenario. Stop when agreed safety thresholds are breached. Do not jump directly to an arbitrary high concurrency level: the result may only show that a shared dependency was overwhelmed.</p>
+<h2 id="diagnose-the-limiting-resource">Diagnose the limiting resource</h2>
+<table><thead><tr><th scope="col">Observation</th><th scope="col">Investigate next</th></tr></thead><tbody><tr><td>CPU and event-loop delay rise</td><td>Synchronous work, serialization, expensive transforms</td></tr><tr><td>Database pool wait rises</td><td>Slow queries, long transactions, pool budget across replicas</td></tr><tr><td>Queue lag rises after HTTP success</td><td>Worker throughput and downstream limits</td></tr><tr><td>429 or provider timeouts rise</td><td>External quotas, retry amplification and request deadlines</td></tr><tr><td>Generator CPU or dropped iterations rises</td><td>Load-driver capacity and network limits</td></tr></tbody></table><p>Use query plans for the actual tenant-scoped predicate before adding indexes. If the pool is saturated, increasing its size can make the database slower. If a queue absorbs requests, HTTP latency alone does not measure time to completed work; record end-to-end completion separately.</p>
+<h2 id="include-failure-behavior-and-security">Include failure behavior and security</h2>
+<p>Test cache unavailability, slow dependencies and expired authentication separately from the baseline scenario. Retries multiply traffic, so cap their attempts and deadline. Ensure the generator uses the same authorization rules as a real client, and avoid collecting request bodies or bearer tokens in shared reports. Rate limits are part of service behavior; disabling them changes what the test establishes.</p>
+<p>When testing a webhook or billing write, use a provider test environment and an idempotent synthetic workflow. Never generate real charges or contact messages for a throughput test. Track cleanup failures and delete only the specifically tagged synthetic records using a reviewed procedure.</p>
+<h2 id="common-mistakes-and-troubleshooting">Common mistakes and troubleshooting</h2>
+<ul><li><strong>One fast route:</strong> a cached health check says little about tenant lists or transaction-heavy writes.</li><li><strong>All 200 responses:</strong> validate the response body or persisted outcome; an error wrapper may still return 200.</li><li><strong>Fast errors improve p95:</strong> separate successful latency from rejected requests and preserve the error-rate threshold.</li><li><strong>Running on the app host:</strong> generator CPU competes with the service and invalidates capacity estimates.</li><li><strong>Unrepeatable results:</strong> check data growth, cache state, noisy neighbors, autoscaling and dependency throttling.</li></ul>
+<h2 id="conclusion-turn-results-into-a-bounded-decision">Conclusion: turn results into a bounded decision</h2>
+<p>Report the highest tested workload that met the stated objectives under the recorded setup, plus the first observed limiting resource. Avoid extrapolating beyond tested capacity. Repeat after a targeted fix using the same scenario and compare distributions and correct operation counts.</p>
+<p>Continue with <a href="redis-caching-nodejs-guide.html">Redis failure behavior</a>, <a href="multi-tenant-saas-architecture-postgresql.html">tenant-aware PostgreSQL indexes</a> and <a href="reliable-webhooks-nodejs.html">durable webhook ingestion</a>. See <a href="../projects.html">API Test Lab in my project portfolio</a> for related product work, or <a href="../contact.html">discuss API performance requirements</a>. Reference: <a href="https://grafana.com/docs/k6/latest/using-k6/thresholds/">k6 thresholds</a>.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="deploy-fastapi-ubuntu-vps.html">Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL</a></li><li><a href="linux-for-developers-essentials.html">Linux for Developers: Essential Commands &amp; Environment Setup</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+<p>For a related portfolio example, explore <a href="../projects/api-test-lab.html">API Test Lab</a>, an API testing and traffic-monitoring product. The benchmark examples in this article are instructional and do not represent measured product results.</p>
+</article>
+<footer class="blog-article-actions"><a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a><a href="../contact.html" class="btn-cmd btn-cmd--primary no-arrow">$ ./discuss_architecture.sh</a></footer></div></div></section></main>
+<footer class="site-footer"><div class="container"><div class="terminal footer-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">footer.sh  ~/abubakkar</span></div><div class="terminal-body footer-body"><div class="footer-grid"><div class="footer-col footer-brand"><p class="footer-logo">➜ ~/abubakkar</p>
+<p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+<p class="footer-meta">● Open to remote &amp; freelance</p>
+</div><nav class="footer-col" aria-label="Footer navigation"><h3 class="footer-heading">Pages</h3>
+<ul class="footer-links"><li><a href="/" class="no-arrow">home</a></li><li><a href="../about.html" class="no-arrow">about</a></li><li><a href="../projects.html" class="no-arrow">projects</a></li><li><a href="../services.html" class="no-arrow">services</a></li><li><a href="index.html" class="no-arrow">blog</a></li><li><a href="../contact.html" class="no-arrow">contact</a></li></ul></nav>
+<div class="footer-col"><h3 class="footer-heading">Contact</h3>
+<ul class="footer-links"><li><a href="mailto:hello@abubakkar.dev" class="no-arrow">hello@abubakkar.dev</a></li><li><a href="../contact.html" class="no-arrow">Get in touch →</a></li></ul></div></div><div class="footer-bottom"><p class="footer-copy">© 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS</p>
+<a href="#" class="back-to-top no-arrow">▲ back to top</a></div></div></div></div></footer><div class="toast" data-toast role="status" aria-live="polite"><span class="toast-message" data-toast-message></span><button type="button" class="toast-dismiss">[dismiss]</button></div><script src="../js/terminal.js" defer></script><script src="../js/main.js" defer></script>
+<script src="../js/blog.js" defer></script></body></html>

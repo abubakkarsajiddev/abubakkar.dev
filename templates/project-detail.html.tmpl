@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$seo_title</title>
+  <meta name="description" content="$meta_description">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="$canonical">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Abubakkar Sajid">
+  <meta property="og:title" content="$seo_title">
+  <meta property="og:description" content="$meta_description">
+  <meta property="og:url" content="$canonical">
+  <meta property="og:image" content="$og_image">
+  <meta property="og:image:alt" content="Abubakkar Sajid engineering portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$seo_title">
+  <meta name="twitter:description" content="$meta_description">
+  <meta name="twitter:image" content="$og_image">
+  <meta name="theme-color" content="#0A0E0D">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">$schema</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  $header
+  <main id="main-content" class="container project-detail">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/projects.html">Projects</a> / <span aria-current="page">$title</span></nav>
+    <section class="terminal section project-detail-intro">
+      <div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">cat ~/projects/$slug.md</span></div>
+      <div class="terminal-body">
+        <h1>$title</h1>
+        <p class="project-lead">$short_description</p>
+        <div class="project-detail-meta"><span class="tag tag--accent">$status</span>$categories</div>
+        $role
+        <h2 class="section-heading">Technology stack</h2>
+        <div class="tech-pills">$stack</div>
+        $links
+      </div>
+    </section>
+    <div class="project-detail-sections">$sections</div>
+    $related
+    <section class="terminal section"><div class="terminal-body">
+      <h2 class="section-heading">Discuss a similar project</h2>
+      <p>Have a backend, SaaS or integration challenge? Share the scope and we can discuss the engineering work.</p>
+      <div class="project-detail-links"><a class="btn-cmd btn-cmd--primary no-arrow" href="/contact.html">Discuss your project</a><a class="btn-cmd no-arrow" href="/projects.html">Back to Projects</a></div>
+    </div></section>
+  </main>
+  $footer
+  <script src="/js/terminal.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

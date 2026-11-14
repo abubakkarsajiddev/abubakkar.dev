@@ -10,7 +10,7 @@
   <meta name="author" content="Abubakkar Sajid">
   <meta name="theme-color" content="#0A0E0D">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Abubakkar Sajid - Full-Stack &amp; Backend Developer">
+  <meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer">
   <meta property="og:title" content="Redis Caching in Node.js: TTL, Invalidation &amp; Scaling">
   <meta property="og:description" content="Master Redis caching in Node.js: implement the cache-aside pattern, TTL strategies, cache invalidation, stampede protection with mutexes, and resilient failover.">
   <meta property="og:url" content="https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html">
@@ -26,66 +26,105 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html#article",
-        "headline": "Redis Caching in Node.js: TTL, Invalidation & Scaling",
-        "description": "Master Redis caching in Node.js: implement the cache-aside pattern, TTL strategies, cache invalidation, stampede protection with mutexes, and resilient failover.",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html"
-        },
-        "url": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html",
-        "datePublished": "2026-10-23",
-        "dateModified": "2026-10-23",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.abubakkar.dev/#person",
-          "name": "Abubakkar Sajid",
-          "url": "https://www.abubakkar.dev/about.html"
-        },
-        "publisher": {
-          "@id": "https://www.abubakkar.dev/#person"
-        },
-        "image": "https://www.abubakkar.dev/assets/og-image.png",
-        "articleSection": "Backend Engineering",
-        "inLanguage": "en"
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.abubakkar.dev/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://www.abubakkar.dev/blog/index.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Redis Caching in Node.js",
-            "item": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html"
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html",
+      "url": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html",
+      "name": "Redis Caching in Node.js: TTL, Invalidation & Scaling",
+      "description": "Master Redis caching in Node.js: implement the cache-aside pattern, TTL strategies, cache invalidation, stampede protection with mutexes, and resilient failover.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html#article",
+      "headline": "Redis Caching in Node.js: TTL, Invalidation & Scaling",
+      "description": "Master Redis caching in Node.js: implement the cache-aside pattern, TTL strategies, cache invalidation, stampede protection with mutexes, and resilient failover.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html"
+      },
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Redis Caching in Node.js: TTL, Invalidation & Scaling",
+          "item": "https://www.abubakkar.dev/blog/redis-caching-nodejs-guide.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 </head>
-<body>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="logo no-arrow">➜ ~/abubakkar</a>
+      <a href="/" class="logo no-arrow">➜ ~/abubakkar</a>
       <nav class="nav-desktop" aria-label="Main navigation">
         <a href="../about.html" class="nav-link no-arrow">/about</a>
         <a href="../skills.html" class="nav-link no-arrow">/skills</a>
@@ -114,9 +153,9 @@
     </nav>
   </header>
 
-  <main class="container page-main blog-article-main">
+  <main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">Redis Caching in Node.js: TTL, Invalidation &amp; Scaling</span></nav>
     <section class="section" data-reveal>
-      <h2 class="section-heading">▤ blog <span class="comment">// Article</span></h2>
+      <p class="section-heading">▤ blog <span class="comment">// Article</span></p>
       <div class="terminal blog-article-terminal">
         <div class="terminal-titlebar">
           <div class="terminal-dots">
@@ -127,32 +166,30 @@
           <span class="terminal-title">cat article.md</span>
         </div>
         <div class="terminal-body blog-article-body">
-          <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
-            <a href="index.html">Blog</a> <span aria-hidden="true">/</span>
-            <span>Redis Caching in Node.js</span>
-          </nav>
+
           <header class="blog-article-header">
             <div class="blog-meta-row">
               <span class="blog-meta">Node.js · Caching &amp; Performance · Oct 23, 2026</span>
-              <span class="blog-read-time">11 min read</span>
+              <span class="blog-read-time">12 min read</span>
             </div>
             <h1 id="article-title" class="blog-article-title">Redis Caching in Node.js: TTL, Invalidation &amp; Scaling</h1>
             <p class="blog-excerpt">High-throughput APIs require more than just putting a Redis call in front of a database. Discover how to engineer a resilient caching layer in Node.js with cache-aside patterns, jittered TTLs, stampede locking, and graceful database fallbacks.</p>
-            <p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Full Stack Developer</p>
+            <p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
           </header>
 
-          <div class="blog-prose">
+          <div class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#redis-fundamentals-and-node-js-integration">Redis Fundamentals and Node.js Integration</a></li><li><a href="#the-cache-aside-lazy-loading-pattern">The Cache-Aside (Lazy Loading) Pattern</a></li><li><a href="#cache-key-design-and-namespacing">Cache Key Design and Namespacing</a></li><li><a href="#ttl-strategy-combating-expiration-waves-with-jitter">TTL Strategy: Combating Expiration Waves with Jitter</a></li><li><a href="#cache-stampede-prevention-distributed-mutex-locking">Cache Stampede Prevention: Distributed Mutex Locking</a></li><li><a href="#cache-invalidation-strategies">Cache Invalidation Strategies</a></li><li><a href="#redis-security-and-production-hardening">Redis Security and Production Hardening</a></li><li><a href="#monitoring-memory-management-and-eviction-policies">Monitoring, Memory Management, and Eviction Policies</a></li><li><a href="#production-best-practices-checklist">Production Best Practices Checklist</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#make-cache-failure-and-tenant-isolation-testable">Make cache failure and tenant isolation testable</a></li></ul></nav>
             <p>As Node.js backends scale from handling hundreds of requests per second to tens of thousands, the primary bottleneck is rarely Node.js's asynchronous event loop. In nearly every production incident, the bottleneck is the primary relational database: exhausted connection pools, heavy multi-table joins, lock contention, and high I/O wait times. Placing <strong>Redis</strong> in front of your database is the most effective architectural lever for slashing response latencies from 120ms down to under 3ms while protecting your primary data store.</p>
             <p>However, caching is deceptively difficult. Naive caching implementations introduce subtle race conditions, serve stale financial data to end users, trigger catastrophic <em>cache stampedes</em> (thundering herds) when keys expire, and bring down the entire application if the Redis cluster encounters a temporary network partition. In computer science, Phil Karlton famously noted that cache invalidation is one of the two hardest problems.</p>
             <p>In this guide, we explore the complete engineering discipline of Redis caching in Node.js and TypeScript. We will build an industrial-strength <strong>cache-aside pattern</strong> using <code>ioredis</code>, design structured namespaced key schemas, calibrate <strong>TTL strategies with randomized jitter</strong>, implement <strong>cache stampede prevention using distributed mutexes</strong>, and configure <strong>graceful failover</strong> so a Redis outage never causes an API outage. If you are building high-volume APIs, pair this with our guide on <a href="reliable-webhooks-nodejs.html">reliable webhook processing with BullMQ</a> and our foundational <a href="nodejs-api-security-best-practices.html">Node.js API security checklist</a>.</p>
 
-            <h2>Redis Fundamentals and Node.js Integration</h2>
+            <h2 id="redis-fundamentals-and-node-js-integration">Redis Fundamentals and Node.js Integration</h2>
             <p>Redis (Remote Dictionary Server) is an open-source, in-memory key-value data structure store. It achieves sub-millisecond read and write latencies because all active dataset keys reside directly in system RAM. While Redis operates a single-threaded execution core for atomic command execution, modern versions utilize multi-threaded I/O workers to handle socket read/write operations efficiently.</p>
             <p>In the Node.js ecosystem, two major client libraries exist: <code>node-redis</code> and <code>ioredis</code>. For enterprise backends, <strong><code>ioredis</code></strong> is the industry standard due to its built-in support for Redis Cluster, Sentinel high-availability failover, automatic reconnection pipelines, Lua scripting, and predictable Promise-based APIs.</p>
             <p>Let us install the required dependencies:</p>
             <pre><code>npm install ioredis
-npm install -D @types/ioredis</code></pre>
+</code></pre>
             <p>When initializing your Redis client, never rely on default connection parameters. You must configure connection timeouts, retry strategies, and event listeners to ensure connection transparency:</p>
             <pre><code>import Redis, { RedisOptions } from "ioredis";
 
@@ -170,8 +207,9 @@ const redisOptions: RedisOptions = {
   },
   // Ensure commands fail fast if the socket is offline rather than queuing indefinitely
   enableOfflineQueue: false,
-  maxRetriesPerRequest: 3,
-  lazyConnect: true
+  maxRetriesPerRequest: 1,
+  commandTimeout: 1000,
+  lazyConnect: false
 };
 
 export const redis = new Redis(redisOptions);
@@ -181,7 +219,7 @@ redis.on("ready", () =&gt; console.log("Redis client ready to execute commands")
 redis.on("error", (err) =&gt; console.error("Redis connection error:", err.message));
 redis.on("close", () =&gt; console.warn("Redis connection closed"));</code></pre>
 
-            <h2>The Cache-Aside (Lazy Loading) Pattern</h2>
+            <h2 id="the-cache-aside-lazy-loading-pattern">The Cache-Aside (Lazy Loading) Pattern</h2>
             <p>Several caching strategies exist—including Write-Through, Write-Behind, and Refresh-Ahead. However, for RESTful web applications and microservices, the <strong>Cache-Aside</strong> pattern is the most robust and versatile. In Cache-Aside:</p>
             <ol>
               <li>The application receives a read request.</li>
@@ -220,8 +258,8 @@ export async function fetchWithCache&lt;T&gt;(
   if (freshData !== null &amp;&amp; freshData !== undefined) {
     try {
       // 3. Compute TTL with randomized jitter to prevent cache stampedes
-      const jitter = options.jitterSeconds 
-        ? Math.floor(Math.random() * options.jitterSeconds) 
+      const jitter = options.jitterSeconds
+        ? Math.floor(Math.random() * options.jitterSeconds)
         : 0;
       const effectiveTtl = options.ttlSeconds + jitter;
 
@@ -235,7 +273,7 @@ export async function fetchWithCache&lt;T&gt;(
 }</code></pre>
             <p>Notice the defensive error handling: both read and write operations against Redis are wrapped in <code>try...catch</code> blocks. If Redis goes down, runs out of memory, or experiences a network spike, the function transparently falls back to the primary database. Caching is an optimization, not a hard dependency for data availability.</p>
 
-            <h2>Cache Key Design and Namespacing</h2>
+            <h2 id="cache-key-design-and-namespacing">Cache Key Design and Namespacing</h2>
             <p>Unstructured cache keys (such as <code>user123</code> or <code>order_recent</code>) lead to collisions, security bugs, and accidental key overwrites across different services sharing the same Redis instance. Design a strict, hierarchical naming convention separated by colons:</p>
             <pre><code>[environment]:[service]:[schema_version]:[tenant_id]:[entity]:[entity_id]</code></pre>
             <p>Examples of production-ready keys:</p>
@@ -251,7 +289,7 @@ export async function fetchWithCache&lt;T&gt;(
               <li><strong>Monitoring Granularity:</strong> Redis memory profilers can group and visualize memory consumption by service and entity namespace.</li>
             </ul>
 
-            <h2>TTL Strategy: Combating Expiration Waves with Jitter</h2>
+            <h2 id="ttl-strategy-combating-expiration-waves-with-jitter">TTL Strategy: Combating Expiration Waves with Jitter</h2>
             <p>Setting a fixed Time-To-Live (TTL) on cached objects (e.g., exactly 3600 seconds for all product records) creates a severe production hazard known as an <strong>expiration wave</strong>. If your batch ingestion job imports 50,000 products at 02:00 AM with a fixed 1-hour TTL, all 50,000 keys expire simultaneously at 03:00 AM. Subsequent user traffic triggers 50,000 simultaneous database queries, crashing the database under sudden load.</p>
             <p>The solution is <strong>randomized TTL jitter</strong>. Always add a random delta to your base expiration:</p>
             <pre><code>function calculateJitteredTtl(baseTtlSeconds: number, jitterPercentage: number = 0.15): number {
@@ -261,10 +299,12 @@ export async function fetchWithCache&lt;T&gt;(
 }</code></pre>
             <p>For example, with a base TTL of 3,600 seconds and a 15% jitter, keys expire smoothly distributed between 3,060 and 4,140 seconds. This spreads database re-hydration evenly over an 18-minute window, completely eliminating traffic spikes.</p>
 
-            <h2>Cache Stampede Prevention: Distributed Mutex Locking</h2>
+            <h2 id="cache-stampede-prevention-distributed-mutex-locking">Cache Stampede Prevention: Distributed Mutex Locking</h2>
             <p>A <strong>cache stampede</strong> (also called the <em>thundering herd problem</em>) occurs when a high-traffic key (such as the homepage catalog or trending articles) expires while hundreds of concurrent requests arrive simultaneously. Every incoming request encounters a cache miss and attempts to recompute the expensive query against the database at the exact same moment.</p>
             <p>To prevent this, implement <strong>distributed mutex locking</strong>. Only the first request that encounters a cache miss acquires an exclusive lock to query the database and update the cache. All other concurrent requests wait briefly and re-read the freshly populated cache:</p>
-            <pre><code>export async function fetchWithStampedeProtection&lt;T&gt;(
+            <pre><code>import { randomUUID } from "node:crypto";
+
+export async function fetchWithStampedeProtection&lt;T&gt;(
   key: string,
   fetchFn: () =&gt; Promise&lt;T&gt;,
   ttlSeconds: number
@@ -276,7 +316,7 @@ export async function fetchWithCache&lt;T&gt;(
   }
 
   const lockKey = `lock:${key}`;
-  const lockToken = Math.random().toString(36).substring(2);
+  const lockToken = randomUUID();
   const lockTtlMs = 5000; // 5-second lock timeout to prevent permanent deadlocks
 
   // 2. Attempt to acquire an exclusive lock using SET NX PX
@@ -312,7 +352,7 @@ export async function fetchWithCache&lt;T&gt;(
 }</code></pre>
             <p>The lock is acquired using <code>redis.set(lockKey, lockToken, 'PX', 5000, 'NX')</code>. The <code>NX</code> flag ensures the key is set only if it does not already exist, and <code>PX</code> guarantees an automatic 5-second expiration to prevent deadlocks if the Node.js process crashes mid-query. The release script uses a tiny atomic Lua script to ensure a slow worker does not accidentally release a lock that was re-acquired by another process after a timeout.</p>
 
-            <h2>Cache Invalidation Strategies</h2>
+            <h2 id="cache-invalidation-strategies">Cache Invalidation Strategies</h2>
             <p>A cache is only as useful as its consistency with the underlying database. Common invalidation approaches include:</p>
             <h3>1. Time-To-Live (TTL) Bound Expiration</h3>
             <p>Suitable for data that tolerates eventual consistency (e.g., analytics counters, dashboard summaries, public product catalogs). The application accepts that updates may take up to the TTL duration to reflect publicly.</p>
@@ -331,7 +371,7 @@ export async function fetchWithCache&lt;T&gt;(
             <h3>3. Key Tagging and Versioning</h3>
             <p>When invalidating hundreds of keys related to a single entity (such as all paginated search results for a category), scanning keys with <code>KEYS *</code> is catastrophic because it blocks the Redis thread. Instead, store a <strong>category version key</strong> (e.g., <code>cat_version:electronics = 4</code>) and include the version in the cache key: <code>prod:cat:v4:page_1</code>. To invalidate all pages instantly, simply increment the version key: <code>INCR cat_version:electronics</code>. All previous cache entries become unreachable and naturally expire via their TTL.</p>
 
-            <h2>Redis Security and Production Hardening</h2>
+            <h2 id="redis-security-and-production-hardening">Redis Security and Production Hardening</h2>
             <p>Securing Redis is paramount. Exposed Redis instances are frequent targets for cryptojacking and data exfiltration:</p>
             <ul>
               <li><strong>Never Expose Redis to the Public Internet:</strong> Bind Redis strictly to <code>127.0.0.1</code> or an isolated private VPC subnet. Use VPC peering or internal private endpoints for cloud deployments.</li>
@@ -345,7 +385,7 @@ rename-command DEBUG ""</code></pre>
               </li>
             </ul>
 
-            <h2>Monitoring, Memory Management, and Eviction Policies</h2>
+            <h2 id="monitoring-memory-management-and-eviction-policies">Monitoring, Memory Management, and Eviction Policies</h2>
             <p>Configure a deliberate memory cap and eviction policy in <code>redis.conf</code>:</p>
             <pre><code>maxmemory 4gb
 maxmemory-policy allkeys-lru</code></pre>
@@ -358,7 +398,7 @@ maxmemory-policy allkeys-lru</code></pre>
               <li><strong>Slowlog:</strong> Monitor commands taking longer than 10ms with <code>SLOWLOG GET 25</code>.</li>
             </ul>
 
-            <h2>Production Best Practices Checklist</h2>
+            <h2 id="production-best-practices-checklist">Production Best Practices Checklist</h2>
             <ul>
               <li>Always wrap Redis operations in try/catch blocks to ensure seamless database failover.</li>
               <li>Use hierarchical, namespaced key schemas containing tenant and version metadata.</li>
@@ -368,7 +408,7 @@ maxmemory-policy allkeys-lru</code></pre>
               <li>Configure <code>maxmemory</code> and an appropriate eviction policy like <code>allkeys-lru</code>.</li>
             </ul>
 
-            <h2>Frequently Asked Questions</h2>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
             <h3>What is the difference between Cache-Aside and Write-Through caching?</h3>
             <p>In Cache-Aside, the application is responsible for reading and writing to both the database and the cache. In Write-Through, the application writes directly to the cache, which synchronously updates the underlying database before acknowledging success.</p>
 
@@ -379,7 +419,13 @@ maxmemory-policy allkeys-lru</code></pre>
             <p>For most REST APIs, storing stringified JSON using <code>SET</code> with a TTL is faster and easier to deserialize in Node.js. Use Redis Hashes (<code>HSET</code>/<code>HGETALL</code>) only if you need to read or mutate individual object fields without retrieving the entire payload.</p>
 
             <p>For assistance designing scalable caching layers, high-volume database architectures, or cloud migrations, review our <a href="../services.html">backend consulting services</a>, explore our <a href="../projects.html">delivered engineering projects</a>, or read our broader <a href="backend-development-2025.html">backend development engineering guide</a>. You can also <a href="../contact.html">get in touch to discuss your infrastructure</a>.</p>
-          </div>
+          <h2 id="make-cache-failure-and-tenant-isolation-testable">Make cache failure and tenant isolation testable</h2>
+<p>Include tenant ID, resource ID and representation version in cache keys. Do not cache an authorization decision without accounting for permission changes. Cap cache-operation deadlines so an unavailable cache does not stall all API requests; fall back to the database only within its capacity budget. Test a Redis timeout and a cold cache under load before assuming fallback is safe.</p>
+<p>A lock needs a random ownership token, bounded expiry and compare-and-delete release, usually via a Lua script. A worker whose lock expired must not delete a newer worker's lock. Where stale writes would violate correctness, use database constraints or fencing tokens; a cache lock alone is not a transaction. Track hit rate, eviction, memory and origin query load together.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="nestjs-project-structure-scalable-apis.html">NestJS Project Structure for Scalable APIs: A Production Guide</a></li><li><a href="nodejs-api-security-best-practices.html">Node.js API Security: 15 Production Best Practices for 2026</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+</div>
 
           <footer class="blog-article-actions">
             <a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a>
@@ -405,13 +451,13 @@ maxmemory-policy allkeys-lru</code></pre>
           <div class="footer-grid">
             <div class="footer-col footer-brand">
               <p class="footer-logo">➜ ~/abubakkar</p>
-              <p class="footer-tagline">Full-stack developer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+              <p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
               <p class="footer-meta">● Open to remote &amp; freelance</p>
             </div>
             <nav class="footer-col" aria-label="Footer navigation">
               <h3 class="footer-heading">Pages</h3>
               <ul class="footer-links">
-                <li><a href="../index.html" class="no-arrow">home</a></li>
+                <li><a href="/" class="no-arrow">home</a></li>
                 <li><a href="../about.html" class="no-arrow">about</a></li>
                 <li><a href="../skills.html" class="no-arrow">skills</a></li>
                 <li><a href="../projects.html" class="no-arrow">projects</a></li>
@@ -446,5 +492,5 @@ maxmemory-policy allkeys-lru</code></pre>
 
   <script src="../js/terminal.js" defer></script>
   <script src="../js/main.js" defer></script>
-</body>
+<script src="../js/blog.js" defer></script></body>
 </html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL</title>
+  <meta name="description" content="Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting.">
+  <link rel="canonical" href="https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="author" content="Abubakkar Sajid"><meta name="theme-color" content="#0A0E0D">
+  <meta property="og:type" content="article"><meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer"><meta property="og:title" content="Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL"><meta property="og:description" content="Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting."><meta property="og:url" content="https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html"><meta property="og:image" content="https://www.abubakkar.dev/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Abubakkar Sajid developer portfolio"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL"><meta name="twitter:description" content="Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting."><meta name="twitter:image" content="https://www.abubakkar.dev/assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html",
+      "url": "https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html",
+      "name": "Deploy FastAPI on Ubuntu VPS with Nginx, Systemd & SSL",
+      "description": "Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html#article",
+      "headline": "Deploy FastAPI on Ubuntu VPS with Nginx, Systemd & SSL",
+      "description": "Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html"
+      },
+      "datePublished": "2026-11-14",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Deploy FastAPI on Ubuntu VPS with Nginx, Systemd & SSL",
+          "item": "https://www.abubakkar.dev/blog/deploy-fastapi-ubuntu-vps.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+</head>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a href="/" class="logo no-arrow">➜ ~/abubakkar</a><nav class="nav-desktop" aria-label="Main navigation"><a href="../about.html" class="nav-link no-arrow">/about</a><a href="../skills.html" class="nav-link no-arrow">/skills</a><a href="../projects.html" class="nav-link no-arrow">/projects</a><a href="../services.html" class="nav-link no-arrow">/services</a><a href="../experience.html" class="nav-link no-arrow">/experience</a><a href="../reviews.html" class="nav-link no-arrow">/reviews</a><a href="index.html" class="nav-link no-arrow">/blog</a><a href="../contact.html" class="nav-link no-arrow">/contact</a></nav>
+<div class="header-actions"><a href="../contact.html" class="btn-cmd btn-cmd--primary btn-cmd--hire no-arrow">$ ./hire_me.sh<span class="btn-cursor">▊</span></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">[≡]</button></div></div><nav class="nav-mobile" aria-label="Mobile navigation"><div class="nav-mobile-prompt">➜ ~ ls ~/pages</div><a href="../about.html">about.html</a><a href="../skills.html">skills.html</a><a href="../projects.html">projects.html</a><a href="../services.html">services.html</a><a href="../experience.html">experience.html</a><a href="../reviews.html">reviews.html</a><a href="index.html">blog/index.html</a><a href="../contact.html">contact.html</a></nav>
+</header>
+<main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL</span></nav>
+<section class="section" data-reveal><p class="section-heading">▤ blog <span class="comment">// Article</span></p>
+<div class="terminal blog-article-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">cat article.md</span></div><div class="terminal-body blog-article-body">
+<header class="blog-article-header"><div class="blog-meta-row"><span class="blog-meta">Python &amp; FastAPI · 2026-11-14</span><span class="blog-read-time">6 min read</span></div><h1 id="article-title" class="blog-article-title">Deploy FastAPI on Ubuntu VPS with Nginx, Systemd &amp; SSL</h1>
+<p class="blog-excerpt">Deploy a FastAPI service on an Ubuntu VPS with a non-root systemd service, Nginx, TLS, health checks, safe releases and troubleshooting.</p>
+<p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
+</header>
+<article class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#prerequisites-and-the-deployment-boundary">Prerequisites and the deployment boundary</a></li><li><a href="#create-an-unprivileged-application-and-environment">Create an unprivileged application and environment</a></li><li><a href="#supervise-uvicorn-with-systemd">Supervise Uvicorn with systemd</a></li><li><a href="#put-nginx-in-front-of-loopback">Put Nginx in front of loopback</a></li><li><a href="#enable-tls-and-verify-renewal">Enable TLS and verify renewal</a></li><li><a href="#release-rollback-and-database-changes">Release, rollback and database changes</a></li><li><a href="#troubleshooting-common-failures">Troubleshooting common failures</a></li><li><a href="#conclusion-and-next-checks">Conclusion and next checks</a></li></ul></nav>
+<p>This walkthrough separates application execution, process supervision and public HTTP access. Uvicorn listens on loopback, systemd supervises a non-root process and Nginx terminates public traffic. It is a single-server starting point, not high availability. Examples are reference configurations reviewed against documentation; they have not been deployed to your VPS.</p>
+<h2 id="prerequisites-and-the-deployment-boundary">Prerequisites and the deployment boundary</h2>
+<p>Use a supported Ubuntu release with systemd, a domain whose DNS points to the VPS and an SSH account with sudo. Keep a second SSH session available while changing network access. Replace api.example.com everywhere with your own hostname. Permit your actual SSH port before enabling any firewall. This example assumes a simple app without a database; a database-backed app also needs migrations, restricted credentials, backups and readiness checks.</p>
+<p>Install Python virtual-environment support, Nginx and the certificate tooling appropriate to your Ubuntu release. Choose the Certbot installation method from its official instructions; package commands vary between releases. Keep the application repository and lockfile in version control. Build a release directory using a reviewed commit, not an untracked copy of a developer's working tree.</p>
+<h2 id="create-an-unprivileged-application-and-environment">Create an unprivileged application and environment</h2>
+<pre><code>sudo useradd --system --home /srv/fastapi --shell /usr/sbin/nologin fastapi
+sudo install -d -o root -g fastapi -m 0750 /srv/fastapi/releases/initial
+sudo python3 -m venv /srv/fastapi/releases/initial/.venv
+sudo /srv/fastapi/releases/initial/.venv/bin/pip install fastapi uvicorn</code></pre>
+<p>The install command is suitable for a minimal demonstration. For a real release, pin and review the resolved versions in a lockfile and install from that. Keep deployed files root-owned and readable by the service group so the application cannot rewrite its own executable. Save this app as /srv/fastapi/releases/initial/app.py with mode 0640 and group fastapi.</p>
+<pre><code>from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get(&quot;/health/live&quot;)
+async def live():
+    return {&quot;status&quot;: &quot;ok&quot;}</code></pre>
+<p>Create /srv/fastapi/current as a symlink to the initial release. Keep an optional /etc/fastapi.env root-owned and mode 0600. The system service manager can read it before switching user. Do not put credentials in the unit file, repository or shell history. Environment variables are not an encrypted secret store; restrict host and process access.</p>
+<h2 id="supervise-uvicorn-with-systemd">Supervise Uvicorn with systemd</h2>
+<p>Save the following as /etc/systemd/system/fastapi.service. No writable application directory is required for this minimal service. If your real service needs uploads or temporary files, create a dedicated writable path and review the sandbox settings rather than granting write access to the entire release.</p>
+<pre><code>[Unit]
+Description=FastAPI application
+After=network.target
+
+[Service]
+Type=simple
+User=fastapi
+Group=fastapi
+WorkingDirectory=/srv/fastapi/current
+EnvironmentFile=-/etc/fastapi.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/srv/fastapi/current/.venv/bin/uvicorn app:app --host 127.0.0.1 --port 8000 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target</code></pre>
+<pre><code>sudo systemd-analyze verify /etc/systemd/system/fastapi.service
+sudo systemctl daemon-reload
+sudo systemctl enable --now fastapi
+curl --fail http://127.0.0.1:8000/health/live</code></pre>
+<p>Start with one process and measure. Adding workers multiplies memory use and database pool size. Background tasks in a web process are not a durable queue; use a worker with persisted jobs for work that must survive a restart. A liveness endpoint proves the process responds, while readiness should separately test critical dependencies with short deadlines.</p>
+<h2 id="put-nginx-in-front-of-loopback">Put Nginx in front of loopback</h2>
+<p>Create an Nginx site configuration, enable it using your distribution's convention and validate before reloading. The proxy overwrites forwarded headers and only trusts loopback at Uvicorn. If you add a CDN or another proxy, review the entire trust chain. Do not expose port 8000 publicly.</p>
+<pre><code>server {
+    listen 80;
+    server_name api.example.com;
+    client_max_body_size 1m;
+
+    location / {
+        proxy_pass http://127.0.0.1:8000;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 60s;
+    }
+}</code></pre>
+<pre><code>sudo nginx -t
+sudo systemctl reload nginx</code></pre>
+<p>This configuration handles ordinary HTTP requests. WebSockets require explicit Upgrade handling. Streaming responses may require disabling proxy buffering for selected routes; avoid changing buffering for the entire service without understanding memory, connection and timeout behavior.</p>
+<h2 id="enable-tls-and-verify-renewal">Enable TLS and verify renewal</h2>
+<p>After DNS resolves to the server and ports 80 and 443 are reachable, use your installed Certbot Nginx integration to issue a certificate and configure HTTPS. Inspect the resulting configuration and verify HTTP redirects to HTTPS. Run the renewal dry run using the installed certificate tool and check the renewal timer. Do not add HSTS with includeSubDomains until every relevant subdomain supports HTTPS.</p>
+<p>Check the public health route with curl --fail https://api.example.com/health/live. Then test one representative authenticated application request. A certificate and a green health check do not establish object authorization, correct CORS or safe error responses; verify those independently.</p>
+<h2 id="release-rollback-and-database-changes">Release, rollback and database changes</h2>
+<p>Install a new immutable release beside the old one, run checks, then atomically switch the current symlink and restart the service. Keep the prior release for rollback. A single-process restart causes a brief interruption; zero-downtime releases need an additional process or host and controlled traffic switching. Use backward-compatible migrations before introducing code that requires new columns. Rolling code back cannot undo a destructive data migration.</p>
+<p>Rehearse backup restoration separately from deployment. Store backups off-host, monitor disk usage and log rotation, and check expiry/renewal alerts. Keep request IDs and redacted error logs so incidents can be investigated without collecting full authorization headers or customer payloads.</p>
+<h2 id="troubleshooting-common-failures">Troubleshooting common failures</h2>
+<ul><li><strong>502 from Nginx:</strong> check systemctl status fastapi, journalctl -u fastapi and the loopback health route. Verify import path, permissions and the selected virtual environment.</li><li><strong>Redirects to HTTP:</strong> check forwarded protocol handling and which proxies Uvicorn trusts. Never trust arbitrary public forwarded headers.</li><li><strong>Certificate validation failure:</strong> check DNS, firewall rules and the certificate challenge route before retrying issuance.</li><li><strong>Only large or slow requests fail:</strong> compare application limits with proxy body size and timeout settings. Raising limits can amplify denial-of-service risk.</li></ul>
+<h2 id="conclusion-and-next-checks">Conclusion and next checks</h2>
+<p>A maintainable VPS deployment has explicit process ownership, a narrow public ingress and a repeatable recovery path. Measure capacity with the <a href="api-load-testing-p95-throughput.html">API load-testing guide</a>, review <a href="linux-for-developers-essentials.html">Linux diagnostics</a> and compare <a href="fastapi-vs-nodejs.html">FastAPI and Node.js architecture</a>. For portfolio context, see <a href="../projects.html">API Test Lab and other projects</a> or <a href="../contact.html">discuss a backend deployment</a>.</p>
+<p>References: <a href="https://fastapi.tiangolo.com/deployment/manually/">FastAPI deployment</a>, <a href="https://nginx.org/en/docs/http/ngx_http_proxy_module.html">Nginx proxy module</a>, <a href="https://certbot.eff.org/instructions">Certbot installation instructions</a>.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="api-load-testing-p95-throughput.html">API Load Testing: p95 Latency, Throughput &amp; Bottlenecks</a></li><li><a href="linux-for-developers-essentials.html">Linux for Developers: Essential Commands &amp; Environment Setup</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+</article>
+<footer class="blog-article-actions"><a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a><a href="../contact.html" class="btn-cmd btn-cmd--primary no-arrow">$ ./discuss_architecture.sh</a></footer></div></div></section></main>
+<footer class="site-footer"><div class="container"><div class="terminal footer-terminal"><div class="terminal-titlebar"><div class="terminal-dots"><span class="dot-red"></span><span class="dot-amber"></span><span class="dot-green"></span></div><span class="terminal-title">footer.sh  ~/abubakkar</span></div><div class="terminal-body footer-body"><div class="footer-grid"><div class="footer-col footer-brand"><p class="footer-logo">➜ ~/abubakkar</p>
+<p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+<p class="footer-meta">● Open to remote &amp; freelance</p>
+</div><nav class="footer-col" aria-label="Footer navigation"><h3 class="footer-heading">Pages</h3>
+<ul class="footer-links"><li><a href="/" class="no-arrow">home</a></li><li><a href="../about.html" class="no-arrow">about</a></li><li><a href="../projects.html" class="no-arrow">projects</a></li><li><a href="../services.html" class="no-arrow">services</a></li><li><a href="index.html" class="no-arrow">blog</a></li><li><a href="../contact.html" class="no-arrow">contact</a></li></ul></nav>
+<div class="footer-col"><h3 class="footer-heading">Contact</h3>
+<ul class="footer-links"><li><a href="mailto:hello@abubakkar.dev" class="no-arrow">hello@abubakkar.dev</a></li><li><a href="../contact.html" class="no-arrow">Get in touch →</a></li></ul></div></div><div class="footer-bottom"><p class="footer-copy">© 2026 Abubakkar Sajid · Built with HTML, CSS &amp; JS</p>
+<a href="#" class="back-to-top no-arrow">▲ back to top</a></div></div></div></div></footer><div class="toast" data-toast role="status" aria-live="polite"><span class="toast-message" data-toast-message></span><button type="button" class="toast-dismiss">[dismiss]</button></div><script src="../js/terminal.js" defer></script><script src="../js/main.js" defer></script>
+<script src="../js/blog.js" defer></script></body></html>

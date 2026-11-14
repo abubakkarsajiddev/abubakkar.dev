@@ -10,7 +10,7 @@
   <meta name="author" content="Abubakkar Sajid">
   <meta name="theme-color" content="#0A0E0D">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Abubakkar Sajid - Full-Stack &amp; Backend Developer">
+  <meta property="og:site_name" content="Abubakkar Sajid | Backend Engineer &amp; SaaS Developer">
   <meta property="og:title" content="Reliable Webhooks in Node.js: Retries, Queues &amp; Idempotency">
   <meta property="og:description" content="Build bulletproof webhook ingestion in Node.js: raw payload signature verification, idempotency keys, background queue processing with BullMQ, and exponential backoff.">
   <meta property="og:url" content="https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html">
@@ -26,66 +26,105 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html#article",
-        "headline": "Reliable Webhooks in Node.js: Retries, Queues & Idempotency",
-        "description": "Build bulletproof webhook ingestion in Node.js: raw payload signature verification, idempotency keys, background queue processing with BullMQ, and exponential backoff.",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html"
-        },
-        "url": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html",
-        "datePublished": "2026-10-23",
-        "dateModified": "2026-10-23",
-        "author": {
-          "@type": "Person",
-          "@id": "https://www.abubakkar.dev/#person",
-          "name": "Abubakkar Sajid",
-          "url": "https://www.abubakkar.dev/about.html"
-        },
-        "publisher": {
-          "@id": "https://www.abubakkar.dev/#person"
-        },
-        "image": "https://www.abubakkar.dev/assets/og-image.png",
-        "articleSection": "Backend Engineering",
-        "inLanguage": "en"
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.abubakkar.dev/#person",
+      "name": "Abubakkar Sajid",
+      "jobTitle": "Backend Engineer & SaaS Developer",
+      "url": "https://www.abubakkar.dev/",
+      "image": "https://www.abubakkar.dev/assets/profile.png",
+      "sameAs": [
+        "https://github.com/Innocent-Developer",
+        "https://www.linkedin.com/in/mughal-abubakkar"
+      ],
+      "knowsAbout": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "SaaS Architecture",
+        "AI Integrations"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.abubakkar.dev/#website",
+      "url": "https://www.abubakkar.dev/",
+      "name": "Abubakkar Sajid",
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.abubakkar.dev/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Blog",
-            "item": "https://www.abubakkar.dev/blog/index.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Reliable Webhooks Node.js",
-            "item": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html"
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html",
+      "url": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html",
+      "name": "Reliable Webhooks in Node.js: Retries, Queues & Idempotency",
+      "description": "Build bulletproof webhook ingestion in Node.js: raw payload signature verification, idempotency keys, background queue processing with BullMQ, and exponential backoff.",
+      "isPartOf": {
+        "@id": "https://www.abubakkar.dev/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html#article",
+      "headline": "Reliable Webhooks in Node.js: Retries, Queues & Idempotency",
+      "description": "Build bulletproof webhook ingestion in Node.js: raw payload signature verification, idempotency keys, background queue processing with BullMQ, and exponential backoff.",
+      "mainEntityOfPage": {
+        "@id": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html"
+      },
+      "datePublished": "2026-10-23",
+      "dateModified": "2026-11-14",
+      "author": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "publisher": {
+        "@id": "https://www.abubakkar.dev/#person"
+      },
+      "image": "https://www.abubakkar.dev/assets/og-image.png",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.abubakkar.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.abubakkar.dev/blog/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reliable Webhooks in Node.js: Retries, Queues & Idempotency",
+          "item": "https://www.abubakkar.dev/blog/reliable-webhooks-nodejs.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
 </head>
-<body>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a href="../index.html" class="logo no-arrow">➜ ~/abubakkar</a>
+      <a href="/" class="logo no-arrow">➜ ~/abubakkar</a>
       <nav class="nav-desktop" aria-label="Main navigation">
         <a href="../about.html" class="nav-link no-arrow">/about</a>
         <a href="../skills.html" class="nav-link no-arrow">/skills</a>
@@ -114,9 +153,9 @@
     </nav>
   </header>
 
-  <main class="container page-main blog-article-main">
+  <main id="main-content" class="container page-main blog-article-main"><nav class="container breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/index.html">Blog</a> / <span aria-current="page">Reliable Webhooks in Node.js: Retries, Queues &amp; Idempotency</span></nav>
     <section class="section" data-reveal>
-      <h2 class="section-heading">▤ blog <span class="comment">// Article</span></h2>
+      <p class="section-heading">▤ blog <span class="comment">// Article</span></p>
       <div class="terminal blog-article-terminal">
         <div class="terminal-titlebar">
           <div class="terminal-dots">
@@ -127,27 +166,25 @@
           <span class="terminal-title">cat article.md</span>
         </div>
         <div class="terminal-body blog-article-body">
-          <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a> <span aria-hidden="true">/</span>
-            <a href="index.html">Blog</a> <span aria-hidden="true">/</span>
-            <span>Reliable Webhooks Node.js</span>
-          </nav>
+
           <header class="blog-article-header">
             <div class="blog-meta-row">
               <span class="blog-meta">Node.js · Backend Systems · Oct 23, 2026</span>
-              <span class="blog-read-time">12 min read</span>
+              <span class="blog-read-time">13 min read</span>
             </div>
             <h1 id="article-title" class="blog-article-title">Reliable Webhooks in Node.js: Retries, Queues &amp; Idempotency</h1>
             <p class="blog-excerpt">Webhooks are the backbone of event-driven architectures, yet naive endpoints regularly drop events, double-charge customers, or crash under retry storms. Master production webhook ingestion in Node.js with raw signature verification, BullMQ background queues, and strict PostgreSQL idempotency.</p>
-            <p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Full Stack Developer</p>
+            <p class="article-updated">Updated <time datetime="2026-11-14">2026-11-14</time></p>
+<p class="blog-author">By <a href="../about.html">Abubakkar Sajid</a> · Backend Engineer &amp; SaaS Developer</p>
           </header>
 
-          <div class="blog-prose">
+          <div class="blog-prose"><nav class="article-toc" aria-label="Table of contents"><p><strong>In this article</strong></p>
+<ul><li><a href="#why-webhooks-fail-in-production">Why Webhooks Fail in Production</a></li><li><a href="#step-1-cryptographic-signature-verification-with-raw-bodies">Step 1: Cryptographic Signature Verification with Raw Bodies</a></li><li><a href="#step-2-the-two-phase-ingestion-architecture">Step 2: The Two-Phase Ingestion Architecture</a></li><li><a href="#step-3-database-idempotency-schema-in-postgresql">Step 3: Database Idempotency Schema in PostgreSQL</a></li><li><a href="#step-4-background-queue-processing-with-bullmq">Step 4: Background Queue Processing with BullMQ</a></li><li><a href="#step-5-exponential-backoff-jitter-and-dead-letter-queues-dlq">Step 5: Exponential Backoff, Jitter, and Dead-Letter Queues (DLQ)</a></li><li><a href="#step-6-assembling-the-express-endpoint">Step 6: Assembling the Express Endpoint</a></li><li><a href="#production-best-practices-checklist">Production Best Practices Checklist</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li><li><a href="#close-the-database-to-queue-failure-gap">Close the database-to-queue failure gap</a></li></ul></nav>
             <p>In modern cloud systems, webhooks are the primary mechanism for asynchronous inter-service communication. Payment gateways like Stripe, communication APIs like Twilio or WhatsApp Business, and version control platforms like GitHub rely on HTTP POST webhooks to notify your backend of critical real-world events. When an invoice is paid, a subscription is upgraded, or an external AI model finishes a batch job, an incoming webhook notifies your application to execute business side effects.</p>
             <p>However, treating a webhook endpoint like a standard synchronous REST route is an architectural anti-pattern. Webhooks operate across untrusted public networks where network drops, server restarts, downstream database delays, and provider retries are daily occurrences. If your handler takes longer than 2–3 seconds to respond, providers assume delivery failed and trigger automatic retry storms. Without strict <strong>idempotency controls</strong> and <strong>asynchronous background queues</strong>, your application will process duplicate events, double-credit user accounts, or exhaust its database connection pool.</p>
             <p>In this comprehensive guide, we engineer an enterprise-grade webhook ingestion architecture in Node.js and TypeScript. We will cover <strong>raw body preservation for HMAC-SHA256 signature verification</strong>, <strong>immediate 202 Accepted acknowledgment</strong>, <strong>PostgreSQL idempotency tracking</strong>, <strong>background queue processing with BullMQ and Redis</strong>, and <strong>exponential backoff with jitter retry strategies</strong>. For background on queuing infrastructure, check our guide on <a href="redis-caching-nodejs-guide.html">Redis caching and scaling in Node.js</a> and our overview of <a href="nodejs-api-security-best-practices.html">Node.js API security best practices</a>.</p>
 
-            <h2>Why Webhooks Fail in Production</h2>
+            <h2 id="why-webhooks-fail-in-production">Why Webhooks Fail in Production</h2>
             <p>Before implementing defensive controls, let us examine the common failure modes of naive webhook handlers:</p>
             <ul>
               <li><strong>Provider Timeouts:</strong> Most third-party platforms enforce strict HTTP timeouts (e.g., Stripe times out after 10–20 seconds; GitHub after 10 seconds; Slack after 3 seconds). If your handler performs database writes, sends customer emails, or triggers AI generations synchronously inside the HTTP handler, it will periodically time out, triggering repeated delivery attempts.</li>
@@ -156,7 +193,7 @@
               <li><strong>JSON Mutation Bugs:</strong> Standard Express middleware (such as <code>express.json()</code>) parses and serializes request bodies into JavaScript objects. This alters whitespace, key ordering, or Unicode characters, completely invalidating cryptographic signature checks.</li>
             </ul>
 
-            <h2>Step 1: Cryptographic Signature Verification with Raw Bodies</h2>
+            <h2 id="step-1-cryptographic-signature-verification-with-raw-bodies">Step 1: Cryptographic Signature Verification with Raw Bodies</h2>
             <p>Never process an incoming webhook without verifying its cryptographic signature. A publicly exposed webhook URL can be called by anyone; signature verification guarantees that the payload originated from the authentic provider and was not altered in transit.</p>
             <p>Signature verification uses Hash-based Message Authentication Codes (HMAC-SHA256). The provider hashes the raw, unparsed payload using a shared secret and transmits the digest in an HTTP header (e.g., <code>Stripe-Signature</code> or <code>X-Hub-Signature-256</code>). Your server must compute the exact same hash using its private signing secret and compare them.</p>
 
@@ -180,67 +217,19 @@ app.use(express.json());</code></pre>
 
             <h3>Verifying Signatures with Constant-Time Comparison</h3>
             <p>When comparing cryptographic hashes, never use the standard equality operator (<code>===</code>). String comparison operators terminate early upon finding the first mismatched character, creating a timing attack vulnerability that allows attackers to iteratively guess valid signatures. Always use Node.js's native <code>crypto.timingSafeEqual()</code>:</p>
-            <pre><code>import crypto from "crypto";
+            <pre><code>import Stripe from &#x27;stripe&#x27;;
 
-interface VerificationResult {
-  isValid: boolean;
-  error?: string;
-}
+const apiKey = process.env.STRIPE_SECRET_KEY;
+const webhookSecret = process.env.STRIPE_WEBHOOK_SECRET;
+if (!apiKey || !webhookSecret) throw new Error(&#x27;Missing Stripe configuration&#x27;);
+const stripe = new Stripe(apiKey);
 
-export function verifyWebhookSignature(
-  rawPayload: Buffer,
-  signatureHeader: string | undefined,
-  secret: string,
-  toleranceSeconds: number = 300
-): VerificationResult {
-  if (!signatureHeader) {
-    return { isValid: false, error: "Missing signature header" };
-  }
-
-  // Parse header components: e.g., t=1729681200,v1=9f8a7c...
-  const parts = signatureHeader.split(",").reduce((acc, part) =&gt; {
-    const [key, val] = part.split("=");
-    if (key &amp;&amp; val) acc[key.trim()] = val.trim();
-    return acc;
-  }, {} as Record&lt;string, string&gt;);
-
-  const timestamp = parts["t"];
-  const expectedSignature = parts["v1"];
-
-  if (!timestamp || !expectedSignature) {
-    return { isValid: false, error: "Malformed signature header components" };
-  }
-
-  // 1. Prevent Replay Attacks: Enforce maximum timestamp age (e.g., 5 minutes)
-  const eventTime = parseInt(timestamp, 10);
-  const currentTime = Math.floor(Date.now() / 1000);
-  if (Math.abs(currentTime - eventTime) &gt; toleranceSeconds) {
-    return { isValid: false, error: "Timestamp outside tolerance window (replay attack)" };
-  }
-
-  // 2. Compute HMAC-SHA256 signature
-  const signedPayload = `${timestamp}.${rawPayload.toString("utf8")}`;
-  const computedSignature = crypto
-    .createHmac("sha256", secret)
-    .update(signedPayload, "utf8")
-    .digest("hex");
-
-  // 3. Constant-Time Buffer Comparison
-  const computedBuf = Buffer.from(computedSignature, "hex");
-  const expectedBuf = Buffer.from(expectedSignature, "hex");
-
-  if (computedBuf.length !== expectedBuf.length) {
-    return { isValid: false, error: "Signature length mismatch" };
-  }
-
-  const isMatch = crypto.timingSafeEqual(computedBuf, expectedBuf);
-  return {
-    isValid: isMatch,
-    error: isMatch ? undefined : "Invalid cryptographic signature"
-  };
+// Use the maintained provider verifier with the original raw Buffer.
+function verifyStripeEvent(rawBody: Buffer, signature: string) {
+  return stripe.webhooks.constructEvent(rawBody, signature, webhookSecret!);
 }</code></pre>
 
-            <h2>Step 2: The Two-Phase Ingestion Architecture</h2>
+            <h2 id="step-2-the-two-phase-ingestion-architecture">Step 2: The Two-Phase Ingestion Architecture</h2>
             <p>To eliminate provider timeouts and protect system availability, decouple webhook ingestion into two distinct phases:</p>
             <ol>
               <li><strong>Synchronous Ingestion Phase (&lt; 200ms):</strong>
@@ -263,7 +252,7 @@ export function verifyWebhookSignature(
               </li>
             </ol>
 
-            <h2>Step 3: Database Idempotency Schema in PostgreSQL</h2>
+            <h2 id="step-3-database-idempotency-schema-in-postgresql">Step 3: Database Idempotency Schema in PostgreSQL</h2>
             <p>Idempotency ensures that processing an event multiple times produces the exact same outcome as processing it once. Create a dedicated <code>webhook_events</code> table in PostgreSQL with strict uniqueness constraints:</p>
             <pre><code>CREATE TYPE webhook_status AS ENUM ('received', 'processing', 'completed', 'failed');
 
@@ -282,32 +271,46 @@ CREATE TABLE webhook_events (
   CONSTRAINT uq_webhook_provider_event UNIQUE (provider, event_id)
 );
 
-CREATE INDEX idx_webhook_status_created ON webhook_events (status, received_at);</code></pre>
+CREATE INDEX idx_webhook_status_created ON webhook_events (status, received_at);
+
+CREATE TABLE webhook_outbox (
+  provider text NOT NULL,
+  event_id text NOT NULL,
+  event_type text NOT NULL,
+  published_at timestamptz,
+  PRIMARY KEY (provider, event_id),
+  FOREIGN KEY (provider, event_id) REFERENCES webhook_events (provider, event_id)
+);</code></pre>
             <p>When an incoming webhook arrives, use an <code>ON CONFLICT DO NOTHING</code> query. If the row already exists, the database immediately rejects the duplicate write without error, allowing the HTTP endpoint to acknowledge the provider safely:</p>
             <pre><code>async function recordIncomingEvent(
-  provider: string,
-  eventId: string,
-  eventType: string,
-  payload: any
-): Promise&lt;{ isDuplicate: boolean; id?: string }&gt; {
-  const sql = `
-    INSERT INTO webhook_events (provider, event_id, event_type, payload)
-    VALUES ($1, $2, $3, $4)
-    ON CONFLICT (provider, event_id) DO NOTHING
-    RETURNING id;
-  `;
-  const result = await pool.query(sql, [provider, eventId, eventType, JSON.stringify(payload)]);
-
-  if (result.rowCount === 0) {
-    return { isDuplicate: true };
-  }
-  return { isDuplicate: false, id: result.rows[0].id };
+  provider: string, eventId: string, eventType: string, payload: unknown
+): Promise&lt;{ isDuplicate: boolean }&gt; {
+  const client = await pool.connect();
+  try {
+    await client.query(&#x27;BEGIN&#x27;);
+    const result = await client.query(
+      `INSERT INTO webhook_events (provider, event_id, event_type, payload)
+       VALUES ($1, $2, $3, $4) ON CONFLICT (provider, event_id) DO NOTHING
+       RETURNING id`, [provider, eventId, eventType, JSON.stringify(payload)]
+    );
+    if (result.rowCount) {
+      await client.query(
+        &#x27;INSERT INTO webhook_outbox (provider, event_id, event_type) VALUES ($1, $2, $3)&#x27;,
+        [provider, eventId, eventType]
+      );
+    }
+    await client.query(&#x27;COMMIT&#x27;);
+    return { isDuplicate: !result.rowCount };
+  } catch (error) {
+    await client.query(&#x27;ROLLBACK&#x27;);
+    throw error;
+  } finally { client.release(); }
 }</code></pre>
 
-            <h2>Step 4: Background Queue Processing with BullMQ</h2>
+            <h2 id="step-4-background-queue-processing-with-bullmq">Step 4: Background Queue Processing with BullMQ</h2>
             <p><strong>BullMQ</strong> is the industry-standard Redis-backed queue library for Node.js. It provides native support for delayed jobs, exponential retries, parent-child job workflows, and dead-letter queue isolation.</p>
             <p>Install BullMQ:</p>
-            <pre><code>npm install bullmq</code></pre>
+            <pre><code>npm install bullmq stripe</code></pre>
 
             <h3>Configuring the Producer Queue</h3>
             <p>Configure the ingestion queue with explicit retry policies and unique job IDs to prevent duplicate queuing:</p>
@@ -335,8 +338,8 @@ export async function enqueueWebhook(provider: string, eventId: string, eventTyp
     eventType,
     { provider, eventId },
     {
-      // Using provider eventId as BullMQ jobId prevents duplicate jobs in the queue!
-      jobId: `${provider}:${eventId}`
+      // Colon-free queue ID; database uniqueness remains the durable boundary.
+      jobId: Buffer.from(JSON.stringify([provider, eventId])).toString("base64url")
     }
   );
 }</code></pre>
@@ -363,9 +366,9 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
 
       // Lock the event row for update to prevent concurrent worker execution
       const eventRes = await client.query(
-        `SELECT id, event_type, payload, status 
-         FROM webhook_events 
-         WHERE provider = $1 AND event_id = $2 
+        `SELECT id, event_type, payload, status
+         FROM webhook_events
+         WHERE provider = $1 AND event_id = $2
          FOR UPDATE`,
         [provider, eventId]
       );
@@ -384,8 +387,8 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
 
       // Mark status as processing
       await client.query(
-        `UPDATE webhook_events 
-         SET status = 'processing', attempts = attempts + 1 
+        `UPDATE webhook_events
+         SET status = 'processing', attempts = attempts + 1
          WHERE id = $1`,
         [event.id]
       );
@@ -395,8 +398,8 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
 
       // Mark completed
       await client.query(
-        `UPDATE webhook_events 
-         SET status = 'completed', processed_at = now() 
+        `UPDATE webhook_events
+         SET status = 'completed', processed_at = now()
          WHERE id = $1`,
         [event.id]
       );
@@ -406,8 +409,8 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
       await client.query("ROLLBACK");
       // Record error on the event record
       await pool.query(
-        `UPDATE webhook_events 
-         SET last_error = $1 
+        `UPDATE webhook_events
+         SET last_error = $1, status = 'failed', attempts = attempts + 1
          WHERE provider = $2 AND event_id = $3`,
         [error.message, provider, eventId]
       );
@@ -423,7 +426,7 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
   }
 );</code></pre>
 
-            <h2>Step 5: Exponential Backoff, Jitter, and Dead-Letter Queues (DLQ)</h2>
+            <h2 id="step-5-exponential-backoff-jitter-and-dead-letter-queues-dlq">Step 5: Exponential Backoff, Jitter, and Dead-Letter Queues (DLQ)</h2>
             <p>When a worker fails due to an external outage (such as a database deadlock or third-party API 500 error), retrying immediately overwhelms the struggling service. <strong>Exponential backoff</strong> doubles the delay between successive attempts.</p>
             <p>Furthermore, in large distributed fleets, add <strong>full jitter</strong> to randomize retry timestamps. Without jitter, all workers that failed at time <code>T</code> will retry together at time <code>T + delay</code>, re-creating the initial traffic spike.</p>
             <h3>Handling the Dead-Letter Queue (DLQ)</h3>
@@ -442,68 +445,26 @@ export const webhookWorker = new Worker&lt;WebhookJobData&gt;(
   }
 });
 
-// Admin endpoint to manually re-queue fixed dead-letter webhooks
-app.post("/admin/webhooks/replay/:id", requireAdmin, async (req, res) =&gt; {
-  const { id } = req.params;
-  const event = await pool.query("SELECT * FROM webhook_events WHERE id = $1", [id]);
-  
-  if (event.rowCount === 0) {
-    return res.status(404).json({ error: "Event not found" });
-  }
+</code></pre>
+<p>For manual replay, authorize an operator and retry a failed queue job using the queue API. Do not reset completed events or grant a public replay endpoint. Keep an audit trail and require idempotent downstream actions. Queue deduplication lasts only while the job exists.</p>
 
-  await pool.query("UPDATE webhook_events SET status = 'received' WHERE id = $1", [id]);
-  await enqueueWebhook(event.rows[0].provider, event.rows[0].event_id, event.rows[0].event_type);
-
-  res.json({ message: "Webhook successfully re-enqueued for execution" });
-});</code></pre>
-
-            <h2>Step 6: Assembling the Express Endpoint</h2>
+            <h2 id="step-6-assembling-the-express-endpoint">Step 6: Assembling the Express Endpoint</h2>
             <p>Now, combine all controls into a clean, unified Express route:</p>
-            <pre><code>app.post("/api/webhooks/stripe", async (req, res) =&gt; {
-  const rawBody = req.body as Buffer;
-  const signature = req.headers["stripe-signature"] as string;
-
-  // 1. Verify HMAC Signature
-  const verification = verifyWebhookSignature(
-    rawBody,
-    signature,
-    process.env.STRIPE_WEBHOOK_SECRET!
-  );
-
-  if (!verification.isValid) {
-    console.warn("Rejected unauthorized webhook:", verification.error);
-    return res.status(400).send(`Webhook Error: ${verification.error}`);
+            <pre><code>app.post(&#x27;/api/webhooks/stripe&#x27;, async (req, res, next) =&gt; {
+  const signature = req.headers[&#x27;stripe-signature&#x27;];
+  if (typeof signature !== &#x27;string&#x27; || !Buffer.isBuffer(req.body)) {
+    return res.status(400).send(&#x27;Invalid webhook request&#x27;);
   }
-
-  // 2. Parse JSON safely now that authenticity is proven
-  let event: any;
+  let event: Stripe.Event;
+  try { event = verifyStripeEvent(req.body, signature); }
+  catch { return res.status(400).send(&#x27;Invalid webhook signature&#x27;); }
   try {
-    event = JSON.parse(rawBody.toString("utf8"));
-  } catch (err) {
-    return res.status(400).send("Malformed JSON body");
-  }
-
-  // 3. Persist Event Idempotently in PostgreSQL
-  const { isDuplicate } = await recordIncomingEvent(
-    "stripe",
-    event.id,
-    event.type,
-    event
-  );
-
-  if (isDuplicate) {
-    // Acknowledge duplicate immediately without re-enqueuing
-    return res.status(200).json({ received: true, note: "duplicate" });
-  }
-
-  // 4. Enqueue to BullMQ for Asynchronous Background Processing
-  await enqueueWebhook("stripe", event.id, event.type);
-
-  // 5. Acknowledge Provider within 150ms
-  return res.status(202).json({ received: true });
+    await recordIncomingEvent(&#x27;stripe&#x27;, event.id, event.type, event);
+    return res.status(202).json({ received: true });
+  } catch (error) { return next(error); }
 });</code></pre>
 
-            <h2>Production Best Practices Checklist</h2>
+            <h2 id="production-best-practices-checklist">Production Best Practices Checklist</h2>
             <ul>
               <li>Always verify cryptographic signatures against the raw body buffer using constant-time comparison.</li>
               <li>Acknowledge webhooks with HTTP 200 or 202 in under 200ms before triggering business logic.</li>
@@ -513,7 +474,7 @@ app.post("/admin/webhooks/replay/:id", requireAdmin, async (req, res) =&gt; {
               <li>Set up alerting on dead-letter queue failures and provide an administrative replay endpoint.</li>
             </ul>
 
-            <h2>Frequently Asked Questions</h2>
+            <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
             <h3>Why should I return HTTP 202 instead of HTTP 200?</h3>
             <p>HTTP 202 Accepted explicitly signals to clients that the request has been received and validated, but processing has not yet concluded. However, some older providers require an exact 200 OK. Both are acceptable as long as response time remains under 200ms.</p>
 
@@ -524,7 +485,37 @@ app.post("/admin/webhooks/replay/:id", requireAdmin, async (req, res) =&gt; {
             <p>If your database is completely unreachable during ingestion, return an HTTP 503 Service Unavailable. The provider will recognize the transient failure and automatically retry delivery according to its published retry schedule.</p>
 
             <p>If you need assistance designing resilient backend architectures, event-driven queues, or high-volume payment integrations, explore our <a href="../services.html">backend engineering services</a>, inspect our <a href="../projects.html">verified case studies</a>, or consult our <a href="../skills.html">technical skills overview</a>. You can also <a href="../contact.html">contact Abubakkar Sajid directly to discuss your integration</a>.</p>
-          </div>
+          <h2 id="close-the-database-to-queue-failure-gap">Close the database-to-queue failure gap</h2>
+<p>If ingestion commits an event row and then crashes before queue publication, the event is durable but may never run. Write an outbox row in the same database transaction as the deduplicated event. A dispatcher publishes outstanding rows and marks them delivered; publish may occur twice, so the consumer must remain idempotent. Alternatively, claim pending event rows directly from the database with bounded leases and retry scheduling.</p>
+<pre><code>// Call from a supervised dispatcher loop with bounded retries/backoff.
+async function dispatchOne() {
+  const client = await pool.connect();
+  try {
+    await client.query(&#x27;BEGIN&#x27;);
+    const result = await client.query(
+      `SELECT provider, event_id, event_type FROM webhook_outbox
+       WHERE published_at IS NULL LIMIT 1 FOR UPDATE SKIP LOCKED`
+    );
+    const row = result.rows[0];
+    if (row) {
+      await enqueueWebhook(row.provider, row.event_id, row.event_type);
+      await client.query(
+        `UPDATE webhook_outbox SET published_at = now()
+         WHERE provider = $1 AND event_id = $2`, [row.provider, row.event_id]
+      );
+    }
+    await client.query(&#x27;COMMIT&#x27;);
+  } catch (error) {
+    await client.query(&#x27;ROLLBACK&#x27;);
+    throw error;
+  } finally { client.release(); }
+}</code></pre>
+<p>This compact dispatcher holds a transaction across queue publication. Use short producer connection deadlines; at higher volume prefer bounded leases and short claims. A crash after publish but before commit can publish twice, so database processing remains idempotent. The worker domain function must restrict its transaction to local writes; use another outbox for remote side effects.</p>
+<p>Enforce a unique provider event ID within the correct provider account and environment. Return success only after durable acceptance. Verify signatures over the raw body, enforce provider timestamp rules and keep payload sizes bounded. Replay a duplicate, a delayed event and a crash between the external side effect and local completion to verify recovery behavior. Never claim exactly-once processing across an arbitrary remote API without a concrete idempotency contract.</p>
+<aside class="related-posts" aria-label="Related articles"><h2>Related articles</h2>
+<ul><li><a href="nestjs-project-structure-scalable-apis.html">NestJS Project Structure for Scalable APIs: A Production Guide</a></li><li><a href="nodejs-api-security-best-practices.html">Node.js API Security: 15 Production Best Practices for 2026</a></li><li><a href="redis-caching-nodejs-guide.html">Redis Caching in Node.js: TTL, Invalidation &amp; Scaling</a></li></ul><p>See <a href="../projects.html">backend projects</a> or <a href="../contact.html">discuss a SaaS project</a>.</p>
+</aside>
+</div>
 
           <footer class="blog-article-actions">
             <a href="index.html" class="btn-cmd no-arrow">$ cd ~/blog</a>
@@ -550,13 +541,13 @@ app.post("/admin/webhooks/replay/:id", requireAdmin, async (req, res) =&gt; {
           <div class="footer-grid">
             <div class="footer-col footer-brand">
               <p class="footer-logo">➜ ~/abubakkar</p>
-              <p class="footer-tagline">Full-stack developer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
+              <p class="footer-tagline">Backend engineer building SaaS, APIs &amp; AI products from Lahore, Pakistan.</p>
               <p class="footer-meta">● Open to remote &amp; freelance</p>
             </div>
             <nav class="footer-col" aria-label="Footer navigation">
               <h3 class="footer-heading">Pages</h3>
               <ul class="footer-links">
-                <li><a href="../index.html" class="no-arrow">home</a></li>
+                <li><a href="/" class="no-arrow">home</a></li>
                 <li><a href="../about.html" class="no-arrow">about</a></li>
                 <li><a href="../skills.html" class="no-arrow">skills</a></li>
                 <li><a href="../projects.html" class="no-arrow">projects</a></li>
@@ -591,5 +582,5 @@ app.post("/admin/webhooks/replay/:id", requireAdmin, async (req, res) =&gt; {
 
   <script src="../js/terminal.js" defer></script>
   <script src="../js/main.js" defer></script>
-</body>
+<script src="../js/blog.js" defer></script></body>
 </html>
