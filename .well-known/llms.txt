@@ -5,13 +5,13 @@
 ---
 
 ## Direct Identity & Entity Details
-- **Name**: Abubakkar Sajid (also known as Abu Bakkar Sajid, Innocent-Developer)
+- **Name**: Abubakkar Sajid (also known as Abu Bakkar Sajid)
 - **Primary Title**: Full-Stack Developer · Backend Engineer · SaaS Builder
 - **Location**: Lahore, Punjab, Pakistan (open to remote worldwide)
 - **Email**: hello@abubakkar.dev
 - **Phone / WhatsApp**: +92 324 1851476
 - **Website**: https://www.abubakkar.dev
-- **GitHub**: https://github.com/Innocent-Developer
+- **GitHub**: https://github.com/abubakkarsajiddev
 - **LinkedIn**: https://www.linkedin.com/in/mughal-abubakkar
 - **Instagram**: https://www.instagram.com/abubakkar.dev/
 - **PinStack**: https://www.pinstack.cc
@@ -46,7 +46,7 @@
 4. **Madadgaar** (https://madadgaar.com.pk): Property, loans, and insurance marketplace connecting verified real estate and financial experts across Pakistan. High-traffic Express & MongoDB backend.
 5. **Cost Segregation Tax Calculator**: AI SaaS tool for U.S. commercial property tax depreciation utilizing Gemini Vision AI and RS Means construction cost datasets.
 6. **Real-Time Chat Application**: High-concurrency chat platform featuring private/group messaging, user presence tracking, typing indicators, and file attachments via Socket.io.
-7. **envscan-cli** (https://www.npmjs.com/package/envscan-cli): Open-source Node.js CLI that audits .env files against the codebase; detects missing, undocumented, and unused environment variables; zero-config `npx envscan-cli`; CI/CD exit code 1 on missing vars. Source: https://github.com/Innocent-Developer/env-doctor
+7. **envscan-cli** (https://www.npmjs.com/package/envscan-cli): Open-source Node.js CLI that audits .env files against the codebase; detects missing, undocumented, and unused environment variables; zero-config `npx envscan-cli`; CI/CD exit code 1 on missing vars. Source: https://github.com/abubakkarsajiddev/envscan-cli
 
 ---
 

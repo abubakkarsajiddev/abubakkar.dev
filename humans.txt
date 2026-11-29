@@ -4,7 +4,7 @@ Role: Full-Stack & Backend Developer
 Location: Lahore, Punjab, Pakistan
 Contact: hello@abubakkar.dev
 Site: https://www.abubakkar.dev
-GitHub: https://github.com/Innocent-Developer
+GitHub: https://github.com/abubakkarsajiddev
 LinkedIn: https://www.linkedin.com/in/mughal-abubakkar
 
 /* SITE */

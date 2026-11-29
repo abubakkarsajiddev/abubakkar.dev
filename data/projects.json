@@ -222,7 +222,7 @@
     "slug": "envscan-cli",
     "title": "envscan-cli - Open Source npm CLI",
     "short_description": "A zero-config Node.js CLI for auditing environment variables before deployment.",
-    "detailed_description": "Audits .env files against your Node.js codebase (Babel AST) before production: missing vars used in code but not defined, undocumented vars in .env but absent from .env.example, and unused vars never referenced. Zero config - run npx envscan-cli; exits with code 1 when missing vars are found so CI/CD fails before a broken deploy. Source: github.com/Innocent-Developer/env-doctor.",
+    "detailed_description": "Audits .env files against your Node.js codebase (Babel AST) before production: missing vars used in code but not defined, undocumented vars in .env but absent from .env.example, and unused vars never referenced. Zero config - run npx envscan-cli; exits with code 1 when missing vars are found so CI/CD fails before a broken deploy. Source: github.com/abubakkarsajiddev/envscan-cli.",
     "category": [
       "backend"
     ],
@@ -253,7 +253,7 @@
     "problem_solved": "Environment-variable mistakes can survive local development and break a deployment. This tool compares code usage with environment files before that happens.",
     "screenshots": [],
     "live_url": null,
-    "github_url": "https://github.com/Innocent-Developer/env-doctor",
+    "github_url": "https://github.com/abubakkarsajiddev/envscan-cli",
     "package_url": "https://www.npmjs.com/package/envscan-cli",
     "seo_title": "envscan-cli - Open Source npm CLI | Abubakkar Sajid",
     "meta_description": "A zero-config Node.js CLI for auditing environment variables before deployment. Explore the project, technology stack and engineering scope by Abubakkar Sajid.",
@@ -271,7 +271,7 @@
       },
       {
         "source": "Public source repository",
-        "reference": "https://github.com/Innocent-Developer/env-doctor",
+        "reference": "https://github.com/abubakkarsajiddev/envscan-cli",
         "scope": "GitHub repository is reachable; the npm package page blocks automated checks with HTTP 403."
       }
     ],
@@ -486,7 +486,7 @@
       "FastAPI",
       "Gemini AI"
     ],
-    "profile_url": "https://github.com/Innocent-Developer"
+    "profile_url": "https://github.com/abubakkarsajiddev"
   },
   {
     "id": "echoread",
