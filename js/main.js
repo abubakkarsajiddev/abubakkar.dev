@@ -33,7 +33,8 @@
       if (!href) return;
       var linkPage = href.split('/').pop() || 'index.html';
       var isBlogLink = href.indexOf('blog') !== -1;
-      var active = isBlogLink ? inBlog : linkPage === 'projects.html' ? (inProjects || linkPage === page) : linkPage === page;
+      var isGithubLink = href === '/github/' || href === 'github/';
+      var active = isGithubLink ? /^\/github(?:\/|\/index\.html)?$/.test(path) : isBlogLink ? inBlog : linkPage === 'projects.html' ? (inProjects || linkPage === page) : linkPage === page;
 
       if (active) {
         link.classList.add('active');

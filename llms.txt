@@ -12,6 +12,7 @@
 - **Phone / WhatsApp**: +92 324 1851476
 - **Website**: https://www.abubakkar.dev
 - **GitHub**: https://github.com/abubakkarsajiddev
+- **GitHub projects and live public profile page**: https://www.abubakkar.dev/github/ (selected open-source repositories, portfolio links, and public GitHub API data)
 - **LinkedIn**: https://www.linkedin.com/in/mughal-abubakkar
 - **Instagram**: https://www.instagram.com/abubakkar.dev/
 - **PinStack**: https://www.pinstack.cc
@@ -49,6 +50,7 @@
 - **Hire Node.js Developer Pakistan**: https://www.abubakkar.dev/hire-nodejs-developer-pakistan.html
 - **Services Catalog**: https://www.abubakkar.dev/services.html
 - **Portfolio Projects**: https://www.abubakkar.dev/projects.html
+- **GitHub & Open Source**: https://www.abubakkar.dev/github/
 - **Skills Matrix**: https://www.abubakkar.dev/skills.html
 - **Work Experience**: https://www.abubakkar.dev/experience.html
 - **Client Reviews**: https://www.abubakkar.dev/reviews.html
@@ -58,6 +60,8 @@
 ---
 
 ## Technical Articles & Guides
+- [AI Coding Agent Pull Request Review: A 2026 Workflow](https://www.abubakkar.dev/blog/ai-coding-agent-pull-request-review.html)
+- [OpenTelemetry for Node.js APIs: Trace Requests and Queues](https://www.abubakkar.dev/blog/opentelemetry-nodejs-api-tracing.html)
 - [AI in Web Development 2026](https://www.abubakkar.dev/blog/ai-in-web-development-2026.html)
 - [How to Build an AI SaaS Credit & Billing System with Stripe](https://www.abubakkar.dev/blog/ai-saas-credit-billing-system.html)
 - [Modern Backend Development in 2025/2026](https://www.abubakkar.dev/blog/backend-development-2025.html)
